@@ -374,7 +374,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 console.warn('Form submission failed:', err);
                 if (statusMsg) {
                     statusMsg.className = 'form-status-msg error';
-                    statusMsg.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> We could not transmit your request automatically at this moment. Your message has been preserved above—please send it directly to <a href="mailto:contact@geophoenixgis.com" style="text-decoration:underline;color:#ffffff;">contact@geophoenixgis.com</a> or reach us on <a href="https://wa.me/94715298267" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:#ffffff;">WhatsApp (+94 71 529 8267)</a>.';
+                    statusMsg.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> We could not transmit your request automatically at this moment. Your message has been preserved above; please send it directly to <a href="mailto:contact@geophoenixgis.com" style="text-decoration:underline;color:#ffffff;">contact@geophoenixgis.com</a> or reach us on <a href="https://wa.me/94715298267" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:#ffffff;">WhatsApp (+94 71 529 8267)</a>.';
                 }
                 trackConversion('form_submit_error', { source_page: pathname });
             } finally {

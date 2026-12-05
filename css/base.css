@@ -210,8 +210,8 @@ input[type="number"],
 select,
 textarea {
     width: 100%;
-    background: rgba(255, 255, 255, 0.65);
-    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-color);
     border-radius: 12px;
     padding: 0.75rem var(--space-4);
     color: var(--text-primary);
@@ -221,16 +221,23 @@ textarea {
     box-sizing: border-box;
 }
 
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+}
+
 input[type="text"]:focus,
 input[type="email"]:focus,
 input[type="password"]:focus,
 input[type="number"]:focus,
 select:focus,
 textarea:focus {
-    outline: none;
-    border-color: var(--accent-emerald);
-    background: rgba(255, 255, 255, 0.9);
-    box-shadow: 0 0 10px rgba(0, 82, 212, 0.1);
+    outline: 2px solid rgba(16, 185, 129, 0.65);
+    outline-offset: 2px;
+    border-color: var(--accent-orange);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
 }
 
 select option {
