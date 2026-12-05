@@ -3,27 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Urban Solar &amp; Sentinel-2 NDVI Mapping Case Study | GeoPhoenix</title>
-    <meta name="description" content="Case study: 10m Sentinel-2 NDVI canopy dynamics paired with DSM solar irradiance modeling to prioritize urban renewable energy and green infrastructure.">
+    <title>Indian Ocean Fishing Effort Analysis (2024) | GeoPhoenix</title>
+    <meta name="description" content="Scientific marine geospatial visualization mapping gridded 2024 Indian Ocean log(1 + total fishing_hours) across ~20°E–120°E and 55°S–35°N with EEZ overlays.">
     <meta name="author" content="Teshan Ishara">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://geophoenixgis.com/projects/urban-solar-potential-ndvi-canopy/">
+    <link rel="canonical" href="https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-research/">
 
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="article">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="GeoPhoenix GIS">
-    <meta property="og:title" content="Urban Solar &amp; Sentinel-2 NDVI Mapping Case Study | GeoPhoenix">
-    <meta property="og:description" content="10m Sentinel-2 NDVI canopy density and rooftop solar radiation mapping in Google Earth Engine and QGIS.">
-    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/urban-design.webp">
-    <meta property="og:image:alt" content="Urban solar potential and Sentinel-2 NDVI canopy mapping visualization">
-    <meta property="og:url" content="https://geophoenixgis.com/projects/urban-solar-potential-ndvi-canopy/">
+    <meta property="og:title" content="Indian Ocean Fishing Effort Analysis (2024) | GeoPhoenix">
+    <meta property="og:description" content="Marine geospatial research figure plotting 2024 gridded Indian Ocean fishing effort [log(1 + total fishing_hours)] with Exclusive Economic Zone overlays.">
+    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp">
+    <meta property="og:image:alt" content="2024 Indian Ocean gridded marine fishing effort map plotting log(1 + total fishing_hours) from 0 to 12 across 20E to 120E and 55S to 35N with EEZ borders">
+    <meta property="og:url" content="https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-research/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Urban Solar &amp; Sentinel-2 NDVI Mapping Case Study | GeoPhoenix">
-    <meta name="twitter:description" content="Sentinel-2 10m NDVI analysis and solar irradiance surface modeling for urban planning.">
-    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/urban-design.webp">
+    <meta name="twitter:title" content="Indian Ocean Fishing Effort Analysis (2024) | GeoPhoenix">
+    <meta name="twitter:description" content="Marine geospatial research figure plotting 2024 gridded Indian Ocean fishing effort [log(1 + total fishing_hours)] with Exclusive Economic Zone overlays.">
+    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp">
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="../../assets/geophoenix-logo.jpg">
@@ -32,50 +32,73 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage & Article -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
+{
+    "@context": "https://schema.org",
+    "@graph": [
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://geophoenixgis.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://geophoenixgis.com/projects/" },
-            { "@type": "ListItem", "position": 3, "name": "Urban Solar Potential & Canopy Dynamics", "item": "https://geophoenixgis.com/projects/urban-solar-potential-ndvi-canopy/" }
-          ]
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://geophoenixgis.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Projects",
+                    "item": "https://geophoenixgis.com/projects/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Indian Ocean Marine Research",
+                    "item": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-research/"
+                }
+            ]
         },
         {
-          "@type": "WebPage",
-          "@id": "https://geophoenixgis.com/projects/urban-solar-potential-ndvi-canopy/#webpage",
-          "url": "https://geophoenixgis.com/projects/urban-solar-potential-ndvi-canopy/",
-          "name": "Urban Solar & Sentinel-2 NDVI Mapping Case Study | GeoPhoenix",
-          "isPartOf": { "@id": "https://geophoenixgis.com/#website" }
+            "@type": "WebPage",
+            "@id": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-research/#webpage",
+            "url": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-research/",
+            "name": "Indian Ocean Fishing Effort Analysis (2024) | GeoPhoenix",
+            "isPartOf": {
+                "@id": "https://geophoenixgis.com/#website"
+            }
         },
         {
-          "@type": "Article",
-          "headline": "Urban Solar Potential & Canopy Dynamics — Sentinel-2 Remote Sensing Case Study",
-          "description": "Combining 10m ESA Sentinel-2 MSI NDVI canopy mapping with Digital Surface Model solar irradiance analysis for urban sustainability planning.",
-          "image": "https://geophoenixgis.com/assets/projects/urban-design.webp",
-          "datePublished": "2026-12-05",
-          "dateModified": "2026-12-05",
-          "author": { "@id": "https://geophoenixgis.com/#founder" },
-          "publisher": { "@id": "https://geophoenixgis.com/#organization" },
-          "mainEntityOfPage": { "@id": "https://geophoenixgis.com/projects/urban-solar-potential-ndvi-canopy/#webpage" }
+            "@type": "Article",
+            "headline": "Indian Ocean Marine Fishing Effort Spatial Analysis (2024)",
+            "description": "Scientific marine geospatial visualization of gridded 2024 Indian Ocean fishing hours [log(1 + total fishing_hours)] overlaid with Exclusive Economic Zone (EEZ) boundaries.",
+            "image": "https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp",
+            "datePublished": "2026-12-05",
+            "dateModified": "2026-12-05",
+            "author": {
+                "@id": "https://geophoenixgis.com/#founder"
+            },
+            "publisher": {
+                "@id": "https://geophoenixgis.com/#organization"
+            },
+            "mainEntityOfPage": {
+                "@id": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-research/#webpage"
+            }
         }
-      ]
-    }
+    ]
+}
     </script>
 </head>
 <body>
@@ -134,9 +157,9 @@
                 </div>
                 <a href="../../projects/" class="nav-link active">Projects</a>
                 <a href="../../about/" class="nav-link">About</a>
-                <a href="../../contact/?service=remote-sensing" class="nav-link contact-btn">Request a Quote</a>
+                <a href="../../contact/?service=environmental-gis" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -153,21 +176,21 @@
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
                     <li class="breadcrumb-item"><a href="../../projects/">Projects</a></li>
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
-                    <li class="breadcrumb-item active" aria-current="page">Urban Solar &amp; NDVI</li>
+                    <li class="breadcrumb-item active" aria-current="page">Indian Ocean Marine Research</li>
                 </ol>
             </nav>
 
             <div class="page-hero-content">
-                <span class="page-badge"><i class="fa-solid fa-satellite" aria-hidden="true"></i> Remote Sensing Case Study</span>
-                <h1 class="page-hero-title">Urban Solar Potential &amp; Sentinel-2 Canopy Dynamics</h1>
+                <span class="page-badge"><i class="fa-solid fa-water" aria-hidden="true"></i> Marine Geospatial Research Case Study</span>
+                <h1 class="page-hero-title">Indian Ocean Marine Fishing Effort Spatial Analysis (2024)</h1>
                 <p class="page-hero-subtitle">
-                    Integrating 10-meter Sentinel-2 Normalized Difference Vegetation Index (NDVI) composites with Digital Surface Model (DSM) hemispherical solar radiation modeling to identify urban cooling and rooftop PV priority zones.
+                    Scientific oceanographic visualization plotting gridded 2024 marine fishing effort as <code>log(1 + total fishing_hours)</code> across the Indian Ocean basin (~20&deg;E&ndash;120&deg;E, 55&deg;S&ndash;35&deg;N) overlaid with Exclusive Economic Zone (EEZ) maritime boundaries.
                 </p>
                 <div class="case-badge-bar" style="margin-top: var(--space-4);">
-                    <span class="meta-pill"><strong>Sensor:</strong> ESA Sentinel-2 MSI (10m)</span>
-                    <span class="meta-pill"><strong>Elevation:</strong> Urban DSM</span>
-                    <span class="meta-pill"><strong>Tools:</strong> Earth Engine &amp; QGIS</span>
-                    <span class="meta-pill"><strong>Deliverable:</strong> 32-Bit Float GeoTIFFs</span>
+                    <span class="meta-pill"><strong>Basin Extent:</strong> ~20&deg;E&ndash;120&deg;E, 55&deg;S&ndash;35&deg;N</span>
+                    <span class="meta-pill"><strong>Displayed Year:</strong> 2024 (Panel I)</span>
+                    <span class="meta-pill"><strong>Metric Plotted:</strong> log(1 + total fishing_hours)</span>
+                    <span class="meta-pill"><strong>Overlays:</strong> EEZ Maritime Boundaries</span>
                 </div>
             </div>
         </div>
@@ -175,94 +198,100 @@
 
     <main id="main-content" class="container">
         <article class="case-article-body">
+            <div class="capability-card" role="note" aria-label="Methodology and data disclosure" style="border-left: 4px solid #facc15; background: rgba(250, 204, 21, 0.06); margin-bottom: var(--space-8);">
+                <p style="margin: 0; color: var(--text-primary); font-size: 0.96rem; line-height: 1.65;">
+                    <i class="fa-solid fa-circle-info" aria-hidden="true" style="color: #facc15; margin-right: 8px;"></i>
+                    <strong>Disclosure:</strong> The research figure shown here (Panel I, <code>2024</code>) is published with owner permission to showcase GeoPhoenix's marine geospatial visualization work. Complete dataset citations (primary AIS provider, EEZ boundary source/version), exact grid resolution, multi-year study range, and co-author attribution remain anchored in the associated academic research record and are intentionally omitted here where not independently verifiable from the standalone figure.
+                </p>
+            </div>
 
             <div class="case-two-col">
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Project Overview &amp; Objective</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Sustainable urban planning balances two vital spatial goals: expanding shaded green canopy to lower urban heat stress while harnessing unshaded rooftops for solar photovoltaic generation. This project maps both dimensions side by side across dense city blocks.
+                        Understanding the spatial distribution of industrial fishing activity relative to national maritime jurisdictions is central to marine spatial planning and pelagic fisheries research. This visualization displays gridded 2024 fishing hours across the wider Indian Ocean alongside Exclusive Economic Zone (EEZ) boundary polygons.
                     </p>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Analytical Challenge Solved</h2>
+                    <h2><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Technical Scope &amp; Approach</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Coarse 30-meter satellite products blur narrow street trees and building footprints together. Combining 10-meter Sentinel-2 Red/NIR bands with high-resolution DSM shading geometry allowed clear differentiation between vegetated cooling corridors and high-irradiance roof planes.
+                        Oceanic fishing-effort records span wide orders of magnitude between coastal corridors, island EEZs, and open high-seas waters. Plotting raw hours linearly obscures moderate pelagic activity, whereas log transformation preserves readability across the full 0&ndash;12 color scale.
                     </p>
                 </div>
             </div>
 
             <figure class="case-figure">
-                <img src="../../assets/projects/urban-design.webp" alt="Urban solar irradiance potential and Sentinel-2 NDVI canopy dynamics spatial plate" width="800" height="1133" decoding="async" style="max-width: 680px; margin: 0 auto;">
-                <figcaption>Figure 1: Urban design spatial synthesis comparing vegetation canopy coverage and solar exposure zones (click map to zoom).</figcaption>
+                <img src="../../assets/projects/indian-ocean-fishing-hours.webp" alt="2024 Indian Ocean gridded marine fishing effort map plotting log(1 + total fishing_hours) from 0 to 12 across 20E to 120E and 55S to 35N with EEZ borders" width="1200" height="1003" decoding="async">
+                <figcaption>Figure 1: Panel I (2024) gridded Indian Ocean marine fishing effort plotted on a log(1 + total fishing_hours) scale (0–12) with national Exclusive Economic Zone (EEZ) overlays (click map to zoom).</figcaption>
             </figure>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Data Sources</h2>
+                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Verified Visual &amp; Attribution Notes</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> ESA Copernicus Sentinel-2 MSI Level-2A surface reflectance (10m B4/B8)</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> High-resolution urban Digital Surface Model (DSM) capturing roof/tree heights</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Municipal building footprint polygons for zonal aggregation</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Gridded vessel fishing-effort intensity transformed as <code>log(1 + total fishing_hours)</code> for calendar year <code>2024</code></span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Basin geographic extent spanning approximately <code>20&deg;E&ndash;120&deg;E</code> longitude and <code>55&deg;S&ndash;35&deg;N</code> latitude</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Exclusive Economic Zone (EEZ) maritime boundaries and regional coastline landmass polygons</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Primary AIS dataset source, exact grid-cell spacing, and EEZ version citations are maintained in the corresponding research manuscript</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-gears" aria-hidden="true"></i> Software &amp; Technical Methods</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Google Earth Engine cloud filtering &amp; Scene Classification masking</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Band arithmetic NDVI computation: (NIR - Red) / (NIR + Red)</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Viewshed sky-view &amp; annual solar insolation modeling in GIS</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Logarithmic intensity scaling (<code>log(1 + total fishing_hours)</code>) over a sequential YlOrRd-style color ramp (0&ndash;12)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Polygon boundary overlay contrasting coastal EEZ jurisdictions with adjacent high-seas waters</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Scientific publication formatting in Python / Matplotlib with lat/lon axes ticks and labeled colorbar</span></li>
                     </ul>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0;">
-                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step GIS Processing Workflow</h2>
+                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step Workflow</h2>
                 <ol class="case-workflow-list">
-                    <li><strong>1. Cloud-Free Sentinel-2 Compositing:</strong> Masked cloud, cirrus, and shadow pixels in Google Earth Engine and built a seasonal median 10m composite.</li>
-                    <li><strong>2. Vegetation Canopy Extraction:</strong> Derived continuous NDVI values across districts to separate sparse impervious asphalt, street trees, and dense parkland.</li>
-                    <li><strong>3. Hemispherical Solar Insolation:</strong> Calculated viewshed obstructions, roof aspect, and incoming global radiation across the DSM elevation grid.</li>
-                    <li><strong>4. Zonal Ranking &amp; Mapping:</strong> Aggregated mean irradiance metrics to building footprints and composed multi-panel executive planning figures.</li>
+                    <li><strong>1. Basin Filtering &amp; Gridding:</strong> Structured gridded 2024 fishing-hour intensity values across the Indian Ocean extent (<code>20&deg;E&ndash;120&deg;E</code>, <code>55&deg;S&ndash;35&deg;N</code>).</li>
+                    <li><strong>2. Log Transformation:</strong> Applied <code>log(1 + total fishing_hours)</code> so both coastal high-intensity cells and lower-intensity pelagic cells remain distinguishable on a 0&ndash;12 colorbar.</li>
+                    <li><strong>3. Maritime Boundary Overlay:</strong> Superimposed Exclusive Economic Zone (EEZ) polygons and continental coastlines to frame effort patterns against national waters.</li>
+                    <li><strong>4. Figure Export:</strong> Rendered Figure I (2024) at high resolution with clean axis typography, subtle gridlines, and labeled colorbar.</li>
                 </ol>
             </section>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Deliverables Delivered</h2>
+                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Project Outputs</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Calibrated 32-bit Float GeoTIFFs (NDVI &amp; Solar Insolation)</li>
-                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> Rooftop solar suitability &amp; priority database layer</li>
-                        <li class="feature-item"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> High-resolution multi-panel urban cartographic layout</li>
+                        <li class="feature-item"><i class="fa-solid fa-images" aria-hidden="true"></i> <span>Publication-formatted 2024 Indian Ocean fishing-effort figure (Panel I)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> <span>Synchronized gridded intensity display and EEZ maritime boundary overlay</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Key Findings &amp; Outcomes</h2>
+                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Summary &amp; Interpretation</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Joint spatial visualization spotlighted canopy-deficit corridors requiring urban greening alongside unshaded commercial rooftops showing top-tier solar insolation density—supporting targeted municipal sustainability investments.
+                        Within the 2024 figure, higher log-transformed fishing-hour concentrations appear prominently across northern and central Indian Ocean corridors, adjacent island EEZ waters, and coastal shelves around Sri Lanka, India, and the Maldives, with lower effort values southward below 20&deg;S. Causal drivers and multi-year trends require formal statistical evaluation in the full research study rather than visual inspection alone.
                     </p>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0; padding-top: var(--space-8); border-top: 1px solid var(--border-color);">
-                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Case Studies</h2>
+                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Projects</h2>
                 <div class="related-grid">
                     <div class="capability-card">
-                        <h3>Remote Sensing Services</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Explore Sentinel-2, Landsat LST, NDVI trend analysis, and LULC classification.</p>
-                        <a href="../../services/remote-sensing/" class="btn-secondary-geo">Explore Remote Sensing Services</a>
+                        <h3>Environmental &amp; Marine GIS</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Marine spatial planning overlays, oceanographic cartography, and coastal hazard mapping.</p>
+                        <a href="../../services/environmental-gis/" class="btn-secondary-geo">Explore Environmental GIS</a>
                     </div>
                     <div class="capability-card">
-                        <h3>Wildfire Fuel Moisture Study</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Inspect Landsat 8 NIR/SWIR NDMI canopy moisture stress modeling.</p>
-                        <a href="../forest-wildfire-fuel-moisture-mapping/" class="btn-secondary-geo">Read Wildfire Fuel Case Study</a>
+                        <h3>Coastal Vulnerability Demo</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Explore a Python GeoPandas coastal mapping workflow over Sri Lanka coastline segments.</p>
+                        <a href="../coastal-vulnerability-mapping-demo/" class="btn-secondary-geo">Read Coastal Demo Study</a>
                     </div>
                 </div>
             </section>
 
             <section class="cta-banner">
-                <h2>Commission Sentinel-2 or Urban Remote Sensing Analytics</h2>
-                <p>Share your city or regional AOI polygon to receive calibrated NDVI, LST, or land-cover deliverables.</p>
+                <h2>Need Scientific Marine Cartography or Python Spatial Figures?</h2>
+                <p>Share your gridded oceanographic datasets, NetCDF arrays, or maritime boundary shapefiles for publication-ready figure production.</p>
                 <div class="cta-buttons">
-                    <a href="../../contact/?service=remote-sensing" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a Remote Sensing Quote</a>
+                    <a href="../../contact/?service=environmental-gis" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a Marine GIS Quote</a>
                     <a href="../../projects/" class="btn-secondary-geo"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Browse All Case Studies</a>
                 </div>
             </section>
@@ -329,6 +358,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

@@ -49,43 +49,43 @@
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://geophoenixgis.com/projects/municipal-cadastral-zoning-hamilton/</loc>
+      <loc>https://geophoenixgis.com/projects/hamilton-municipal-open-data-mapping/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://geophoenixgis.com/projects/coastal-vulnerability-index-assessment/</loc>
+      <loc>https://geophoenixgis.com/projects/coastal-vulnerability-mapping-demo/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://geophoenixgis.com/projects/urban-solar-potential-ndvi-canopy/</loc>
+      <loc>https://geophoenixgis.com/projects/urban-design-solar-geometry-study/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://geophoenixgis.com/projects/forest-wildfire-fuel-moisture-mapping/</loc>
+      <loc>https://geophoenixgis.com/projects/galicia-rothermel-fuel-model-classification/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://geophoenixgis.com/projects/environmental-buffer-proximity-analysis/</loc>
+      <loc>https://geophoenixgis.com/projects/hamilton-property-buffer-proximity-analysis/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://geophoenixgis.com/projects/hydrological-terrain-slope-stability/</loc>
+      <loc>https://geophoenixgis.com/projects/monte-de-ancos-terrain-slope-analysis/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-pipeline/</loc>
+      <loc>https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-research/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
@@ -106,12 +106,12 @@
       <loc>https://geophoenixgis.com/contact/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>monthly</changefreq>
-      <priority>0.8</priority>
+      <priority>0.9</priority>
    </url>
    <url>
       <loc>https://geophoenixgis.com/privacy-policy/</loc>
       <lastmod>2026-12-05</lastmod>
       <changefreq>yearly</changefreq>
-      <priority>0.3</priority>
+      <priority>0.4</priority>
    </url>
 </urlset>

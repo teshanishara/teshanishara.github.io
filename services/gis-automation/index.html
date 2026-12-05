@@ -32,16 +32,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage, Service & FAQPage -->
     <script type="application/ld+json">
@@ -172,7 +172,7 @@
                 <a href="../../about/" class="nav-link">About</a>
                 <a href="../../contact/?service=gis-automation" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -287,7 +287,7 @@
                 <div class="cap-card">
                     <div class="cap-icon"><i class="fa-solid fa-images" aria-hidden="true"></i></div>
                     <h3>PyQGIS Development &amp; Atlases</h3>
-                    <p>Custom QGIS Processing tools (`QgsProcessingAlgorithm`) and headless PyQGIS scripts exporting multi-page map books.</p>
+                    <p>Custom QGIS Processing tools (<code>QgsProcessingAlgorithm</code>) and headless PyQGIS scripts exporting multi-page map books.</p>
                 </div>
                 <div class="cap-card">
                     <div class="cap-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
@@ -329,7 +329,7 @@
                 <div class="workflow-step">
                     <span class="step-number">Stage 04</span>
                     <h3>Packaging &amp; Handover Guide</h3>
-                    <p>Delivering complete `.py` / `.ipynb` source code, `requirements.txt` or `environment.yml`, and practical setup documentation.</p>
+                    <p>Delivering complete <code>.py</code> / <code>.ipynb</code> source code, <code>requirements.txt</code> or <code>environment.yml</code>, and practical setup documentation.</p>
                 </div>
             </div>
         </section>
@@ -382,25 +382,25 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/indian-ocean-fishing-hours.webp" alt="Python Automated Gridded Spatial Map Generation" width="1200" height="1003" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/coastal-vulnerability-cvi.webp" alt="Python coastal vulnerability mapping demonstration over Sri Lanka coastline segments" width="1200" height="1041" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
                                     <span class="meta-pill"><strong>Stack:</strong> Python / GeoPandas / Matplotlib</span>
-                                    <span class="meta-pill"><strong>Type:</strong> Batch Map Synthesis</span>
+                                    <span class="meta-pill"><strong>Type:</strong> Automated Cartography Demo</span>
                                 </div>
-                                <h3 class="case-title">Automated Decadal Marine Map Pipeline</h3>
+                                <h3 class="case-title">Python Coastal Vulnerability Mapping Demo</h3>
                                 <p class="case-summary">
-                                    Python pipeline processing 13 years of annual gridded marine fishing effort, normalizing bins, and rendering standardized basin figures automatically.
+                                    Programmatic GeoPandas and Matplotlib script splitting Natural Earth Sri Lanka coastline geometry into 2,200 m segments with automated layout, graticules, and legend rendering.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item"><span class="spec-label">Workflow</span><span class="spec-val">Batch Multi-Year Rendering</span></div>
-                                    <div class="spec-item"><span class="spec-label">Deliverable</span><span class="spec-val">Python Script &amp; 13 Map Figures</span></div>
+                                    <div class="spec-item"><span class="spec-label">Segments</span><span class="spec-val">2,200 m Substrings (EPSG:32644)</span></div>
+                                    <div class="spec-item"><span class="spec-label">Data Nature</span><span class="spec-val">Synthetic Methodology Demo</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/indian-ocean-marine-fishing-effort-pipeline/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Marine Pipeline Case Study</a>
+                            <a href="../../projects/coastal-vulnerability-mapping-demo/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Coastal Demo Study</a>
                         </div>
                     </div>
                 </div>
@@ -408,22 +408,22 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/sales-dashboard.webp" alt="Interactive Operations and Territory Performance Dashboard" width="800" height="800" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/sales-dashboard.webp" alt="Screenshot of GeoPhoenix Interactive Sales and Operations Performance Dashboard showing Chart.js charts and $6,770 sample totals" width="1280" height="960" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Tech:</strong> JavaScript / JSON ETL</span>
-                                    <span class="meta-pill"><strong>Type:</strong> Operations Web App</span>
+                                    <span class="meta-pill"><strong>Tech:</strong> Vanilla JS / Chart.js</span>
+                                    <span class="meta-pill"><strong>Dataset:</strong> 20 Synthetic Samples</span>
                                 </div>
                                 <h3 class="case-title">Interactive Operations &amp; Territory Dashboard</h3>
                                 <p class="case-summary">
-                                    Structured data aggregation pipeline feeding an interactive Chart.js dashboard with regional filters, margin KPIs, and cumulative sales trends.
+                                    Browser-based Vanilla JavaScript and Chart.js demonstration filtering 20 synthetic sample records across four regions with reactive KPI cards and trend charts.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item"><span class="spec-label">Architecture</span><span class="spec-val">JSON Pipeline &amp; Chart.js</span></div>
-                                    <div class="spec-item"><span class="spec-label">Demo</span><span class="spec-val">Live Interactive App</span></div>
+                                    <div class="spec-item"><span class="spec-label">Architecture</span><span class="spec-val">Static Vanilla ES6 JS / Chart.js</span></div>
+                                    <div class="spec-item"><span class="spec-label">Disclosure</span><span class="spec-val">Illustrative Sample Demo</span></div>
                                 </div>
                             </div>
                             <a href="../../projects/interactive-operations-territory-dashboard/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Dashboard Case Study</a>
@@ -489,7 +489,7 @@
                         <i class="fa-solid fa-plus faq-toggle-icon" aria-hidden="true"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>Every automation package includes clean, commented Python code or Jupyter Notebooks, dependency manifests (`requirements.txt` or `environment.yml`), a step-by-step README, and post-delivery environment setup guidance.</p>
+                        <p>Every automation package includes clean, commented Python code or Jupyter Notebooks, dependency manifests (<code>requirements.txt</code> or <code>environment.yml</code>), a step-by-step README, and post-delivery environment setup guidance.</p>
                     </div>
                 </div>
             </div>
@@ -580,6 +580,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

@@ -32,16 +32,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage, Service & FAQPage -->
     <script type="application/ld+json">
@@ -97,7 +97,7 @@
               "name": "What criteria can be included in a Site Suitability Model?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We combine exclusionary constraints such as protected buffers or steep slopes with weighted suitability layers like road access, grid proximity, and terrain aspect using Multi-Criteria Evaluation (MCE) and Analytic Hierarchy Process (AHP)."
+                "text": "We combine exclusionary constraints (such as protected nature buffers, flood setbacks, or slope > 15%) with weighted suitability layers like road access, grid proximity, and terrain aspect using Multi-Criteria Evaluation (MCE) and Analytic Hierarchy Process (AHP)."
               }
             },
             {
@@ -172,7 +172,7 @@
                 <a href="../../about/" class="nav-link">About</a>
                 <a href="../../contact/?service=spatial-analysis" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -224,7 +224,7 @@
                 <h3><i class="fa-solid fa-calculator" aria-hidden="true"></i> Geostatistical &amp; Analytical Stack</h3>
                 <ul class="feature-list">
                     <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> ArcGIS Pro Geostatistical Analyst, QGIS, SAGA GIS &amp; PySAL</li>
-                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> R spatial econometrics (`sf`, `spdep`, `gstat`) &amp; Python SciPy</li>
+                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> R spatial econometrics (<code>sf</code>, <code>spdep</code>, <code>gstat</code>) &amp; Python SciPy</li>
                     <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Global &amp; Local Moran's I and Getis-Ord Gi* clustering tests</li>
                     <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Geographically Weighted Regression (GWR) &amp; OLS diagnostics</li>
                     <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Leave-One-Out Cross-Validation (LOOCV) &amp; RMSE error reporting</li>
@@ -382,25 +382,25 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/hamilton-buffer-analysis.webp" alt="Municipal 500m Proximity Buffer Spatial Analysis Map" width="1200" height="927" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/hamilton-buffer-analysis.webp" alt="500-metre Ancaster property buffer and address proximity selection map" width="1200" height="927" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Area:</strong> Ontario, Canada</span>
-                                    <span class="meta-pill"><strong>Method:</strong> Geometric Buffer &amp; Overlay</span>
+                                    <span class="meta-pill"><strong>Area:</strong> Ancaster / Hamilton</span>
+                                    <span class="meta-pill"><strong>Method:</strong> Geometric Buffer &amp; Select</span>
                                 </div>
-                                <h3 class="case-title">500m Environmental Proximity &amp; Parcel Selection</h3>
+                                <h3 class="case-title">Hamilton 500m Property Buffer Proximity Analysis</h3>
                                 <p class="case-summary">
-                                    Vector proximity analysis isolating municipal parcels intersecting 500-meter protected conservation corridors with cleaned attribute tables.
+                                    Metric 500-metre buffer proximity analysis around 199 Ancaster City-Owned Property points selecting 3,700 Address Points in NAD83 / UTM Zone 17N.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item"><span class="spec-label">Buffer Distance</span><span class="spec-val">500m Euclidean Overlay</span></div>
-                                    <div class="spec-item"><span class="spec-label">Output</span><span class="spec-val">Filtered Cadastre &amp; Overlap Report</span></div>
+                                    <div class="spec-item"><span class="spec-label">Buffer Distance</span><span class="spec-val">500m Dissolved Buffer</span></div>
+                                    <div class="spec-item"><span class="spec-label">Output</span><span class="spec-val">3,700 SelectedAddresses Points</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/environmental-buffer-proximity-analysis/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Buffer Proximity Case Study</a>
+                            <a href="../../projects/hamilton-property-buffer-proximity-analysis/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Buffer Proximity Case Study</a>
                         </div>
                     </div>
                 </div>
@@ -408,25 +408,25 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/slope-analysis.webp" alt="Hydrological and Terrain Slope Stability Spatial Suitability Model" width="1200" height="849" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/slope-analysis.webp" alt="Spanish DEM terrain slope map (Pendiente) of Monte de Ancos in Galicia, Spain" width="1200" height="849" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Input:</strong> High-Res DEM</span>
-                                    <span class="meta-pill"><strong>Method:</strong> Multi-Criteria Slope Model</span>
+                                    <span class="meta-pill"><strong>Location:</strong> Monte de Ancos, Spain</span>
+                                    <span class="meta-pill"><strong>Layer:</strong> DEM Slope Raster</span>
                                 </div>
-                                <h3 class="case-title">Hydrological Terrain &amp; Slope Stability Evaluation</h3>
+                                <h3 class="case-title">DEM Terrain Slope Analysis &mdash; Monte de Ancos</h3>
                                 <p class="case-summary">
-                                    Multi-criteria terrain analysis computing slope gradient, Topographic Wetness Index (TWI), and D8 flow accumulation to evaluate slope stability.
+                                    Spanish-language DEM slope gradient map (<em>Pendiente</em>) across Monte de Ancos, Galicia displaying five continuous slope intervals (0.0000 to 70.8220) with a national Spain locator inset.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item"><span class="spec-label">Algorithm</span><span class="spec-val">Zevenbergen-Thorne, TWI &amp; SPI</span></div>
-                                    <div class="spec-item"><span class="spec-label">Deliverable</span><span class="spec-val">Classified Hazard Raster, GeoPackage</span></div>
+                                    <div class="spec-item"><span class="spec-label">Classes</span><span class="spec-val">5 Continuous Slope Stops</span></div>
+                                    <div class="spec-item"><span class="spec-label">Region</span><span class="spec-val">Galicia, NW Spain</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/hydrological-terrain-slope-stability/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Terrain &amp; Slope Case Study</a>
+                            <a href="../../projects/monte-de-ancos-terrain-slope-analysis/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Monte de Ancos Study</a>
                         </div>
                     </div>
                 </div>
@@ -580,6 +580,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

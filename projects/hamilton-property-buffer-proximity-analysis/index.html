@@ -3,27 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Python Marine Fishing Effort GIS Case Study | GeoPhoenix</title>
-    <meta name="description" content="Case study: automated Python GeoPandas and Matplotlib pipeline synthesizing 13 years of gridded Indian Ocean marine fishing effort maps.">
+    <title>Hamilton Property Buffer & Address Proximity GIS | GeoPhoenix</title>
+    <meta name="description" content="500-metre planar buffer proximity analysis in NAD83 UTM Zone 17N isolating 3,700 address points within 500 m of 199 Ancaster city-owned properties.">
     <meta name="author" content="Teshan Ishara">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-pipeline/">
+    <link rel="canonical" href="https://geophoenixgis.com/projects/hamilton-property-buffer-proximity-analysis/">
 
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="article">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="GeoPhoenix GIS">
-    <meta property="og:title" content="Python Marine Fishing Effort GIS Case Study | GeoPhoenix">
-    <meta property="og:description" content="Automated Python GeoPandas pipeline rendering 13 annual gridded fishing effort maps across the Indian Ocean basin.">
-    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp">
-    <meta property="og:image:alt" content="Indian Ocean gridded marine fishing effort synthesized by Python GIS pipeline">
-    <meta property="og:url" content="https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-pipeline/">
+    <meta property="og:title" content="Hamilton Property Buffer & Address Proximity GIS | GeoPhoenix">
+    <meta property="og:description" content="500m spatial proximity analysis around 199 Ancaster city-owned property points selecting 3,700 address points in NAD83 / UTM Zone 17N.">
+    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/hamilton-buffer-analysis.webp">
+    <meta property="og:image:alt" content="500-metre spatial proximity analysis map showing 199 Ancaster city properties surrounded by 500m buffers and 3,700 selected address points">
+    <meta property="og:url" content="https://geophoenixgis.com/projects/hamilton-property-buffer-proximity-analysis/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Python Marine Fishing Effort GIS Case Study | GeoPhoenix">
-    <meta name="twitter:description" content="Batch Python cartography with Pandas, GeoPandas, and Matplotlib for 2013–2025 marine spatial analysis.">
-    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp">
+    <meta name="twitter:title" content="Hamilton Property Buffer & Address Proximity GIS | GeoPhoenix">
+    <meta name="twitter:description" content="500m spatial proximity analysis around 199 Ancaster city-owned property points selecting 3,700 address points in NAD83 / UTM Zone 17N.">
+    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/hamilton-buffer-analysis.webp">
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="../../assets/geophoenix-logo.jpg">
@@ -32,50 +32,73 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage & Article -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
+{
+    "@context": "https://schema.org",
+    "@graph": [
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://geophoenixgis.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://geophoenixgis.com/projects/" },
-            { "@type": "ListItem", "position": 3, "name": "Automated Decadal Marine Map Synthesis", "item": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-pipeline/" }
-          ]
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://geophoenixgis.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Projects",
+                    "item": "https://geophoenixgis.com/projects/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "500m Property Buffer Analysis",
+                    "item": "https://geophoenixgis.com/projects/hamilton-property-buffer-proximity-analysis/"
+                }
+            ]
         },
         {
-          "@type": "WebPage",
-          "@id": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-pipeline/#webpage",
-          "url": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-pipeline/",
-          "name": "Python Marine Fishing Effort GIS Case Study | GeoPhoenix",
-          "isPartOf": { "@id": "https://geophoenixgis.com/#website" }
+            "@type": "WebPage",
+            "@id": "https://geophoenixgis.com/projects/hamilton-property-buffer-proximity-analysis/#webpage",
+            "url": "https://geophoenixgis.com/projects/hamilton-property-buffer-proximity-analysis/",
+            "name": "Hamilton Property Buffer & Address Proximity GIS | GeoPhoenix",
+            "isPartOf": {
+                "@id": "https://geophoenixgis.com/#website"
+            }
         },
         {
-          "@type": "Article",
-          "headline": "Automated Decadal Marine Map Synthesis — Python GIS Automation Case Study",
-          "description": "Custom Python pipeline leveraging Pandas, GeoPandas, and Matplotlib to synthesize and render 13 years of gridded Indian Ocean marine fishing effort.",
-          "image": "https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp",
-          "datePublished": "2026-12-05",
-          "dateModified": "2026-12-05",
-          "author": { "@id": "https://geophoenixgis.com/#founder" },
-          "publisher": { "@id": "https://geophoenixgis.com/#organization" },
-          "mainEntityOfPage": { "@id": "https://geophoenixgis.com/projects/indian-ocean-marine-fishing-effort-pipeline/#webpage" }
+            "@type": "Article",
+            "headline": "Hamilton Municipal Property Buffer and Address Proximity Analysis",
+            "description": "500-metre spatial proximity analysis in Hamilton, Ontario buffering 199 Ancaster City-Owned Property points and running Select Layer By Location to isolate 3,700 Address Points.",
+            "image": "https://geophoenixgis.com/assets/projects/hamilton-buffer-analysis.webp",
+            "datePublished": "2026-12-05",
+            "dateModified": "2026-12-05",
+            "author": {
+                "@id": "https://geophoenixgis.com/#founder"
+            },
+            "publisher": {
+                "@id": "https://geophoenixgis.com/#organization"
+            },
+            "mainEntityOfPage": {
+                "@id": "https://geophoenixgis.com/projects/hamilton-property-buffer-proximity-analysis/#webpage"
+            }
         }
-      ]
-    }
+    ]
+}
     </script>
 </head>
 <body>
@@ -134,9 +157,9 @@
                 </div>
                 <a href="../../projects/" class="nav-link active">Projects</a>
                 <a href="../../about/" class="nav-link">About</a>
-                <a href="../../contact/?service=gis-automation" class="nav-link contact-btn">Request a Quote</a>
+                <a href="../../contact/?service=spatial-analysis" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -153,21 +176,21 @@
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
                     <li class="breadcrumb-item"><a href="../../projects/">Projects</a></li>
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
-                    <li class="breadcrumb-item active" aria-current="page">Automated Marine Pipeline</li>
+                    <li class="breadcrumb-item active" aria-current="page">500m Property Buffer Analysis</li>
                 </ol>
             </nav>
 
             <div class="page-hero-content">
-                <span class="page-badge"><i class="fa-brands fa-python" aria-hidden="true"></i> GIS Automation Case Study</span>
-                <h1 class="page-hero-title">Automated Decadal Marine Map Synthesis (Indian Ocean)</h1>
+                <span class="page-badge"><i class="fa-solid fa-circle-dot" aria-hidden="true"></i> Spatial Proximity Analysis Case Study</span>
+                <h1 class="page-hero-title">Hamilton Municipal Property Buffer &amp; Address Proximity Analysis</h1>
                 <p class="page-hero-subtitle">
-                    Reproducible Python cartographic pipeline aggregating 13 years (2013–2025) of 1-degree gridded fishing effort logs across the Indian Ocean basin with unified color binning and automated figure export.
+                    Metric spatial proximity workflow (Assignment 1, Section 2.3) generating 500-metre dissolved buffers around 199 Ancaster City-Owned Property points and using Select Layer By Location to isolate 3,700 nearby Address Points in UTM NAD 1983 Zone 17N.
                 </p>
                 <div class="case-badge-bar" style="margin-top: var(--space-4);">
-                    <span class="meta-pill"><strong>Basin:</strong> Indian Ocean</span>
-                    <span class="meta-pill"><strong>Span:</strong> 2013–2025 (13 Years)</span>
-                    <span class="meta-pill"><strong>Stack:</strong> Python, GeoPandas, Matplotlib</span>
-                    <span class="meta-pill"><strong>Resolution:</strong> 1-Degree Spatial Grid</span>
+                    <span class="meta-pill"><strong>Location:</strong> Ancaster / Hamilton, Ontario</span>
+                    <span class="meta-pill"><strong>Target Features:</strong> 199 Ancaster Property Points</span>
+                    <span class="meta-pill"><strong>Buffer Radius:</strong> 500 Metres (Dissolved)</span>
+                    <span class="meta-pill"><strong>Selected Output:</strong> 3,700 Address Points</span>
                 </div>
             </div>
         </div>
@@ -180,89 +203,90 @@
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Project Overview &amp; Objective</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Multi-year oceanography research requires comparing vessel effort across decades on identical map projections and color ramps. Manually styling 13 annual datasets one by one introduces human formatting drift. The objective was a fully scripted Python synthesis pipeline.
+                        Municipal planning and public-service accessibility studies often evaluate which civic addresses fall within a fixed walking or service distance of city-owned facilities or properties. This spatial query isolates every address point located within 500 metres of the 199 Ancaster city-owned property points.
                     </p>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Analytical Challenge Solved</h2>
+                    <h2><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Technical Scope &amp; Approach</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Raw vessel hours exhibit strong right-skewed intensity spikes in high-traffic ports compared to open pelagic corridors. Applying consistent log-scaled effort binning across all 13 annual slices guarantees visual comparability across years.
+                        Measuring metric buffers in unprojected geographic coordinates (degrees) introduces east-west distortion, while undissolved buffer rings around clustered properties can lead to duplicate spatial selections.
                     </p>
                 </div>
             </div>
 
             <figure class="case-figure">
-                <img src="../../assets/projects/indian-ocean-fishing-hours.webp" alt="Indian Ocean gridded marine fishing effort output generated via automated Python script" width="1200" height="1003" decoding="async">
-                <figcaption>Figure 1: Standardized Indian Ocean 1-degree gridded fishing effort map synthesized automatically with Python and Matplotlib (click map to zoom).</figcaption>
+                <img src="../../assets/projects/hamilton-buffer-analysis.webp" alt="500-metre spatial proximity analysis map showing 199 Ancaster city properties surrounded by 500m buffers and 3,700 selected address points" width="800" height="618" decoding="async">
+                <figcaption>Figure 1: Section 2.3 500-metre spatial proximity analysis buffering 199 Ancaster City Properties to select 3,700 Address Points within 500 m (click map to zoom).</figcaption>
             </figure>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Data Sources</h2>
+                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Analysis Inputs (Shown on Map)</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> 1-degree gridded marine vessel effort logs (2013–2025)</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Natural Earth global coastline &amp; landmass vector polygons</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Regional Indian Ocean bounding &amp; coordinate grid definitions</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Target properties: 199 filtered Ancaster City-Owned Property points</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Source address layer: City of Hamilton Address Points (45,500 features)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Reference basemap: Esri topographic street and locality context</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-gears" aria-hidden="true"></i> Software &amp; Technical Methods</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Pandas &amp; GeoPandas programmatic spatial joining &amp; annual slicing</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Standardized log-normalized color classification across all years</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Headless Matplotlib / Cartopy high-DPI figure loop generation</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Metric projection verification in UTM NAD 1983 Zone 17N (<code>EPSG:26917</code>)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>500-metre dissolved planar buffer zone generation around target property points</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span><code>Select Layer By Location (Within 500m)</code> spatial selection query</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Export of matched point subset as <code>SelectedAddresses</code> in geodatabase</span></li>
                     </ul>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0;">
-                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step Python Processing Workflow</h2>
+                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step Workflow</h2>
                 <ol class="case-workflow-list">
-                    <li><strong>1. Data Ingestion &amp; Cleaning:</strong> Parsed tabular lat/lon effort records in Pandas, filtered basin extents, and validated 1-degree grid centroids against land masks.</li>
-                    <li><strong>2. Annual Temporal Aggregation:</strong> Grouped effort hours iteratively per year (2013 through 2025) while preserving empty-cell spatial topology.</li>
-                    <li><strong>3. Global Scale Locking:</strong> Computed basin-wide quantile and log-transformed limits once so every yearly map shares identical legend cutoffs.</li>
-                    <li><strong>4. Batch Cartographic Rendering:</strong> Looped Matplotlib plotting calls to export 13 crisp publication figures plus composite spatial files automatically.</li>
+                    <li><strong>1. Confirm Metric Projection:</strong> Ensured both the Ancaster property points and city-wide address point layers operated in planar meters under UTM NAD 1983 Zone 17N.</li>
+                    <li><strong>2. Generate 500 m Property Buffers:</strong> Created 500-metre circular buffer zones around the 199 Ancaster City Property points with dissolved boundaries across overlapping clusters.</li>
+                    <li><strong>3. Select Addresses by Location:</strong> Executed <code>Select Layer By Location</code> to identify all Address Points falling within the 500-metre Ancaster buffer zone, yielding 3,700 matched points.</li>
+                    <li><strong>4. Geodatabase Export &amp; Map Layout:</strong> Exported the selection to <code>SelectedAddresses</code> inside the project geodatabase and formatted the exhibit with a Spatial Query Results box, legend, North arrow, and 0&ndash;3 km scale bar.</li>
                 </ol>
             </section>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Deliverables Delivered</h2>
+                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Project Outputs</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-brands fa-python" aria-hidden="true"></i> Reusable, commented Python synthesis script codebase</li>
-                        <li class="feature-item"><i class="fa-solid fa-images" aria-hidden="true"></i> 13 standardized annual map figures formatted for publication</li>
-                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> Structured gridded vector spatial datasets</li>
+                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> <span>Exported geodatabase feature class (<code>SelectedAddresses</code>: 3,700 matched points)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-draw-polygon" aria-hidden="true"></i> <span>500-metre Ancaster City Property buffer polygon layer</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-map" aria-hidden="true"></i> <span>High-contrast cartographic proximity exhibit with query summary metrics</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Key Findings &amp; Outcomes</h2>
+                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Summary &amp; Interpretation</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Automating map synthesis eliminated manual styling bottlenecks, ensuring exact symbol consistency across 13 years and allowing immediate regeneration whenever updated effort logs are supplied.
+                        Running a dissolved 500-metre spatial proximity selection around 199 Ancaster city-owned properties isolated exactly 3,700 nearby address points in a clean, repeatable geodatabase output.
                     </p>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0; padding-top: var(--space-8); border-top: 1px solid var(--border-color);">
-                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Case Studies</h2>
+                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Projects</h2>
                 <div class="related-grid">
                     <div class="capability-card">
-                        <h3>GIS Automation Services</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Python GeoPandas, Rasterio, PyQGIS atlases, and Earth Engine scripting.</p>
-                        <a href="../../services/gis-automation/" class="btn-secondary-geo">Explore GIS Automation Services</a>
+                        <h3>Spatial Analysis Services</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Geometric buffering, network isochrones, hotspot statistics, and spatial joins.</p>
+                        <a href="../../services/spatial-analysis/" class="btn-secondary-geo">Explore Spatial Analysis Services</a>
                     </div>
                     <div class="capability-card">
-                        <h3>Coastal Vulnerability Index (CVI)</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Examine companion coastal &amp; marine spatial indexing work.</p>
-                        <a href="../coastal-vulnerability-index-assessment/" class="btn-secondary-geo">Read CVI Case Study</a>
+                        <h3>Hamilton Open-Data Mapping</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">View the companion city-wide Hamilton map from which the 199 Ancaster properties were filtered.</p>
+                        <a href="../hamilton-municipal-open-data-mapping/" class="btn-secondary-geo">Read Open-Data Case Study</a>
                     </div>
                 </div>
             </section>
 
             <section class="cta-banner">
-                <h2>Automate Your Multi-Year GIS Figures &amp; Spatial Pipelines</h2>
-                <p>Share your tabular coordinates, NetCDF grids, or manual QGIS steps for clean Python automation.</p>
+                <h2>Need Metric Buffer Analysis or Spatial Point Selection?</h2>
+                <p>Send your point, line, or polygon datasets and target buffer radii for clean geodatabase selection and cartographic exhibits.</p>
                 <div class="cta-buttons">
-                    <a href="../../contact/?service=gis-automation" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a GIS Automation Quote</a>
+                    <a href="../../contact/?service=spatial-analysis" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a Spatial Analysis Quote</a>
                     <a href="../../projects/" class="btn-secondary-geo"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Browse All Case Studies</a>
                 </div>
             </section>
@@ -329,6 +353,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

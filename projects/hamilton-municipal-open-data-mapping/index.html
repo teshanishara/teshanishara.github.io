@@ -3,27 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hydrological Terrain &amp; Slope GIS Case Study | GeoPhoenix</title>
-    <meta name="description" content="Case study: Zevenbergen-Thorne slope derivation, Topographic Wetness Index (TWI), SPI, and D8 flow accumulation for terrain stability mapping.">
+    <title>Hamilton Municipal Open-Data GIS Mapping | GeoPhoenix</title>
+    <meta name="description" content="Hamilton, Ontario municipal open-data point-feature GIS map in NAD83 UTM Zone 17N (EPSG:26917) displaying 2,304 city properties and 45,500 address points.">
     <meta name="author" content="Teshan Ishara">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://geophoenixgis.com/projects/hydrological-terrain-slope-stability/">
+    <link rel="canonical" href="https://geophoenixgis.com/projects/hamilton-municipal-open-data-mapping/">
 
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="article">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="GeoPhoenix GIS">
-    <meta property="og:title" content="Hydrological Terrain &amp; Slope GIS Case Study | GeoPhoenix">
-    <meta property="og:description" content="Multi-criteria terrain slope stability and hydrological flow routing assessment using QGIS and SAGA GIS.">
-    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/slope-analysis.webp">
-    <meta property="og:image:alt" content="Hydrological terrain slope stability evaluation GIS map">
-    <meta property="og:url" content="https://geophoenixgis.com/projects/hydrological-terrain-slope-stability/">
+    <meta property="og:title" content="Hamilton Municipal Open-Data GIS Mapping | GeoPhoenix">
+    <meta property="og:description" content="Municipal open-data point-feature mapping for the City of Hamilton, Ontario in NAD83 / UTM Zone 17N (EPSG:26917).">
+    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/hamilton-city-overview.webp">
+    <meta property="og:image:alt" content="City of Hamilton Municipal Open Data Overview map in UTM NAD 1983 Zone 17N plotting 2,304 city-owned properties and 45,500 address points">
+    <meta property="og:url" content="https://geophoenixgis.com/projects/hamilton-municipal-open-data-mapping/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Hydrological Terrain &amp; Slope GIS Case Study | GeoPhoenix">
-    <meta name="twitter:description" content="Zevenbergen-Thorne slope, TWI, SPI, and D8 flow routing terrain modeling in QGIS and SAGA GIS.">
-    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/slope-analysis.webp">
+    <meta name="twitter:title" content="Hamilton Municipal Open-Data GIS Mapping | GeoPhoenix">
+    <meta name="twitter:description" content="Municipal open-data point-feature mapping for the City of Hamilton, Ontario in NAD83 / UTM Zone 17N (EPSG:26917).">
+    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/hamilton-city-overview.webp">
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="../../assets/geophoenix-logo.jpg">
@@ -32,50 +32,73 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage & Article -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
+{
+    "@context": "https://schema.org",
+    "@graph": [
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://geophoenixgis.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://geophoenixgis.com/projects/" },
-            { "@type": "ListItem", "position": 3, "name": "Hydrological Terrain & Slope Stability", "item": "https://geophoenixgis.com/projects/hydrological-terrain-slope-stability/" }
-          ]
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://geophoenixgis.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Projects",
+                    "item": "https://geophoenixgis.com/projects/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Hamilton Open-Data Mapping",
+                    "item": "https://geophoenixgis.com/projects/hamilton-municipal-open-data-mapping/"
+                }
+            ]
         },
         {
-          "@type": "WebPage",
-          "@id": "https://geophoenixgis.com/projects/hydrological-terrain-slope-stability/#webpage",
-          "url": "https://geophoenixgis.com/projects/hydrological-terrain-slope-stability/",
-          "name": "Hydrological Terrain & Slope GIS Case Study | GeoPhoenix",
-          "isPartOf": { "@id": "https://geophoenixgis.com/#website" }
+            "@type": "WebPage",
+            "@id": "https://geophoenixgis.com/projects/hamilton-municipal-open-data-mapping/#webpage",
+            "url": "https://geophoenixgis.com/projects/hamilton-municipal-open-data-mapping/",
+            "name": "Hamilton Municipal Open-Data GIS Mapping | GeoPhoenix",
+            "isPartOf": {
+                "@id": "https://geophoenixgis.com/#website"
+            }
         },
         {
-          "@type": "Article",
-          "headline": "Hydrological Terrain & Slope Stability Evaluation — Spatial Modeling Case Study",
-          "description": "Evaluating terrain slope susceptibility and concentrated surface runoff paths via Zevenbergen-Thorne slope, TWI, SPI, and D8 flow accumulation.",
-          "image": "https://geophoenixgis.com/assets/projects/slope-analysis.webp",
-          "datePublished": "2026-12-05",
-          "dateModified": "2026-12-05",
-          "author": { "@id": "https://geophoenixgis.com/#founder" },
-          "publisher": { "@id": "https://geophoenixgis.com/#organization" },
-          "mainEntityOfPage": { "@id": "https://geophoenixgis.com/projects/hydrological-terrain-slope-stability/#webpage" }
+            "@type": "Article",
+            "headline": "Hamilton Municipal Open-Data GIS Mapping",
+            "description": "Municipal open-data GIS mapping in Hamilton, Ontario projecting 2,304 City-Owned Properties, 45,500 Address Points, and 199 filtered Ancaster properties in UTM NAD83 Zone 17N.",
+            "image": "https://geophoenixgis.com/assets/projects/hamilton-city-overview.webp",
+            "datePublished": "2026-12-05",
+            "dateModified": "2026-12-05",
+            "author": {
+                "@id": "https://geophoenixgis.com/#founder"
+            },
+            "publisher": {
+                "@id": "https://geophoenixgis.com/#organization"
+            },
+            "mainEntityOfPage": {
+                "@id": "https://geophoenixgis.com/projects/hamilton-municipal-open-data-mapping/#webpage"
+            }
         }
-      ]
-    }
+    ]
+}
     </script>
 </head>
 <body>
@@ -134,9 +157,9 @@
                 </div>
                 <a href="../../projects/" class="nav-link active">Projects</a>
                 <a href="../../about/" class="nav-link">About</a>
-                <a href="../../contact/?service=spatial-analysis" class="nav-link contact-btn">Request a Quote</a>
+                <a href="../../contact/?service=gis-mapping" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -153,21 +176,21 @@
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
                     <li class="breadcrumb-item"><a href="../../projects/">Projects</a></li>
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
-                    <li class="breadcrumb-item active" aria-current="page">Terrain &amp; Slope Stability</li>
+                    <li class="breadcrumb-item active" aria-current="page">Hamilton Open-Data Mapping</li>
                 </ol>
             </nav>
 
             <div class="page-hero-content">
-                <span class="page-badge"><i class="fa-solid fa-mountain" aria-hidden="true"></i> Spatial Analysis Case Study</span>
-                <h1 class="page-hero-title">Hydrological Terrain &amp; Slope Stability Evaluation</h1>
+                <span class="page-badge"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> Municipal GIS Mapping Case Study</span>
+                <h1 class="page-hero-title">Hamilton Municipal Open-Data GIS Mapping</h1>
                 <p class="page-hero-subtitle">
-                    Evaluating steep-terrain geotechnical constraints and concentrated surface runoff channels using hydro-conditioned DEMs, Topographic Wetness Index (TWI), Stream Power Index (SPI), and D8 flow accumulation.
+                    Metric point-feature spatial overview for the City of Hamilton, Ontario (Assignment 1 project) unifying 2,304 City-Owned Property points, 45,500 Address Points, and 199 filtered Ancaster properties in UTM NAD 1983 Zone 17N (EPSG:26917).
                 </p>
                 <div class="case-badge-bar" style="margin-top: var(--space-4);">
-                    <span class="meta-pill"><strong>Algorithms:</strong> Zevenbergen-Thorne, TWI, SPI</span>
-                    <span class="meta-pill"><strong>Routing:</strong> D8 Flow Accumulation</span>
-                    <span class="meta-pill"><strong>Tools:</strong> QGIS &amp; SAGA GIS</span>
-                    <span class="meta-pill"><strong>Outputs:</strong> Hazard Raster &amp; Streams</span>
+                    <span class="meta-pill"><strong>Location:</strong> Hamilton, Ontario, Canada</span>
+                    <span class="meta-pill"><strong>Projection:</strong> UTM NAD 1983 Zone 17N (EPSG:26917)</span>
+                    <span class="meta-pill"><strong>Properties:</strong> 2,304 City-Owned (199 Ancaster)</span>
+                    <span class="meta-pill"><strong>Address Points:</strong> 45,500 Features</span>
                 </div>
             </div>
         </div>
@@ -180,89 +203,90 @@
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Project Overview &amp; Objective</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Infrastructure siting and upland development require clear screening of unstable hillsides and erosive drainage gullies. This terrain study synthesizes gradient classes with subsurface moisture saturation proxies to flag hazard corridors before ground engineering.
+                        Combining city-wide asset inventories with dense civic addressing requires consistent metric projection and legible point symbology over a topographic reference basemap. This municipal open-data mapping project organizes City of Hamilton public point datasets into a clean city-wide overview and prepares a filtered Ancaster subset for proximity querying.
                     </p>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Spatial Problem Solved</h2>
+                    <h2><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Technical Scope &amp; Approach</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Looking at slope percentage alone misses convergent valley hollows where saturation weakens soil shear strength during storms. Integrating Topographic Wetness Index (TWI) and Stream Power Index (SPI) captures both steepness and water accumulation physics.
+                        Plotting 45,500 address points alongside 2,304 city-owned property locations across a large metropolitan area can quickly clutter a layout if marker sizing, layering order, and attribute filtering are not controlled carefully.
                     </p>
                 </div>
             </div>
 
             <figure class="case-figure">
-                <img src="../../assets/projects/slope-analysis.webp" alt="Hydrological terrain slope stability and runoff hazard classification map" width="1200" height="849" decoding="async">
-                <figcaption>Figure 1: Reclassified slope stability gradient and terrain hydrology vulnerability output (click map to zoom).</figcaption>
+                <img src="../../assets/projects/hamilton-city-overview.webp" alt="City of Hamilton Municipal Open Data Overview map in UTM NAD 1983 Zone 17N plotting 2,304 city-owned properties and 45,500 address points" width="800" height="618" decoding="async">
+                <figcaption>Figure 1: City of Hamilton Municipal Open Data Overview plotting 2,304 City-Owned Properties and 45,500 Address Points in UTM NAD 1983 Zone 17N (click map to zoom).</figcaption>
             </figure>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Data Sources</h2>
+                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Open Data Sources (Shown on Map)</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> High-resolution Digital Elevation Model (DEM) terrain grid</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Soil texture permeability &amp; land cover context layers</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Regional precipitation intensity reference grids</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>City of Hamilton Open Data Portal &mdash; City-Owned Properties point layer (2,304 features)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>City of Hamilton Open Data Portal &mdash; Address Points shapefile (45,500 features)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Esri / community topographic reference basemap (Ontario, Canada)</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-gears" aria-hidden="true"></i> Software &amp; Technical Methods</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> QGIS &amp; SAGA GIS Terrain Analysis Hydrology module</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Wang &amp; Liu sink-filling &amp; D8 flow accumulation routing</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Zevenbergen-Thorne slope, TWI, and SPI raster derivations</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Projection standardization to UTM NAD 1983 Zone 17N (<code>EPSG:26917</code>)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Attribute query filtering isolating 199 Ancaster city-owned property points</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Layered point hierarchy separating municipal assets from civic address points</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Print-ready map layout with North arrow, metric scale bar (0&ndash;12 km), legend, and data summary card</span></li>
                     </ul>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0;">
-                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step GIS Processing Workflow</h2>
+                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step Workflow</h2>
                 <ol class="case-workflow-list">
-                    <li><strong>1. DEM Pit Filling:</strong> Removed spurious digital sinks using Wang &amp; Liu conditioning so overland drainage paths flow continuously across the catchment.</li>
-                    <li><strong>2. Terrain Morphometry:</strong> Derived Zevenbergen-Thorne slope angle, aspect, and plan/profile curvature layers across the project grid.</li>
-                    <li><strong>3. Hydrological Indices:</strong> Computed specific catchment area, Topographic Wetness Index (TWI = ln(a / tan(b))), and Stream Power Index (SPI).</li>
-                    <li><strong>4. Multi-Criteria Hazard Tiering:</strong> Weighted slope thresholds with drainage saturation and extracted stream network polylines into clean GIS layers.</li>
+                    <li><strong>1. Open Data Acquisition &amp; CRS Alignment:</strong> Loaded the City-Owned Properties (2,304 features) and Address Points (45,500 points) layers from the City of Hamilton Open Data Portal and verified alignment in UTM NAD 1983 Zone 17N (<code>EPSG:26917</code>).</li>
+                    <li><strong>2. Attribute Filtering for Ancaster:</strong> Filtered the municipal properties dataset by community attribute to isolate the 199 Ancaster City Properties subset.</li>
+                    <li><strong>3. Cartographic Composition:</strong> Styled contrasting point symbols over an Esri topographic basemap and added the Data Collection summary panel, legend, scale bar, and North arrow.</li>
+                    <li><strong>4. Downstream Proximity Preparation:</strong> Organized the filtered 199 Ancaster property layer and 45,500 address points in a project geodatabase for companion 500 m buffer analysis.</li>
                 </ol>
             </section>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Deliverables Delivered</h2>
+                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Project Outputs</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Classified slope hazard GeoTIFF &amp; continuous TWI/SPI rasters</li>
-                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> Hydrological stream network &amp; sub-basin vectors (`.gpkg`)</li>
-                        <li class="feature-item"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Multi-tier geotechnical feasibility cartographic exhibit</li>
+                        <li class="feature-item"><i class="fa-solid fa-map" aria-hidden="true"></i> <span>Publication-style municipal open-data overview map layout (UTM NAD83 Zone 17N)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-filter" aria-hidden="true"></i> <span>Filtered Ancaster municipal property subset (199 features)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> <span>Structured GIS point layers prepared for 500 m proximity querying</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Key Findings &amp; Outcomes</h2>
+                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Summary &amp; Interpretation</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Overlaying D8 drainage hollows with steep gradient tiers isolated critical high-runoff slope transitions, helping engineering planners route access corridors along lower-hazard ridge contours.
+                        Standardizing all municipal open-data point layers in EPSG:26917 and isolating the 199 Ancaster properties created a clean metric baseline directly supporting the companion 500 m address proximity selection workflow.
                     </p>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0; padding-top: var(--space-8); border-top: 1px solid var(--border-color);">
-                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Case Studies</h2>
+                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Projects</h2>
                 <div class="related-grid">
                     <div class="capability-card">
-                        <h3>Spatial Analysis Services</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Site suitability modeling, geostatistical interpolation, and terrain modeling.</p>
-                        <a href="../../services/spatial-analysis/" class="btn-secondary-geo">Explore Spatial Analysis Services</a>
+                        <h3>GIS Mapping Services</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Explore thematic cartography, open-data integration, and CRS standardization in QGIS and ArcGIS Pro.</p>
+                        <a href="../../services/gis-mapping/" class="btn-secondary-geo">Explore GIS Mapping Services</a>
                     </div>
                     <div class="capability-card">
-                        <h3>Environmental GIS Services</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Explore watershed delineation, HAND flood risk mapping, and coastal CVI studies.</p>
-                        <a href="../../services/environmental-gis/" class="btn-secondary-geo">Explore Environmental GIS Services</a>
+                        <h3>500m Property Buffer Analysis</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">See how the 199 Ancaster property points were buffered at 500 m to select 3,700 nearby address points.</p>
+                        <a href="../hamilton-property-buffer-proximity-analysis/" class="btn-secondary-geo">Read Buffer Proximity Study</a>
                     </div>
                 </div>
             </section>
 
             <section class="cta-banner">
-                <h2>Commission Terrain Modeling or Watershed Slope Analysis</h2>
-                <p>Send your DEM extent or site boundary for hydro-conditioned slope, TWI, and catchment analysis.</p>
+                <h2>Need Municipal Open-Data Mapping or Asset Overview Exhibits?</h2>
+                <p>Share your civic point inventories, address tables, or shapefiles for clear metric cartography and attribute filtering.</p>
                 <div class="cta-buttons">
-                    <a href="../../contact/?service=spatial-analysis" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a Spatial Analysis Quote</a>
+                    <a href="../../contact/?service=gis-mapping" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a GIS Mapping Quote</a>
                     <a href="../../projects/" class="btn-secondary-geo"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Browse All Case Studies</a>
                 </div>
             </section>
@@ -329,6 +353,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

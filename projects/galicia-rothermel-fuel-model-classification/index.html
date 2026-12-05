@@ -3,26 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wildfire Fuel &amp; Moisture Remote Sensing Study | GeoPhoenix</title>
-    <meta name="description" content="Case study: Landsat 8 NDMI vegetative moisture deficit, Band 10 thermal data, and SRTM 30m slope stratification for forest fire fuel mapping.">
+    <title>Rothermel Fuel Model Mapping — Galicia, Spain | GeoPhoenix</title>
+    <meta name="description" content="Cartographic Rothermel surface fuel model classification map for a study area in Galicia, northwestern Spain, displaying classes 0, 1, and 8.">
     <meta name="author" content="Teshan Ishara">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://geophoenixgis.com/projects/forest-wildfire-fuel-moisture-mapping/">
+    <link rel="canonical" href="https://geophoenixgis.com/projects/galicia-rothermel-fuel-model-classification/">
 
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="article">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="GeoPhoenix GIS">
-    <meta property="og:title" content="Wildfire Fuel &amp; Moisture Remote Sensing Study | GeoPhoenix">
-    <meta property="og:description" content="Landsat 8 OLI/TIRS NDMI moisture deficit and SRTM slope fuel load classification case study.">
+    <meta property="og:title" content="Rothermel Fuel Model Mapping — Galicia, Spain | GeoPhoenix">
+    <meta property="og:description" content="Spanish-language Rothermel surface fuel model vector map for Galicia, NW Spain classifying forest litter (8), grasslands (1), and non-combustible zones (0).">
     <meta property="og:image" content="https://geophoenixgis.com/assets/projects/fuel-model.webp">
-    <meta property="og:image:alt" content="Forest wildfire fuel model and canopy moisture deficit satellite map">
-    <meta property="og:url" content="https://geophoenixgis.com/projects/forest-wildfire-fuel-moisture-mapping/">
+    <meta property="og:image:alt" content="Spanish Rothermel surface fuel model map of a study area in Galicia, Spain showing Classes 8 Hojarasca forestal, 1 Pastizales, and 0 No Combustible">
+    <meta property="og:url" content="https://geophoenixgis.com/projects/galicia-rothermel-fuel-model-classification/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Wildfire Fuel &amp; Moisture Remote Sensing Study | GeoPhoenix">
-    <meta name="twitter:description" content="Landsat 8 OLI/TIRS NDMI and terrain fuel risk classification case study in QGIS and Python.">
+    <meta name="twitter:title" content="Rothermel Fuel Model Mapping — Galicia, Spain | GeoPhoenix">
+    <meta name="twitter:description" content="Spanish-language Rothermel surface fuel model vector map for Galicia, NW Spain classifying forest litter (8), grasslands (1), and non-combustible zones (0).">
     <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/fuel-model.webp">
 
     <!-- Favicon -->
@@ -32,50 +32,73 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage & Article -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
+{
+    "@context": "https://schema.org",
+    "@graph": [
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://geophoenixgis.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://geophoenixgis.com/projects/" },
-            { "@type": "ListItem", "position": 3, "name": "Forest Fire Fuel Model & Moisture Deficit", "item": "https://geophoenixgis.com/projects/forest-wildfire-fuel-moisture-mapping/" }
-          ]
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://geophoenixgis.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Projects",
+                    "item": "https://geophoenixgis.com/projects/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Galicia Fuel Model",
+                    "item": "https://geophoenixgis.com/projects/galicia-rothermel-fuel-model-classification/"
+                }
+            ]
         },
         {
-          "@type": "WebPage",
-          "@id": "https://geophoenixgis.com/projects/forest-wildfire-fuel-moisture-mapping/#webpage",
-          "url": "https://geophoenixgis.com/projects/forest-wildfire-fuel-moisture-mapping/",
-          "name": "Wildfire Fuel & Moisture Remote Sensing Study | GeoPhoenix",
-          "isPartOf": { "@id": "https://geophoenixgis.com/#website" }
+            "@type": "WebPage",
+            "@id": "https://geophoenixgis.com/projects/galicia-rothermel-fuel-model-classification/#webpage",
+            "url": "https://geophoenixgis.com/projects/galicia-rothermel-fuel-model-classification/",
+            "name": "Rothermel Fuel Model Mapping — Galicia, Spain | GeoPhoenix",
+            "isPartOf": {
+                "@id": "https://geophoenixgis.com/#website"
+            }
         },
         {
-          "@type": "Article",
-          "headline": "Forest Fire Fuel Model & Moisture Deficit — Landsat 8 Remote Sensing Case Study",
-          "description": "Wildfire fuel stratification combining Landsat 8 NDMI vegetative moisture deficits, thermal infrared metrics, and SRTM 30m terrain slope.",
-          "image": "https://geophoenixgis.com/assets/projects/fuel-model.webp",
-          "datePublished": "2026-12-05",
-          "dateModified": "2026-12-05",
-          "author": { "@id": "https://geophoenixgis.com/#founder" },
-          "publisher": { "@id": "https://geophoenixgis.com/#organization" },
-          "mainEntityOfPage": { "@id": "https://geophoenixgis.com/projects/forest-wildfire-fuel-moisture-mapping/#webpage" }
+            "@type": "Article",
+            "headline": "Rothermel Surface Fuel Model Classification — Galicia, Spain",
+            "description": "Rothermel surface fuel model vector classification map for a study area in Galicia, northwestern Spain depicting Class 8 (Forest litter), Class 1 (Grasslands), and Class 0 (Non-combustible).",
+            "image": "https://geophoenixgis.com/assets/projects/fuel-model.webp",
+            "datePublished": "2026-12-05",
+            "dateModified": "2026-12-05",
+            "author": {
+                "@id": "https://geophoenixgis.com/#founder"
+            },
+            "publisher": {
+                "@id": "https://geophoenixgis.com/#organization"
+            },
+            "mainEntityOfPage": {
+                "@id": "https://geophoenixgis.com/projects/galicia-rothermel-fuel-model-classification/#webpage"
+            }
         }
-      ]
-    }
+    ]
+}
     </script>
 </head>
 <body>
@@ -134,9 +157,9 @@
                 </div>
                 <a href="../../projects/" class="nav-link active">Projects</a>
                 <a href="../../about/" class="nav-link">About</a>
-                <a href="../../contact/?service=remote-sensing" class="nav-link contact-btn">Request a Quote</a>
+                <a href="../../contact/?service=environmental-gis" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -153,21 +176,21 @@
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
                     <li class="breadcrumb-item"><a href="../../projects/">Projects</a></li>
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
-                    <li class="breadcrumb-item active" aria-current="page">Wildfire Fuel Mapping</li>
+                    <li class="breadcrumb-item active" aria-current="page">Galicia Fuel Model</li>
                 </ol>
             </nav>
 
             <div class="page-hero-content">
-                <span class="page-badge"><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i> Remote Sensing Case Study</span>
-                <h1 class="page-hero-title">Forest Fire Fuel Model &amp; Canopy Moisture Deficit</h1>
+                <span class="page-badge"><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i> Environmental &amp; Forestry Cartography</span>
+                <h1 class="page-hero-title">Rothermel Surface Fuel Model Classification &mdash; Galicia, Spain</h1>
                 <p class="page-hero-subtitle">
-                    Mapping pre-fire vegetative fuel loads and moisture stress across forested topography by combining Landsat 8 NIR/SWIR spectral indices, thermal surface temperatures, and SRTM 30-meter slope models.
+                    Vector surface-fuel classification map (<em>Modelo de Combustible Superficial de Rothermel</em>) for a delineated study area in Galicia, northwestern Spain, symbolizing three Rothermel fuel categories alongside a national Spain locator inset.
                 </p>
                 <div class="case-badge-bar" style="margin-top: var(--space-4);">
-                    <span class="meta-pill"><strong>Sensor:</strong> Landsat 8 OLI/TIRS (30m)</span>
-                    <span class="meta-pill"><strong>Indices:</strong> NDMI &amp; Band 10 Thermal</span>
-                    <span class="meta-pill"><strong>Tools:</strong> QGIS &amp; Python</span>
-                    <span class="meta-pill"><strong>Outputs:</strong> Risk Surface &amp; Stats</span>
+                    <span class="meta-pill"><strong>Region:</strong> Galicia, NW Spain</span>
+                    <span class="meta-pill"><strong>Framework:</strong> Rothermel Surface Fuel Model</span>
+                    <span class="meta-pill"><strong>Mapped Classes:</strong> 3 Categories (0, 1, 8)</span>
+                    <span class="meta-pill"><strong>Language:</strong> Spanish Cartographic Layout</span>
                 </div>
             </div>
         </div>
@@ -180,89 +203,90 @@
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Project Overview &amp; Objective</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Seasonal wildfire preparedness depends on locating forest compartments where dry canopy foliage overlaps steep terrain that accelerates flame spread. This workflow classifies landscape fuel behavior categories alongside satellite-measured canopy moisture stress.
+                        Wildland fire planning frameworks group surface vegetation into standard Rothermel fuel behavior models to represent dominant ground cover types. This cartographic project maps three Rothermel surface fuel classes across a delineated study boundary in Galicia, northwestern Spain.
                     </p>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Analytical Challenge Solved</h2>
+                    <h2><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Technical Scope &amp; Approach</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Standard greenness metrics (NDVI) lag behind sudden seasonal drying. Integrating Shortwave Infrared (SWIR) bands through the Normalized Difference Moisture Index (NDMI) alongside Landsat thermal radiance and topographic slope gradient detects moisture stress early.
+                        Distinguishing non-combustible surfaces, herbaceous grasslands, and timber forest litter clearly within an irregular study boundary requires clean polygon boundary clipping, crisp categorical color separation, and geographic locator context.
                     </p>
                 </div>
             </div>
 
             <figure class="case-figure">
-                <img src="../../assets/projects/fuel-model.webp" alt="Forest fire fuel model classification and canopy moisture deficit remote sensing map" width="1200" height="849" decoding="async">
-                <figcaption>Figure 1: Classified forest fuel load distribution integrating Landsat 8 moisture deficit and terrain slope strata (click map to zoom).</figcaption>
+                <img src="../../assets/projects/fuel-model.webp" alt="Spanish Rothermel surface fuel model map of a study area in Galicia, Spain showing Classes 8 Hojarasca forestal, 1 Pastizales, and 0 No Combustible" width="800" height="566" decoding="async">
+                <figcaption>Figure 1: Modelo de Combustible Superficial de Rothermel vector map for a Galicia, Spain study area showing Classes 8 (Hojarasca forestal), 1 (Pastizales), and 0 (No Combustible) with an España locator inset (click map to zoom).</figcaption>
             </figure>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Data Sources</h2>
+                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Mapped Layers &amp; Legend Categories</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> USGS Landsat 8 OLI Surface Reflectance (Bands 5 NIR &amp; 6 SWIR-1)</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Landsat 8 TIRS Band 10 thermal infrared brightness anomaly layer</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> SRTM 30-meter Digital Elevation Model for slope &amp; aspect</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Delineated study area boundary polygon (<code>&Aacute;rea de Estudio</code>) in Galicia, northwestern Spain</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Class <code>8</code> &mdash; <em>Hojarasca forestal</em> (Forest litter)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Class <code>1</code> &mdash; <em>Pastizales</em> (Grasslands)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Class <code>0</code> &mdash; <em>No Combustible</em> (Non-combustible zones) plus national Spain (<code>Espa&ntilde;a</code>) locator inset</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-gears" aria-hidden="true"></i> Software &amp; Technical Methods</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Normalized Difference Moisture Index: NDMI = (NIR - SWIR1) / (NIR + SWIR1)</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Rothermel fuel class cross-coding in QGIS &amp; Python</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Slope-aspect hazard weighting &amp; zonal stand statistics</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Spatial clipping and topological structuring within the <code>&Aacute;rea de Estudio</code> polygon</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Rothermel categorical symbology differentiating forest litter, grassland, and non-combustible parcels</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Dual-frame layout integrating a regional Spain (<code>Espa&ntilde;a</code>) locator inset with leader lines</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Spanish-language cartographic styling with North arrow and legend hierarchy</span></li>
                     </ul>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0;">
-                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step GIS Processing Workflow</h2>
+                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step Workflow</h2>
                 <ol class="case-workflow-list">
-                    <li><strong>1. Multispectral Cloud Cleaning:</strong> Filtered Landsat 8 scenes over peak dry-season dates and applied QA pixel masking to remove atmospheric haze.</li>
-                    <li><strong>2. Moisture &amp; Thermal Index Calculation:</strong> Calculated 30m NDMI canopy moisture rasters and thermal Band 10 anomalies across forested stands.</li>
-                    <li><strong>3. Topographic Slope Stratification:</strong> Derived slope steepness and solar aspect exposure from SRTM elevation data to highlight uphill flame-spread corridors.</li>
-                    <li><strong>4. Fuel Model Cross-Coding &amp; Export:</strong> Combined fuel load types with moisture thresholds into classified combustion risk layers and stand-level area summaries.</li>
+                    <li><strong>1. Study Boundary Preparation:</strong> Loaded the Galicia study boundary polygon and aligned national Spain administrative context for the top-left locator frame.</li>
+                    <li><strong>2. Fuel Class Vector Symbology:</strong> Symbolized polygons according to three Rothermel surface fuel codes: Class 8 (Forest litter), Class 1 (Grasslands), and Class 0 (Non-combustible).</li>
+                    <li><strong>3. Locator Frame Linking:</strong> Configured the <code>Espa&ntilde;a</code> overview inset in the upper-left corner with callout leader lines pointing to the study location in Galicia.</li>
+                    <li><strong>4. Map Export:</strong> Balanced legend spacing, typography, and boundary stroke contrast for presentation output.</li>
                 </ol>
             </section>
 
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Deliverables Delivered</h2>
+                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Project Outputs</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Classified fuel risk &amp; NDMI GeoTIFF rasters (30m)</li>
-                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> Forest parcel risk GeoPackage &amp; zonal breakdown tables</li>
-                        <li class="feature-item"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> High-contrast cartographic fuel hazard exhibits</li>
+                        <li class="feature-item"><i class="fa-solid fa-map" aria-hidden="true"></i> <span>Spanish-language Rothermel Surface Fuel Model map figure for Galicia, Spain</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i> <span>Configured dual-frame layout with national <code>Espa&ntilde;a</code> locator inset</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Key Findings &amp; Outcomes</h2>
+                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Summary &amp; Interpretation</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        South-facing steep ridges coupled with depressed SWIR moisture indices emerged as top-priority fuel mitigation zones—demonstrating how multispectral indices augment static vegetation maps ahead of dry seasons.
+                        The completed classification exhibit separates forested litter stands (Class 8), grassland patches (Class 1), and non-combustible features (Class 0) across the study boundary in a clean categorical map ready for local forestry or land-management reference.
                     </p>
                 </div>
             </div>
 
             <section style="margin: var(--space-12) 0; padding-top: var(--space-8); border-top: 1px solid var(--border-color);">
-                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Case Studies</h2>
+                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Projects</h2>
                 <div class="related-grid">
                     <div class="capability-card">
-                        <h3>Remote Sensing Services</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Landsat/Sentinel processing, NDMI/NDVI indices, LST inversion, and LULC change detection.</p>
-                        <a href="../../services/remote-sensing/" class="btn-secondary-geo">Explore Remote Sensing Services</a>
+                        <h3>Environmental GIS Services</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Land-cover vector classification, conservation mapping, and forestry cartography.</p>
+                        <a href="../../services/environmental-gis/" class="btn-secondary-geo">Explore Environmental GIS</a>
                     </div>
                     <div class="capability-card">
-                        <h3>Hydrological Terrain &amp; Slope Model</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Examine DEM slope gradient, TWI, and D8 flow accumulation terrain modeling.</p>
-                        <a href="../hydrological-terrain-slope-stability/" class="btn-secondary-geo">Read Terrain &amp; Slope Case Study</a>
+                        <h3>Monte de Ancos Slope Map</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">View the companion Galicia DEM terrain slope analysis map for Monte de Ancos.</p>
+                        <a href="../monte-de-ancos-terrain-slope-analysis/" class="btn-secondary-geo">Read Monte de Ancos Study</a>
                     </div>
                 </div>
             </section>
 
             <section class="cta-banner">
-                <h2>Need Forest Fuel, Moisture, or Landsat Thermal Mapping?</h2>
-                <p>Send your study region boundary and seasonal window to scope a tailored satellite remote sensing workflow.</p>
+                <h2>Need Forestry, Land-Cover, or Regional Cartographic Exhibits?</h2>
+                <p>Share your vector land-cover classifications and regional boundaries for bilingual or localized map production.</p>
                 <div class="cta-buttons">
-                    <a href="../../contact/?service=remote-sensing" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a Remote Sensing Quote</a>
+                    <a href="../../contact/?service=environmental-gis" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request an Environmental GIS Quote</a>
                     <a href="../../projects/" class="btn-secondary-geo"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Browse All Case Studies</a>
                 </div>
             </section>
@@ -329,6 +353,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

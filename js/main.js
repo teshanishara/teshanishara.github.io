@@ -138,67 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // 6. Stats Count-Up Animation
-    const statsSection = document.querySelector('.stats-dashboard-panel') || document.querySelector('.stat-dashboard') || document.querySelector('.about-bento') || document.querySelector('.stats-section');
-    const counters = document.querySelectorAll('.counter');
-    const floatCounters = document.querySelectorAll('.counter-float');
-    let countersAnimated = false;
-
-    const startCounters = () => {
-        counters.forEach(counter => {
-            const target = +counter.getAttribute('data-target') || 0;
-            if (target <= 0) return;
-            const duration = 1200;
-            const stepTime = Math.max(Math.floor(duration / target), 15);
-            let current = 0;
-            const timer = setInterval(() => {
-                current += Math.ceil(target / 40);
-                if (current >= target) {
-                    counter.innerText = target;
-                    clearInterval(timer);
-                } else {
-                    counter.innerText = current;
-                }
-            }, stepTime);
-        });
-
-        floatCounters.forEach(counter => {
-            const target = parseFloat(counter.getAttribute('data-target')) || 0;
-            if (target <= 0) return;
-            const duration = 1200;
-            const steps = 30;
-            const increment = target / steps;
-            let current = 0;
-            let count = 0;
-            const timer = setInterval(() => {
-                current += increment;
-                count++;
-                if (count >= steps) {
-                    counter.innerText = target.toFixed(1);
-                    clearInterval(timer);
-                } else {
-                    counter.innerText = current.toFixed(1);
-                }
-            }, duration / steps);
-        });
-    };
-
-    if (statsSection && 'IntersectionObserver' in window) {
-        const statsObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting && !countersAnimated) {
-                    startCounters();
-                    countersAnimated = true;
-                }
-            });
-        }, { threshold: 0.2 });
-        statsObserver.observe(statsSection);
-    } else if (counters.length > 0) {
-        counters.forEach(c => { const t = c.getAttribute('data-target'); if (t) c.innerText = t; });
-        floatCounters.forEach(c => { const t = c.getAttribute('data-target'); if (t) c.innerText = t; });
-    }
-
-    // 7. Interactive FAQ Accordion with ARIA state
+    // 6. Interactive FAQ Accordion with ARIA state
     const faqQuestions = document.querySelectorAll('.faq-question');
     faqQuestions.forEach(btn => {
         btn.setAttribute('aria-expanded', btn.closest('.faq-item')?.classList.contains('open') ? 'true' : 'false');
@@ -477,41 +417,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // 13. Testimonials Carousel (if present)
-    const slides = document.querySelectorAll('.testimonial-slide');
-    const dots = document.querySelectorAll('.nav-dot');
-    let currentSlide = 0;
-    let slideInterval;
-
-    if (slides.length > 0) {
-        const showSlide = (index) => {
-            slides.forEach(slide => slide.classList.remove('active'));
-            dots.forEach(dot => dot.classList.remove('active'));
-            slides[index].classList.add('active');
-            if (dots[index]) dots[index].classList.add('active');
-            currentSlide = index;
-        };
-
-        const nextSlide = () => {
-            const next = (currentSlide + 1) % slides.length;
-            showSlide(next);
-        };
-
-        slideInterval = setInterval(nextSlide, 5000);
-
-        dots.forEach(dot => {
-            dot.addEventListener('click', () => {
-                clearInterval(slideInterval);
-                const idx = parseInt(dot.getAttribute('data-slide'), 10);
-                if (!Number.isNaN(idx) && slides[idx]) {
-                    showSlide(idx);
-                }
-                slideInterval = setInterval(nextSlide, 5000);
-            });
-        });
-    }
-
-    // 14. Amazon Books Slider Horizontal Arrow Navigation (if present)
+    // 13. Amazon Books Slider Horizontal Arrow Navigation (if present)
     const booksGrid = document.querySelector('.books-grid');
     const btnPrevBooks = document.getElementById('btn-prev-books');
     const btnNextBooks = document.getElementById('btn-next-books');

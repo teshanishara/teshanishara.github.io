@@ -849,70 +849,41 @@ textarea.form-control {
     }
 }
 
-.testimonials-slider-container {
-    max-width: 780px;
-    margin: 0 auto;
+/* Inline code formatting and CLS stability for async icon fonts */
+code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.88em;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1px 6px;
+    border-radius: 5px;
+    color: var(--accent-amber);
 }
 
-.testimonial-slide {
-    display: none;
-    background: var(--bg-card);
-    border: 1px solid var(--border-color);
-    border-radius: 18px;
-    padding: var(--space-8);
+.page-hero .fa-solid,
+.page-hero .fa-brands,
+.btn-primary-geo .fa-solid,
+.btn-primary-geo .fa-brands,
+.btn-secondary-geo .fa-solid,
+.btn-secondary-geo .fa-brands,
+.btn-whatsapp-geo .fa-solid,
+.btn-whatsapp-geo .fa-brands,
+.nav-link .fa-solid,
+.meta-pill .fa-solid,
+.capability-card h2 .fa-solid,
+.capability-card h3 .fa-solid,
+.capability-card h3 .fa-brands,
+.case-zoom-badge .fa-solid {
+    display: inline-block;
+    width: 1.15em;
     text-align: center;
+    flex-shrink: 0;
 }
 
-.testimonial-slide.active {
-    display: block;
-}
-
-.slide-quote {
-    font-size: 1.5rem;
-    color: var(--accent-orange);
-    margin-bottom: var(--space-4);
-    opacity: 0.8;
-}
-
-.testimonial-slide .testimonial-text {
-    font-size: 1.05rem;
-    line-height: 1.75;
-    color: var(--text-primary);
-    margin-bottom: var(--space-4);
-}
-
-.testimonial-slide .client-name {
-    font-family: var(--font-heading);
-    font-weight: 700;
-    font-size: 1rem;
-    color: var(--text-primary);
-    display: block;
-}
-
-.nav-dot {
-    min-width: 44px;
-    min-height: 44px;
-    padding: 0;
-    border: none;
-    background: transparent;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-}
-
-.nav-dot::after {
-    content: "";
-    width: 10px;
-    height: 10px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.35);
-    transition: width 0.25s ease, background-color 0.25s ease;
-}
-
-.nav-dot.active::after {
-    width: 26px;
-    background: var(--accent-orange);
+.breadcrumb-separator i {
+    display: inline-block;
+    width: 0.75em;
+    text-align: center;
 }
 
 /* 15. SERVICE CHALLENGES, INDUSTRIES & CASE STUDY DEEP-DIVE */

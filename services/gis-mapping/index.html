@@ -32,16 +32,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage, Service & FAQPage -->
     <script type="application/ld+json">
@@ -172,7 +172,7 @@
                 <a href="../../about/" class="nav-link">About</a>
                 <a href="../../contact/?service=gis-mapping" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -382,25 +382,25 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/hamilton-city-overview.webp" alt="City of Hamilton Municipal Cadastral Overview Map" width="1200" height="927" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/hamilton-city-overview.webp" alt="City of Hamilton Municipal Open Data Overview GIS Map" width="1200" height="927" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Area:</strong> Ontario, Canada</span>
-                                    <span class="meta-pill"><strong>Tool:</strong> ArcGIS Pro / QGIS</span>
+                                    <span class="meta-pill"><strong>Area:</strong> Hamilton, Ontario</span>
+                                    <span class="meta-pill"><strong>CRS:</strong> UTM NAD83 Zone 17N</span>
                                 </div>
-                                <h3 class="case-title">Municipal Cadastral &amp; Zoning Delineation</h3>
+                                <h3 class="case-title">Hamilton Municipal Open-Data GIS Mapping</h3>
                                 <p class="case-summary">
-                                    Publication-grade municipal overview for the City of Hamilton delineating parcel boundaries, conservation zones, and arterial road networks in NAD83 / UTM Zone 17N.
+                                    Metric point-feature municipal overview unifying 2,304 City-Owned Properties, 45,500 Address Points, and 199 filtered Ancaster properties in NAD83 / UTM Zone 17N (EPSG:26917).
                                 </p>
                                 <div class="case-specs">
                                     <div class="spec-item"><span class="spec-label">Projection</span><span class="spec-val">NAD83 / UTM Zone 17N</span></div>
-                                    <div class="spec-item"><span class="spec-label">Deliverable</span><span class="spec-val">300 DPI PDF, GeoPackage</span></div>
+                                    <div class="spec-item"><span class="spec-label">Scope</span><span class="spec-val">2,304 Properties / 45,500 Addresses</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/municipal-cadastral-zoning-hamilton/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Hamilton Cadastral Case Study</a>
+                            <a href="../../projects/hamilton-municipal-open-data-mapping/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Hamilton Case Study</a>
                         </div>
                     </div>
                 </div>
@@ -408,25 +408,25 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/hamilton-buffer-analysis.webp" alt="500m Conservation Buffer Proximity Mapping Example" width="1200" height="927" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/hamilton-buffer-analysis.webp" alt="500-metre Ancaster property buffer and address proximity selection map" width="1200" height="927" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Area:</strong> Ontario, Canada</span>
-                                    <span class="meta-pill"><strong>Focus:</strong> Compliance Cartography</span>
+                                    <span class="meta-pill"><strong>Area:</strong> Ancaster / Hamilton</span>
+                                    <span class="meta-pill"><strong>Focus:</strong> 500m Proximity Exhibit</span>
                                 </div>
-                                <h3 class="case-title">500m Environmental Proximity &amp; Parcel Map</h3>
+                                <h3 class="case-title">500m Property Buffer &amp; Address Proximity Map</h3>
                                 <p class="case-summary">
-                                    Cartographic exhibit isolating impacted urban parcels within 500-meter conservation setbacks, formatted for municipal planning and stakeholder clarity.
+                                    Cartographic exhibit buffering 199 Ancaster City-Owned Property points at 500 metres to select and highlight 3,700 nearby Address Points within NAD83 / UTM Zone 17N.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item"><span class="spec-label">Method</span><span class="spec-val">Multi-Layer Vector Overlay</span></div>
-                                    <div class="spec-item"><span class="spec-label">Deliverable</span><span class="spec-val">Print PDF &amp; Filtered Cadastre</span></div>
+                                    <div class="spec-item"><span class="spec-label">Method</span><span class="spec-val">500m Buffer &amp; Location Select</span></div>
+                                    <div class="spec-item"><span class="spec-label">Output</span><span class="spec-val">3,700 SelectedAddresses Features</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/environmental-buffer-proximity-analysis/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Buffer Proximity Case Study</a>
+                            <a href="../../projects/hamilton-property-buffer-proximity-analysis/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Buffer Proximity Case Study</a>
                         </div>
                     </div>
                 </div>
@@ -580,6 +580,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

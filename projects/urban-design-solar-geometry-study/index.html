@@ -3,27 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamilton Municipal Cadastral GIS Case Study | GeoPhoenix</title>
-    <meta name="description" content="Case study: municipal cadastral parcel boundary mapping, conservation zoning, and 300 DPI cartography in NAD83 UTM Zone 17N for Hamilton, Ontario.">
+    <title>Urban Design & Solar Geometry Site Study | GeoPhoenix</title>
+    <meta name="description" content="Urban design and solar-geometry site study featuring a 1:500 terraced courtyard site plan (10,875 m²), 15% south-facing slope, 63.5°/16.5° sun angles, and BauNVO metrics.">
     <meta name="author" content="Teshan Ishara">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://geophoenixgis.com/projects/municipal-cadastral-zoning-hamilton/">
+    <link rel="canonical" href="https://geophoenixgis.com/projects/urban-design-solar-geometry-study/">
 
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="article">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="GeoPhoenix GIS">
-    <meta property="og:title" content="Hamilton Municipal Cadastral GIS Case Study | GeoPhoenix">
-    <meta property="og:description" content="Municipal cadastral parcel mapping, conservation zone delineation, and 300 DPI thematic cartography in NAD83 UTM Zone 17N.">
-    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/hamilton-city-overview.webp">
-    <meta property="og:image:alt" content="Municipal cadastral and zoning overview map for the City of Hamilton">
-    <meta property="og:url" content="https://geophoenixgis.com/projects/municipal-cadastral-zoning-hamilton/">
+    <meta property="og:title" content="Urban Design & Solar Geometry Site Study | GeoPhoenix">
+    <meta property="og:description" content="DIN A1 urban design presentation board examining terraced courtyard massing on a 15% south-facing slope with seasonal sun angles and BauNVO density metrics.">
+    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/urban-design.webp">
+    <meta property="og:image:alt" content="DIN A1 urban design presentation board showing a 1:500 terraced courtyard neighborhood site plan, sections, solar angles, and BauNVO calculations">
+    <meta property="og:url" content="https://geophoenixgis.com/projects/urban-design-solar-geometry-study/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Hamilton Municipal Cadastral GIS Case Study | GeoPhoenix">
-    <meta name="twitter:description" content="Municipal cadastral parcel delineation and publication cartography in QGIS and ArcGIS Pro.">
-    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/hamilton-city-overview.webp">
+    <meta name="twitter:title" content="Urban Design & Solar Geometry Site Study | GeoPhoenix">
+    <meta name="twitter:description" content="DIN A1 urban design presentation board examining terraced courtyard massing on a 15% south-facing slope with seasonal sun angles and BauNVO density metrics.">
+    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/urban-design.webp">
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="../../assets/geophoenix-logo.jpg">
@@ -32,50 +32,73 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage & Article -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
+{
+    "@context": "https://schema.org",
+    "@graph": [
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://geophoenixgis.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://geophoenixgis.com/projects/" },
-            { "@type": "ListItem", "position": 3, "name": "Municipal Cadastral & Zoning Delineation", "item": "https://geophoenixgis.com/projects/municipal-cadastral-zoning-hamilton/" }
-          ]
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://geophoenixgis.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Projects",
+                    "item": "https://geophoenixgis.com/projects/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Urban Design & Solar Geometry",
+                    "item": "https://geophoenixgis.com/projects/urban-design-solar-geometry-study/"
+                }
+            ]
         },
         {
-          "@type": "WebPage",
-          "@id": "https://geophoenixgis.com/projects/municipal-cadastral-zoning-hamilton/#webpage",
-          "url": "https://geophoenixgis.com/projects/municipal-cadastral-zoning-hamilton/",
-          "name": "Hamilton Municipal Cadastral GIS Case Study | GeoPhoenix",
-          "isPartOf": { "@id": "https://geophoenixgis.com/#website" }
+            "@type": "WebPage",
+            "@id": "https://geophoenixgis.com/projects/urban-design-solar-geometry-study/#webpage",
+            "url": "https://geophoenixgis.com/projects/urban-design-solar-geometry-study/",
+            "name": "Urban Design & Solar Geometry Site Study | GeoPhoenix",
+            "isPartOf": {
+                "@id": "https://geophoenixgis.com/#website"
+            }
         },
         {
-          "@type": "Article",
-          "headline": "Municipal Cadastral & Zoning Delineation — City of Hamilton GIS Mapping Case Study",
-          "description": "Publication-grade municipal GIS overview mapping parcel boundaries, conservation zones, and arterial road corridors in NAD83 UTM Zone 17N.",
-          "image": "https://geophoenixgis.com/assets/projects/hamilton-city-overview.webp",
-          "datePublished": "2026-12-05",
-          "dateModified": "2026-12-05",
-          "author": { "@id": "https://geophoenixgis.com/#founder" },
-          "publisher": { "@id": "https://geophoenixgis.com/#organization" },
-          "mainEntityOfPage": { "@id": "https://geophoenixgis.com/projects/municipal-cadastral-zoning-hamilton/#webpage" }
+            "@type": "Article",
+            "headline": "Urban Design & Solar Geometry Site Study (Terraced Courtyard Neighborhood)",
+            "description": "Urban design and solar-geometry site study for a terraced courtyard neighborhood on a 10,875 m² site with 15% south-facing slope, summer/winter noon sun angles (63.5°/16.5°), and German BauNVO density calculations.",
+            "image": "https://geophoenixgis.com/assets/projects/urban-design.webp",
+            "datePublished": "2026-12-05",
+            "dateModified": "2026-12-05",
+            "author": {
+                "@id": "https://geophoenixgis.com/#founder"
+            },
+            "publisher": {
+                "@id": "https://geophoenixgis.com/#organization"
+            },
+            "mainEntityOfPage": {
+                "@id": "https://geophoenixgis.com/projects/urban-design-solar-geometry-study/#webpage"
+            }
         }
-      ]
-    }
+    ]
+}
     </script>
 </head>
 <body>
@@ -136,7 +159,7 @@
                 <a href="../../about/" class="nav-link">About</a>
                 <a href="../../contact/?service=gis-mapping" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -153,21 +176,21 @@
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
                     <li class="breadcrumb-item"><a href="../../projects/">Projects</a></li>
                     <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
-                    <li class="breadcrumb-item active" aria-current="page">Municipal Cadastral Mapping</li>
+                    <li class="breadcrumb-item active" aria-current="page">Urban Design &amp; Solar Geometry</li>
                 </ol>
             </nav>
 
             <div class="page-hero-content">
-                <span class="page-badge"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> GIS Mapping Case Study</span>
-                <h1 class="page-hero-title">Municipal Cadastral &amp; Zoning Delineation (Hamilton, Ontario)</h1>
+                <span class="page-badge"><i class="fa-solid fa-drafting-compass" aria-hidden="true"></i> Urban Design &amp; Site Planning Study</span>
+                <h1 class="page-hero-title">Urban Design &amp; Solar Geometry Site Study</h1>
                 <p class="page-hero-subtitle">
-                    Designing a high-clarity municipal planning overview uniting property parcel boundaries, protected environmental conservation polygons, and regional arterial transport corridors in NAD83 / UTM Zone 17N.
+                    Architectural and urban-design site study (DIN A1 Task 4 plate) for a terraced courtyard neighborhood across a 10,875 m&sup2; site on a 15% south-facing slope, pairing 1:500 site planning, 3D massing sections, seasonal noon sun angles (63.5&deg; / 16.5&deg;), and German BauNVO density calculations.
                 </p>
                 <div class="case-badge-bar" style="margin-top: var(--space-4);">
-                    <span class="meta-pill"><strong>Location:</strong> Hamilton, Ontario, Canada</span>
-                    <span class="meta-pill"><strong>CRS:</strong> NAD83 / UTM Zone 17N</span>
-                    <span class="meta-pill"><strong>Tools:</strong> ArcGIS Pro &amp; QGIS</span>
-                    <span class="meta-pill"><strong>Export:</strong> 300 DPI Vector PDF &amp; GeoPackage</span>
+                    <span class="meta-pill"><strong>Site Area:</strong> 10,875 m&sup2;</span>
+                    <span class="meta-pill"><strong>Topography:</strong> 15% South-Facing Slope</span>
+                    <span class="meta-pill"><strong>Sun Angles:</strong> 63.5&deg; Summer / 16.5&deg; Winter Noon</span>
+                    <span class="meta-pill"><strong>Planning Standard:</strong> German BauNVO (&sect;&sect; 17, 19, 20)</span>
                 </div>
             </div>
         </div>
@@ -176,100 +199,93 @@
     <main id="main-content" class="container">
         <article class="case-article-body">
 
-            <!-- Overview & Objective -->
             <div class="case-two-col">
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Project Overview &amp; Objective</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Urban planners and environmental reviewers need baseline exhibits where legal cadastral lines, conservation boundaries, and road infrastructure remain legible together without label collisions. The objective was to produce an authoritative city-wide planning overview paired with a topologically verified vector GeoPackage ready for downstream 500-meter setback screening.
+                        Site-scale neighborhood planning requires coordinating building massing, open courtyard space, terrain slope, and seasonal solar access on a unified graphic board. This DIN A1 presentation study documents the spatial layout of a terraced courtyard housing concept on a sloped parcel.
                     </p>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Spatial Problem Solved</h2>
+                    <h2><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Technical Scope &amp; Approach</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Municipal open datasets and conservation overlays frequently originate under mixed geographic (WGS84 / NAD83 CSRS) and projected coordinate grids with minor parcel polygon slivers. Consolidating multi-agency layers required strict datum unification, geometry validity checks, and tiered cartographic symbolization.
+                        Developing a 15% south-facing incline necessitates stepped building footprints so upper terraces do not cast excessive winter shadow onto lower courtyards. Cross-sections and solar altitude checks (63.5&deg; summer noon vs. 16.5&deg; winter noon) evaluate spacing alongside regulatory land-use intensity ratios under the German Federal Land Utilisation Ordinance (BauNVO).
                     </p>
                 </div>
             </div>
 
-            <!-- Primary Map Visualisation -->
             <figure class="case-figure">
-                <img src="../../assets/projects/hamilton-city-overview.webp" alt="Publication-grade municipal cadastral and zoning delineation map of Hamilton, Ontario" width="1200" height="927" decoding="async">
-                <figcaption>Figure 1: Municipal cadastral overview showing City of Hamilton boundary limits, road networks, and conservation zones (click map to zoom).</figcaption>
+                <img src="../../assets/projects/urban-design.webp" alt="DIN A1 urban design presentation board showing a 1:500 terraced courtyard neighborhood site plan, sections, solar angles, and BauNVO calculations" width="800" height="1133" decoding="async">
+                <figcaption>Figure 1: DIN A1 Urban Design presentation plate featuring a 1:500 terraced courtyard site plan, 3D massing, Cross-Section A-A, Longitudinal Section B-B, solar geometry checks, and BauNVO zoning metrics (click to zoom).</figcaption>
             </figure>
 
-            <!-- Data Sources & Methods -->
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Source Datasets</h2>
+                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Site Parameters &amp; Plan Components</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Municipal cadastral parcel boundaries &amp; city limits</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Provincial protected environmental conservation zone polygons</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Regional arterial &amp; collector road centerlines (OSM / municipal)</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Hydrography and urban context basemap layers</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Total project site area: 10,875 m&sup2; across a 15% south-facing slope</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>1:500 master site plan with contours, building footprints, and courtyard circulation</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Cross-Section A-A and Longitudinal Section B-B with seasonal noon solar rays (63.5&deg; / 16.5&deg;)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>German BauNVO Sections 17, 19, and 20 zoning parameters (GRZ I, GRZ II, GFZ)</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
                     <h2><i class="fa-solid fa-gears" aria-hidden="true"></i> Software &amp; Technical Methods</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> ArcGIS Pro &amp; QGIS 3.x cartographic layout engine</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Explicit reprojection into NAD83 / UTM Zone 17N (EPSG:26917)</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Geometry validity &amp; zero-overlap parcel topology verification</li>
-                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Scale-dependent rule-based symbology and dual locator insets</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Scale site drafting (1:500 plan view) paired with 3D isometric massing diagram</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Geometric solar altitude ray construction for summer and winter noon daylight screening</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Quantitative land-use intensity calculations: GRZ I (0.157), GRZ II (0.230), and GFZ (0.380)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> <span>Structured open-space and neighborhood circulation diagramming on a DIN A1 board</span></li>
                     </ul>
                 </div>
             </div>
 
-            <!-- Step-by-Step Workflow -->
             <section style="margin: var(--space-12) 0;">
-                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step GIS Processing Workflow</h2>
+                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step Workflow</h2>
                 <ol class="case-workflow-list">
-                    <li><strong>1. CRS Audit &amp; Reprojection:</strong> Audited source metadata and transformed all boundary, road, and conservation layers consistently into NAD83 / UTM Zone 17N for metric accuracy.</li>
-                    <li><strong>2. Topology &amp; Attribute Cleaning:</strong> Ran geometry repair tools to eliminate self-intersections and micro-slivers, and standardized zoning classification fields across the municipal database.</li>
-                    <li><strong>3. Cartographic Hierarchy &amp; Insets:</strong> Built multi-tier road casing, distinct semi-transparent conservation fills, perimeter coordinate graticules, and regional Ontario locator insets.</li>
-                    <li><strong>4. QA Verification &amp; Export:</strong> Checked print readability, north arrow, metric scale bar, and legend contrast before exporting 300 DPI vector PDFs and clean OGC GeoPackages.</li>
+                    <li><strong>1. Slope &amp; Footprint Layout:</strong> Established terraced building alignments perpendicular to the 15% south-facing contour gradient across the 10,875 m&sup2; parcel.</li>
+                    <li><strong>2. Section &amp; Solar Geometry Checks:</strong> Drafted Cross-Section A-A and Longitudinal Section B-B and plotted summer noon (63.5&deg;) and winter noon (16.5&deg;) sun-path angles across adjacent rooflines.</li>
+                    <li><strong>3. BauNVO Density Calculations:</strong> Calculated site coverage ratio excluding ancillary areas (GRZ I = 0.157), total coverage including ancillary structures (GRZ II = 0.230), and floor area ratio (GFZ = 0.380).</li>
+                    <li><strong>4. DIN A1 Synthesis Board:</strong> Combined plan view, 3D massing, structural open-space diagrams, and tabular density metrics into a single DIN A1 layout.</li>
                 </ol>
             </section>
 
-            <!-- Key Findings, Deliverables & Outcomes -->
             <div class="case-two-col">
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Deliverables Delivered</h2>
+                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Project Outputs</h2>
                     <ul class="feature-list" style="margin-top: 14px;">
-                        <li class="feature-item"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> 300 DPI print-ready Vector PDF planning overview</li>
-                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> Clean OGC GeoPackage (`.gpkg`) containing unified feature classes</li>
-                        <li class="feature-item"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Styled QGIS/ArcGIS project package with saved `.qml` symbology</li>
+                        <li class="feature-item"><i class="fa-solid fa-file-image" aria-hidden="true"></i> <span>High-resolution DIN A1 urban-design presentation plate (1:500 scale plan &amp; sections)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-sun" aria-hidden="true"></i> <span>Seasonal solar altitude section diagrams (63.5&deg; summer / 16.5&deg; winter noon)</span></li>
+                        <li class="feature-item"><i class="fa-solid fa-calculator" aria-hidden="true"></i> <span>BauNVO density calculation summary (GRZ I, GRZ II, GFZ)</span></li>
                     </ul>
                 </div>
                 <div class="capability-card">
-                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Key Findings &amp; Outcomes</h2>
+                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Summary &amp; Interpretation</h2>
                     <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
-                        Establishing a topologically valid, unified NAD83 GeoPackage eliminated alignment offsets between parcel outlines and natural heritage zones, providing the direct analytical foundation for the companion <a href="../environmental-buffer-proximity-analysis/" style="color: var(--accent-orange); text-decoration: underline;">500m Conservation Buffer Proximity Study</a>.
+                        Stepped terraced courtyards oriented toward the south allow daylight penetration even at the 16.5&deg; winter solstice noon angle while keeping built site coverage compact (GRZ I = 0.157, GFZ = 0.380) and preserving connected shared open space.
                     </p>
                 </div>
             </div>
 
-            <!-- Related Services & Case Studies -->
             <section style="margin: var(--space-12) 0; padding-top: var(--space-8); border-top: 1px solid var(--border-color);">
-                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Case Studies</h2>
+                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Projects</h2>
                 <div class="related-grid">
                     <div class="capability-card">
                         <h3>GIS Mapping Services</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Explore our full QGIS &amp; ArcGIS Pro cartography and spatial database capabilities.</p>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Site base mapping, topographic contours, and publication-grade planning layouts in QGIS and ArcGIS Pro.</p>
                         <a href="../../services/gis-mapping/" class="btn-secondary-geo">Explore GIS Mapping Services</a>
                     </div>
                     <div class="capability-card">
-                        <h3>500m Environmental Buffer Study</h3>
-                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">See how this municipal dataset powered parcel-level conservation proximity filtering.</p>
-                        <a href="../environmental-buffer-proximity-analysis/" class="btn-secondary-geo">Read Buffer Proximity Case Study</a>
+                        <h3>Hamilton Open-Data Mapping</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Inspect municipal open-data point mapping in NAD83 / UTM Zone 17N (EPSG:26917).</p>
+                        <a href="../hamilton-municipal-open-data-mapping/" class="btn-secondary-geo">Read Hamilton Case Study</a>
                     </div>
                 </div>
             </section>
 
-            <!-- CTA Banner -->
             <section class="cta-banner">
-                <h2>Need Municipal, Cadastral, or Planning Cartography?</h2>
-                <p>Share your shapefiles, CAD boundaries, or survey coordinates for publication-grade maps built to clear coordinate standards.</p>
+                <h2>Need Site Base Mapping or Planning Cartography?</h2>
+                <p>Share your site boundaries, CAD plans, or terrain contours for structured spatial layouts and slope exhibits.</p>
                 <div class="cta-buttons">
                     <a href="../../contact/?service=gis-mapping" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a GIS Mapping Quote</a>
                     <a href="../../projects/" class="btn-secondary-geo"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Browse All Case Studies</a>
@@ -338,6 +354,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

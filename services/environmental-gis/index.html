@@ -32,16 +32,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.1">
 
     <!-- Structured Data: BreadcrumbList, WebPage, Service & FAQPage -->
     <script type="application/ld+json">
@@ -172,7 +172,7 @@
                 <a href="../../about/" class="nav-link">About</a>
                 <a href="../../contact/?service=environmental-gis" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -214,7 +214,7 @@
                 <span class="section-subtitle">Ecological Domain Expertise</span>
                 <h2>Defensible Coastal, Flood &amp; Watershed Spatial Modeling</h2>
                 <p>
-                    Coastal zones and river catchments involve physical mechanics that generic mapping fails to capture. Founded by a specialist holding a BSc (Hons) in Fisheries &amp; Marine Sciences with UK research collaboration experience, GeoPhoenix pairs oceanographic and hydrological context with reproducible geoprocessing.
+                    Coastal zones and river catchments involve physical mechanics that generic mapping fails to capture. Founded by a specialist holding a BSc (Hons) in Fisheries &amp; Marine Sciences with academic research and applied GIS experience since 2020, GeoPhoenix pairs ecological context with reproducible geoprocessing.
                 </p>
                 <p>
                     We quantify shoreline exposure using the 6-variable USGS Coastal Vulnerability Index (CVI), prepare hydro-conditioned DEMs for watershed and Height Above Nearest Drainage (HAND) flood hazard mapping, and synthesize multi-year fisheries and marine spatial planning layers.
@@ -227,7 +227,7 @@
                     <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> QGIS, SAGA GIS, WhiteboxTools &amp; GRASS D8 hydrology</li>
                     <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Height Above Nearest Drainage (HAND) flood hazard screening</li>
                     <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Marine Spatial Planning (MSP) &amp; gridded vessel effort mapping</li>
-                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Python environmental pipelines (`GeoPandas`, `Rasterio`, `Cartopy`)</li>
+                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Python environmental pipelines (<code>GeoPandas</code>, <code>Rasterio</code>, <code>Cartopy</code>)</li>
                 </ul>
             </div>
         </section>
@@ -382,25 +382,25 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/coastal-vulnerability-cvi.webp" alt="Coastal Vulnerability Index CVI and Environmental Risk Mapping" width="1200" height="1041" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/coastal-vulnerability-cvi.webp" alt="Python coastal vulnerability mapping demonstration over Sri Lanka coastline segments" width="1200" height="1041" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Domain:</strong> Coastal Resilience</span>
-                                    <span class="meta-pill"><strong>Method:</strong> USGS CVI Framework</span>
+                                    <span class="meta-pill"><strong>Type:</strong> Methodology Demo</span>
+                                    <span class="meta-pill"><strong>Stack:</strong> Python / GeoPandas</span>
                                 </div>
-                                <h3 class="case-title">Coastal Vulnerability Index (CVI) Assessment</h3>
+                                <h3 class="case-title">Python Coastal Vulnerability Mapping Demo</h3>
                                 <p class="case-summary">
-                                    Six-variable coastal hazard index ranking shoreline reaches by relative erosion, wave, tide, slope, geomorphology, and sea-level exposure.
+                                    Illustrative Python cartographic workflow segmenting Natural Earth Sri Lanka coastline geometry into 2,200 m reaches with synthetic ordinal parameters and schematic buffers.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item"><span class="spec-label">Parameters</span><span class="spec-val">6 Physical Metrics (1–5 Tiers)</span></div>
-                                    <div class="spec-item"><span class="spec-label">Output</span><span class="spec-val">Risk Vector (.gpkg), Map Atlas</span></div>
+                                    <div class="spec-item"><span class="spec-label">Segments</span><span class="spec-val">2,200 m (EPSG:32644)</span></div>
+                                    <div class="spec-item"><span class="spec-label">Data Nature</span><span class="spec-val">Synthetic Methodology Demo</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/coastal-vulnerability-index-assessment/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read CVI Case Study</a>
+                            <a href="../../projects/coastal-vulnerability-mapping-demo/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Coastal Demo Study</a>
                         </div>
                     </div>
                 </div>
@@ -408,25 +408,25 @@
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/indian-ocean-fishing-hours.webp" alt="Indian Ocean Gridded Fishing Effort Spatiotemporal Analysis Map" width="1200" height="1003" loading="lazy" decoding="async">
+                            <img src="../../assets/projects/indian-ocean-fishing-hours.webp" alt="2024 Indian Ocean gridded marine fishing effort research figure with EEZ overlays" width="1200" height="1003" loading="lazy" decoding="async">
                             <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Scope:</strong> Indian Ocean Basin</span>
-                                    <span class="meta-pill"><strong>Method:</strong> 1-Degree Gridded Synthesis</span>
+                                    <span class="meta-pill"><strong>Scope:</strong> Indian Ocean (2024)</span>
+                                    <span class="meta-pill"><strong>Metric:</strong> log(1 + total fishing_hours)</span>
                                 </div>
-                                <h3 class="case-title">Automated Decadal Marine Map Synthesis</h3>
+                                <h3 class="case-title">Indian Ocean Marine Fishing Effort Analysis (2024)</h3>
                                 <p class="case-summary">
-                                    13-year spatiotemporal synthesis of gridded fishing vessel effort across the Indian Ocean supporting marine spatial assessment.
+                                    Scientific marine geospatial visualization mapping gridded 2024 Indian Ocean vessel effort alongside Exclusive Economic Zone (EEZ) maritime boundaries.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item"><span class="spec-label">Timeframe</span><span class="spec-val">2013–2025 Annual Effort</span></div>
-                                    <div class="spec-item"><span class="spec-label">Deliverable</span><span class="spec-val">Gridded Layers &amp; Python Atlas</span></div>
+                                    <div class="spec-item"><span class="spec-label">Extent</span><span class="spec-val">~20&deg;E&ndash;120&deg;E, 55&deg;S&ndash;35&deg;N</span></div>
+                                    <div class="spec-item"><span class="spec-label">Overlays</span><span class="spec-val">EEZ Maritime Boundaries</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/indian-ocean-marine-fishing-effort-pipeline/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Marine Effort Case Study</a>
+                            <a href="../../projects/indian-ocean-marine-fishing-effort-research/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Marine Research Study</a>
                         </div>
                     </div>
                 </div>
@@ -580,6 +580,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.1"></script>
 </body>
 </html>

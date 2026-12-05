@@ -32,16 +32,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../css/variables.css?v=5.0">
-    <link rel="stylesheet" href="../css/base.css?v=5.0">
-    <link rel="stylesheet" href="../css/portfolio.css?v=5.0">
-    <link rel="stylesheet" href="../css/site-enhancements.css?v=5.0">
-    <link rel="stylesheet" href="../css/animations.css?v=5.0">
+    <link rel="stylesheet" href="../css/variables.css?v=5.1">
+    <link rel="stylesheet" href="../css/base.css?v=5.1">
+    <link rel="stylesheet" href="../css/portfolio.css?v=5.1">
+    <link rel="stylesheet" href="../css/site-enhancements.css?v=5.1">
+    <link rel="stylesheet" href="../css/animations.css?v=5.1">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -171,7 +171,7 @@
                 <a href="../about/" class="nav-link">About</a>
                 <a href="../contact/" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-controls="nav-menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -218,7 +218,7 @@
             <div class="case-card">
                 <div class="case-card-inner">
                     <div class="case-card-img-wrap" style="cursor: default;">
-                        <img src="../assets/projects/hamilton-city-overview.webp" alt="Municipal GIS mapping and thematic cartography deliverable" width="1200" height="927" loading="lazy" decoding="async">
+                        <img src="../assets/projects/hamilton-city-overview.webp" alt="City of Hamilton municipal open-data point-feature GIS map" width="1200" height="927" loading="lazy" decoding="async">
                     </div>
                     <div class="case-card-content">
                         <div>
@@ -228,7 +228,7 @@
                             </div>
                             <h3 class="case-title">1. GIS Mapping &amp; Thematic Cartography</h3>
                             <p class="case-summary">
-                                Publication-quality map production, cadastral boundary digitization, municipal infrastructure networks, and OGC-structured spatial database preparation (GeoPackage / PostGIS) for research publications and engineering briefs.
+                                Publication-quality map production, open-data integration, municipal asset and boundary digitization, and OGC-structured spatial database preparation (GeoPackage / PostGIS) for research publications and engineering briefs.
                             </p>
                             <div class="case-specs">
                                 <div class="spec-item">
@@ -237,7 +237,7 @@
                                 </div>
                                 <div class="spec-item">
                                     <span class="spec-label">Key Applications</span>
-                                    <span class="spec-val">Urban Zoning, Infrastructure, Research Figures</span>
+                                    <span class="spec-val">Municipal Assets, Site Plans, Research Figures</span>
                                 </div>
                             </div>
                         </div>
@@ -253,7 +253,7 @@
             <div class="case-card">
                 <div class="case-card-inner">
                     <div class="case-card-img-wrap" style="cursor: default;">
-                        <img src="../assets/projects/urban-design.webp" alt="Satellite remote sensing and Sentinel-2 NDVI analysis" width="800" height="1133" loading="lazy" decoding="async">
+                        <img src="../assets/projects/fuel-model.webp" alt="Galicia Rothermel surface fuel model vector map showing Classes 8, 1, and 0" width="1200" height="849" loading="lazy" decoding="async">
                     </div>
                     <div class="case-card-content">
                         <div>
@@ -263,7 +263,7 @@
                             </div>
                             <h3 class="case-title">2. Remote Sensing &amp; Satellite Imagery Analysis</h3>
                             <p class="case-summary">
-                                Calibrated orbital analytics: Land Surface Temperature (LST) derivation, vegetation and built-up indices (NDVI, NDBI, NDWI), supervised land use land cover (LULC) classification, and multi-temporal change detection.
+                                Calibrated orbital analytics: Land Surface Temperature (LST) derivation, vegetation and water indices (NDVI, NDBI, NDWI), supervised land use land cover (LULC) classification, and multi-temporal change detection.
                             </p>
                             <div class="case-specs">
                                 <div class="spec-item">
@@ -288,26 +288,26 @@
             <div class="case-card">
                 <div class="case-card-inner">
                     <div class="case-card-img-wrap" style="cursor: default;">
-                        <img src="../assets/projects/slope-analysis.webp" alt="Spatial data analysis and geostatistical surface modeling" width="1200" height="849" loading="lazy" decoding="async">
+                        <img src="../assets/projects/hamilton-buffer-analysis.webp" alt="Hamilton 500-metre buffer proximity analysis around 199 city properties" width="1200" height="927" loading="lazy" decoding="async">
                     </div>
                     <div class="case-card-content">
                         <div>
                             <div class="case-badge-bar">
                                 <span class="meta-pill"><strong>Discipline:</strong> Spatial Data Science</span>
-                                <span class="meta-pill"><strong>Techniques:</strong> IDW, Kriging, Getis-Ord Gi*</span>
+                                <span class="meta-pill"><strong>Techniques:</strong> Buffers, IDW, Kriging, Gi*</span>
                             </div>
                             <h3 class="case-title">3. Spatial Data Analysis &amp; Geostatistics</h3>
                             <p class="case-summary">
-                                Quantitative spatial statistics and predictive modeling: IDW and Kriging interpolation, Getis-Ord Gi* hotspot analysis, Moran's I spatial autocorrelation, MCE/AHP site suitability, and network drive-time analysis.
+                                Quantitative spatial statistics and predictive modeling: geometric proximity queries, IDW and Kriging interpolation, Getis-Ord Gi* hotspot analysis, Moran's I spatial autocorrelation, MCE/AHP site suitability, and network analysis.
                             </p>
                             <div class="case-specs">
                                 <div class="spec-item">
                                     <span class="spec-label">Core Deliverables</span>
-                                    <span class="spec-val">Continuous Rasters, Statistical Diagnostics</span>
+                                    <span class="spec-val">Filtered Vectors, Continuous Rasters, Logs</span>
                                 </div>
                                 <div class="spec-item">
                                     <span class="spec-label">Key Applications</span>
-                                    <span class="spec-val">Site Suitability, Environmental Sampling, Isochrones</span>
+                                    <span class="spec-val">Proximity Selection, Interpolation, Isochrones</span>
                                 </div>
                             </div>
                         </div>
@@ -323,7 +323,7 @@
             <div class="case-card">
                 <div class="case-card-inner">
                     <div class="case-card-img-wrap" style="cursor: default;">
-                        <img src="../assets/projects/coastal-vulnerability-cvi.webp" alt="Coastal Vulnerability Index CVI environmental GIS map" width="1200" height="1041" loading="lazy" decoding="async">
+                        <img src="../assets/projects/coastal-vulnerability-cvi.webp" alt="Python coastal vulnerability mapping demonstration over Sri Lanka coastline segments" width="1200" height="1041" loading="lazy" decoding="async">
                     </div>
                     <div class="case-card-content">
                         <div>
@@ -333,12 +333,12 @@
                             </div>
                             <h3 class="case-title">4. Environmental &amp; Coastal GIS Consulting</h3>
                             <p class="case-summary">
-                                Grounded in marine and ecological science: Coastal Vulnerability Index (CVI) assessments, flood risk mapping, hydro-enforced watershed delineation, habitat suitability, and marine spatial analysis.
+                                Grounded in marine and ecological science: Coastal Vulnerability Index (CVI) workflows, flood risk mapping, hydro-enforced watershed delineation, habitat suitability, and marine spatial analysis.
                             </p>
                             <div class="case-specs">
                                 <div class="spec-item">
                                     <span class="spec-label">Core Deliverables</span>
-                                    <span class="spec-val">Hazard Transects, Watershed Polygons</span>
+                                    <span class="spec-val">Hazard Segments, Watershed Polygons</span>
                                 </div>
                                 <div class="spec-item">
                                     <span class="spec-label">Key Applications</span>
@@ -358,26 +358,26 @@
             <div class="case-card">
                 <div class="case-card-inner">
                     <div class="case-card-img-wrap" style="cursor: default;">
-                        <img src="../assets/projects/sales-dashboard.webp" alt="Python GIS automation and automated spatial data engineering" width="800" height="800" loading="lazy" decoding="async">
+                        <img src="../assets/projects/sales-dashboard.webp" alt="GeoPhoenix Interactive Sales and Operations Performance Dashboard built with Vanilla JS and Chart.js" width="1280" height="960" loading="lazy" decoding="async">
                     </div>
                     <div class="case-card-content">
                         <div>
                             <div class="case-badge-bar">
                                 <span class="meta-pill"><strong>Discipline:</strong> Geospatial Automation</span>
-                                <span class="meta-pill"><strong>Stack:</strong> Python, PyQGIS, GeoPandas, GEE</span>
+                                <span class="meta-pill"><strong>Stack:</strong> Python, PyQGIS, GeoPandas, JS</span>
                             </div>
                             <h3 class="case-title">5. GIS Automation &amp; Python Workflows</h3>
                             <p class="case-summary">
-                                Custom Python scripts replacing repetitive manual GIS work: batch vector processing with GeoPandas, Rasterio/GDAL pipelines, PyQGIS map atlases, and Google Earth Engine cloud processing scripts.
+                                Custom scripts and interactive browser tools replacing repetitive manual work: batch vector processing with GeoPandas, Rasterio/GDAL pipelines, PyQGIS map atlases, Google Earth Engine scripts, and web dashboards.
                             </p>
                             <div class="case-specs">
                                 <div class="spec-item">
                                     <span class="spec-label">Core Deliverables</span>
-                                    <span class="spec-val">Documented Python Modules, Notebooks</span>
+                                    <span class="spec-val">Documented Python Modules, Notebooks, Web Apps</span>
                                 </div>
                                 <div class="spec-item">
                                     <span class="spec-label">Key Applications</span>
-                                    <span class="spec-val">Batch ETLs, Map Atlases, Earth Engine Scripts</span>
+                                    <span class="spec-val">Batch Processing, Map Figures, Dashboards</span>
                                 </div>
                             </div>
                         </div>
@@ -504,6 +504,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../js/main.js?v=5.0"></script>
+    <script data-cfasync="false" type="module" src="../js/main.js?v=5.1"></script>
 </body>
 </html>
