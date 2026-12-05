@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sales & Operations Performance Dashboard</title>
+  <title>Sales &amp; Operations Performance Dashboard | GeoPhoenix GIS Demo</title>
+  <meta name="description" content="Interactive JavaScript and Chart.js sales and regional operations performance dashboard built as a portfolio demonstration by GeoPhoenix GIS.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://geophoenixgis.com/projects/sales-dashboard/sales_dashboard.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sales &amp; Operations Performance Dashboard | GeoPhoenix GIS Demo">
+  <meta property="og:description" content="Interactive territory and category performance dashboard demonstration built with JavaScript and Chart.js.">
+  <meta property="og:image" content="https://geophoenixgis.com/assets/projects/sales-dashboard.webp">
+  <meta property="og:url" content="https://geophoenixgis.com/projects/sales-dashboard/sales_dashboard.html">
+  <link rel="icon" type="image/jpeg" href="../../assets/geophoenix-logo.jpg">
   <!-- Chart.js CDN -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <!-- Google Fonts -->
@@ -299,17 +308,26 @@
 <body>
 
   <div class="dashboard-container">
+    <nav aria-label="Dashboard Navigation" style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center; margin-bottom: 1rem; font-size: 0.88rem;">
+      <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+        <a href="../../" style="color: var(--accent-cyan); text-decoration: none; font-weight: 500;">&larr; GeoPhoenix GIS Home</a>
+        <a href="../interactive-operations-territory-dashboard/" style="color: var(--accent-green); text-decoration: none; font-weight: 500;">Read Case Study</a>
+        <a href="../" style="color: var(--text-muted); text-decoration: none;">All Projects</a>
+      </div>
+      <a href="../../contact/?service=gis-automation" style="color: var(--accent-green); text-decoration: underline; font-weight: 600;">Commission a Dashboard</a>
+    </nav>
     <header>
       <div>
-        <h1>Sales & Operations Performance Dashboard</h1>
+        <h1>Sales &amp; Operations Performance Dashboard</h1>
         <p class="subtitle">Interactive Portfolio Project - Custom client dashboard demo</p>
       </div>
       <div>
-        <span style="font-size: 0.85rem; color: var(--text-muted);">Data updated: Live</span>
+        <span style="font-size: 0.85rem; color: var(--text-muted);">Data updated: Live Demo</span>
       </div>
     </header>
 
     <!-- Filters Panel -->
+    <main>
     <div class="filter-panel">
       <div class="filter-group">
         <label for="regionSelect">Region</label>
@@ -362,13 +380,13 @@
     <!-- Chart Row -->
     <div class="chart-row">
       <div class="chart-card">
-        <h3 class="chart-title">Revenue & Profit by Category</h3>
+        <h2 class="chart-title">Revenue &amp; Profit by Category</h2>
         <div class="chart-wrapper">
           <canvas id="categoryChart"></canvas>
         </div>
       </div>
       <div class="chart-card">
-        <h3 class="chart-title">Sales Trends (Cumulative)</h3>
+        <h2 class="chart-title">Sales Trends (Cumulative)</h2>
         <div class="chart-wrapper">
           <canvas id="trendChart"></canvas>
         </div>
@@ -378,7 +396,7 @@
     <!-- Table Section -->
     <div class="table-card">
       <div class="table-header">
-        <h3 class="table-title">Raw Transactions Data</h3>
+        <h2 class="table-title">Raw Transactions Data</h2>
         <span id="recordCount" style="font-size: 0.9rem; color: var(--text-muted);">Showing 0 records</span>
       </div>
       <div class="table-wrapper">
@@ -400,6 +418,7 @@
         </table>
       </div>
     </div>
+    </main>
   </div>
 
   <!-- Load Dashboard Logic -->

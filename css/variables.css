@@ -19,8 +19,8 @@
     --accent-teal-glow: rgba(16, 185, 129, 0.08);
     
     --text-primary: #f8fafc; /* High contrast off-white */
-    --text-secondary: #94a3b8; /* Slate grey for descriptions */
-    --text-muted: #64748b; /* Slate 500 */
+    --text-secondary: #cbd5e1; /* Slate 300 for clear readable descriptions */
+    --text-muted: #94a3b8; /* Slate 400 - WCAG AA/AAA compliant on dark glass */
     
     --border-color: rgba(255, 255, 255, 0.09); /* Crisp glass border */
     --border-color-strong: rgba(16, 185, 129, 0.35); /* Translucent green highlight border */

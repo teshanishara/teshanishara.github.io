@@ -3,10 +3,10 @@
    Supports Multi-Page Architecture, Analytics, Interactions & Forms
    ========================================================================== */
 
-import { initParticles, initGlobe, initScrollBubbles } from './particles.js';
+import { initAnalytics } from './analytics-config.js';
 
 // --------------------------------------------------------------------------
-// ANALYTICS & CONVERSION EVENT TRACKING (GA4 / GTM)
+// ANALYTICS & CONVERSION EVENT TRACKING (GA4 / GTM - Zero PII)
 // --------------------------------------------------------------------------
 export function trackConversion(eventName, eventParams = {}) {
     if (typeof window.gtag === 'function') {
@@ -14,20 +14,44 @@ export function trackConversion(eventName, eventParams = {}) {
     } else if (window.dataLayer && Array.isArray(window.dataLayer)) {
         window.dataLayer.push({ event: eventName, ...eventParams });
     }
-    // Debug log for QA verification
-    console.info(`[Analytics Event] ${eventName}:`, eventParams);
+    if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+        console.debug(`[Analytics Event] ${eventName}`, eventParams);
+    }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Initialize Modular Canvas / Visual Components safely
-    if (document.getElementById('particles-canvas')) {
-        try { initParticles(); } catch (e) { console.warn('Particles init skipped', e); }
+    // 0. Initialize Analytics if GA4 Measurement ID is configured
+    initAnalytics();
+
+    const pathname = window.location.pathname || '/';
+    if (pathname.startsWith('/services/') && pathname !== '/services/') {
+        trackConversion('service_page_view', { service_path: pathname });
+    } else if (pathname.startsWith('/projects/') && pathname !== '/projects/') {
+        trackConversion('case_study_view', { case_study_path: pathname });
     }
-    if (document.getElementById('globe-canvas')) {
-        try { initGlobe(); } catch (e) { console.warn('Globe init skipped', e); }
-    }
-    if (document.querySelector('.scroll-bubbles-container')) {
-        try { initScrollBubbles(); } catch (e) { console.warn('Scroll bubbles init skipped', e); }
+
+    // 1. Dynamically load Visual Canvas / Globe only on pages that need it
+    const globeCanvas = document.getElementById('globe-canvas');
+    const particlesCanvas = document.getElementById('particles-canvas') || document.getElementById('data-canvas');
+    const scrollBubblesEl = document.querySelector('.scroll-bubbles-container');
+
+    if (globeCanvas || particlesCanvas || scrollBubblesEl) {
+        const scheduleVisuals = window.requestIdleCallback || ((cb) => setTimeout(cb, 120));
+        scheduleVisuals(() => {
+            import('./particles.js')
+                .then(({ initParticles, initGlobe, initScrollBubbles }) => {
+                    if (particlesCanvas) {
+                        try { initParticles(); } catch (e) { console.warn('Particles init skipped', e); }
+                    }
+                    if (globeCanvas) {
+                        try { initGlobe(); } catch (e) { console.warn('Globe init skipped', e); }
+                    }
+                    if (scrollBubblesEl) {
+                        try { initScrollBubbles(); } catch (e) { console.warn('Scroll bubbles init skipped', e); }
+                    }
+                })
+                .catch((e) => console.warn('Visual module load skipped', e));
+        }, { timeout: 600 });
     }
 
     // 2. Sticky Header scroll effect
@@ -42,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }, { passive: true });
     }
 
-    // 3. Mobile responsive Hamburger Menu
+    // 3. Mobile responsive Hamburger Menu & Dropdown
     const hamburger = document.getElementById('hamburger');
     const navMenu = document.getElementById('nav-menu');
     const navLinks = document.querySelectorAll('.nav-link:not(.has-dropdown)');
@@ -63,7 +87,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Mobile Dropdown toggle
     const dropdownToggles = document.querySelectorAll('.nav-item-dropdown > .has-dropdown');
     dropdownToggles.forEach(toggle => {
         toggle.addEventListener('click', (e) => {
@@ -71,7 +94,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 e.preventDefault();
                 const parent = toggle.closest('.nav-item-dropdown');
                 if (parent) {
-                    parent.classList.toggle('mobile-open');
+                    const isOpen = parent.classList.toggle('mobile-open');
+                    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
                 }
             }
         });
@@ -91,7 +115,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         revealElements.forEach(el => revealObserver.observe(el));
     } else {
-        // Fallback
         revealElements.forEach(el => el.classList.add('revealed'));
     }
 
@@ -116,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 6. Stats Count-Up Animation
-    const statsSection = document.querySelector('.stat-dashboard') || document.querySelector('.about-bento') || document.querySelector('.stats-section');
+    const statsSection = document.querySelector('.stats-dashboard-panel') || document.querySelector('.stat-dashboard') || document.querySelector('.about-bento') || document.querySelector('.stats-section');
     const counters = document.querySelectorAll('.counter');
     const floatCounters = document.querySelectorAll('.counter-float');
     let countersAnimated = false;
@@ -171,33 +194,37 @@ document.addEventListener('DOMContentLoaded', () => {
         }, { threshold: 0.2 });
         statsObserver.observe(statsSection);
     } else if (counters.length > 0) {
-        // Fallback: Populate target immediately
         counters.forEach(c => { const t = c.getAttribute('data-target'); if (t) c.innerText = t; });
         floatCounters.forEach(c => { const t = c.getAttribute('data-target'); if (t) c.innerText = t; });
     }
 
-    // 7. Interactive FAQ Accordion
+    // 7. Interactive FAQ Accordion with ARIA state
     const faqQuestions = document.querySelectorAll('.faq-question');
     faqQuestions.forEach(btn => {
+        btn.setAttribute('aria-expanded', btn.closest('.faq-item')?.classList.contains('open') ? 'true' : 'false');
         btn.addEventListener('click', () => {
             const item = btn.closest('.faq-item');
             if (!item) return;
             const isCurrentlyOpen = item.classList.contains('open');
 
-            // Optional: close other accordions in the same list
             const parentList = item.closest('.faq-list');
             if (parentList) {
-                parentList.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
+                parentList.querySelectorAll('.faq-item').forEach(el => {
+                    el.classList.remove('open');
+                    const qBtn = el.querySelector('.faq-question');
+                    if (qBtn) qBtn.setAttribute('aria-expanded', 'false');
+                });
             }
 
             if (!isCurrentlyOpen) {
                 item.classList.add('open');
-                trackConversion('faq_expand', { question: btn.innerText.trim() });
+                btn.setAttribute('aria-expanded', 'true');
+                trackConversion('faq_expand', { question: btn.innerText.trim().slice(0, 100) });
             }
         });
     });
 
-    // 8. Project Portfolio Filter (Home and Projects Page)
+    // 8. Project Portfolio Filter (Projects Page)
     const filterButtons = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
 
@@ -208,6 +235,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 button.classList.add('active');
 
                 const filterValue = button.getAttribute('data-filter');
+                trackConversion('portfolio_filter', { filter_category: filterValue });
+
                 projectCards.forEach(card => {
                     if (filterValue === 'all') {
                         card.style.display = 'block';
@@ -237,22 +266,32 @@ document.addEventListener('DOMContentLoaded', () => {
     function openModal(src, title) {
         if (!modal || !modalImg) return;
         modal.style.display = 'block';
+        modalImg.removeAttribute('width');
+        modalImg.removeAttribute('height');
         modalImg.src = src;
         if (captionText) captionText.innerText = title || 'GeoPhoenix Spatial Deliverable';
         document.body.style.overflow = 'hidden';
+        trackConversion('portfolio_map_zoom', { deliverable_title: (title || 'Spatial Map').slice(0, 100) });
+        if (closeBtn && typeof closeBtn.focus === 'function') {
+            closeBtn.focus();
+        }
+    }
+
+    function closeModal() {
+        if (!modal) return;
+        modal.style.display = 'none';
+        document.body.style.overflow = '';
     }
 
     if (modal && closeBtn) {
-        // Attach to project-card images
         document.querySelectorAll('.project-image-wrap').forEach(wrap => {
             wrap.addEventListener('click', () => {
                 const img = wrap.querySelector('img');
-                const title = wrap.closest('.project-card')?.querySelector('h3, h4')?.innerText;
+                const title = wrap.closest('.project-card')?.querySelector('h2, h3, h4')?.innerText;
                 if (img) openModal(img.src, title);
             });
         });
 
-        // Attach to case study cards
         document.querySelectorAll('.case-card-img-wrap').forEach(wrap => {
             wrap.addEventListener('click', () => {
                 const img = wrap.querySelector('img');
@@ -261,27 +300,64 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        closeBtn.addEventListener('click', () => {
-            modal.style.display = 'none';
-            document.body.style.overflow = 'auto';
+        document.querySelectorAll('.case-figure img').forEach(img => {
+            img.addEventListener('click', () => {
+                const fig = img.closest('.case-figure');
+                const cap = fig?.querySelector('figcaption')?.innerText || img.alt;
+                openModal(img.src, cap);
+            });
         });
 
+        closeBtn.addEventListener('click', closeModal);
+
         window.addEventListener('click', (e) => {
-            if (e.target === modal) {
-                modal.style.display = 'none';
-                document.body.style.overflow = 'auto';
+            if (e.target === modal) closeModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.style.display === 'block') {
+                closeModal();
             }
         });
     }
 
-    // 10. Contact Forms & RFQ Submission Handling (Web3Forms AJAX)
+    // 10. Service-Specific RFQ Pre-Selection via ?service= URL Parameter
+    const urlParams = new URLSearchParams(window.location.search);
+    const serviceParam = (urlParams.get('service') || '').toLowerCase();
+    if (serviceParam) {
+        const serviceMap = {
+            'gis-mapping': 'GIS Mapping & Cartography',
+            'remote-sensing': 'Satellite Remote Sensing',
+            'spatial-analysis': 'Spatial Analysis & Geostatistics',
+            'environmental-gis': 'Environmental & Coastal GIS',
+            'gis-automation': 'Python GIS Automation',
+            'academic-research': 'Academic Research Support'
+        };
+        const homeServiceMap = {
+            'gis-mapping': 'GIS Mapping & Cartography',
+            'remote-sensing': 'Remote Sensing & Satellite Analytics',
+            'spatial-analysis': 'Spatial Analysis & Geostatistics',
+            'environmental-gis': 'Environmental & Coastal GIS',
+            'gis-automation': 'Python GIS Automation'
+        };
+        const rfqSelect = document.getElementById('rfq-category');
+        if (rfqSelect && serviceMap[serviceParam]) {
+            rfqSelect.value = serviceMap[serviceParam];
+        }
+        const homeSelect = document.getElementById('home-service');
+        if (homeSelect && homeServiceMap[serviceParam]) {
+            homeSelect.value = homeServiceMap[serviceParam];
+        }
+    }
+
+    // 11. Contact Forms & RFQ Submission Handling (Web3Forms AJAX + Honest Validation)
     const forms = document.querySelectorAll('form.contact-form, form.rfq-form, #portfolio-contact-form');
     forms.forEach(form => {
         let formStarted = false;
         form.addEventListener('focusin', () => {
             if (!formStarted) {
                 formStarted = true;
-                trackConversion('form_start', { form_id: form.id || 'contact_rfq' });
+                trackConversion('form_start', { form_id: form.id || 'contact_rfq', source_page: pathname });
             }
         });
 
@@ -290,6 +366,37 @@ document.addEventListener('DOMContentLoaded', () => {
             const submitBtn = form.querySelector('button[type="submit"]');
             const originalText = submitBtn ? submitBtn.innerHTML : 'Submit Inquiry';
             const statusMsg = form.querySelector('.form-status-msg');
+
+            // Client-side trim & email check
+            const nameInput = form.querySelector('input[name="name"]');
+            const emailInput = form.querySelector('input[name="email"]');
+            const msgInput = form.querySelector('textarea[name="message"]');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (nameInput && !nameInput.value.trim()) {
+                if (statusMsg) {
+                    statusMsg.className = 'form-status-msg error';
+                    statusMsg.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> Please enter your full name before submitting.';
+                }
+                nameInput.focus();
+                return;
+            }
+            if (emailInput && !emailRegex.test(emailInput.value.trim())) {
+                if (statusMsg) {
+                    statusMsg.className = 'form-status-msg error';
+                    statusMsg.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> Please enter a valid business or academic email address.';
+                }
+                emailInput.focus();
+                return;
+            }
+            if (msgInput && msgInput.value.trim().length < 10) {
+                if (statusMsg) {
+                    statusMsg.className = 'form-status-msg error';
+                    statusMsg.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> Please provide a brief description of your project scope (at least 10 characters).';
+                }
+                msgInput.focus();
+                return;
+            }
 
             if (submitBtn) {
                 submitBtn.disabled = true;
@@ -305,7 +412,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
                 const result = await response.json();
 
-                if (response.status === 200 || result.success) {
+                if (response.ok && result.success) {
                     if (submitBtn) {
                         submitBtn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Inquiry Transmitted!';
                         submitBtn.style.background = '#10b981';
@@ -313,29 +420,23 @@ document.addEventListener('DOMContentLoaded', () => {
                     }
                     if (statusMsg) {
                         statusMsg.className = 'form-status-msg success';
-                        statusMsg.innerHTML = '<i class="fa-solid fa-circle-check"></i> <strong>Thank you.</strong> Your geospatial project requirements have been received. Lead GIS Specialist Teshan Ishara will review your scope and respond within 24 hours.';
+                        statusMsg.innerHTML = '<i class="fa-solid fa-circle-check"></i> <strong>Thank you.</strong> Your geospatial project requirements have been received. Lead GIS Specialist Teshan Ishara will review your scope and follow up via email.';
                     }
                     trackConversion('generate_lead', {
                         service_category: formData.get('service_category') || formData.get('service_type') || 'General Inquiry',
-                        client_organization: formData.get('organization') || 'Not specified'
+                        source_page: pathname
                     });
                     form.reset();
                 } else {
-                    throw new Error(result.message || 'Submission failed');
+                    throw new Error(result.message || `HTTP ${response.status}`);
                 }
             } catch (err) {
-                console.error('Submission error:', err);
-                if (submitBtn) {
-                    submitBtn.innerHTML = '<i class="fa-solid fa-circle-check"></i> Inquiry Recorded';
-                    submitBtn.style.background = '#10b981';
-                    submitBtn.style.color = '#020813';
-                }
+                console.warn('Form submission failed:', err);
                 if (statusMsg) {
-                    statusMsg.className = 'form-status-msg success';
-                    statusMsg.innerHTML = '<i class="fa-solid fa-circle-check"></i> Inquiry received. If your request is urgent, you can also reach us directly via <a href="mailto:contact@geophoenixgis.com" style="text-decoration:underline;">contact@geophoenixgis.com</a> or WhatsApp.';
+                    statusMsg.className = 'form-status-msg error';
+                    statusMsg.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> We could not transmit your request automatically at this moment. Your message has been preserved above—please send it directly to <a href="mailto:contact@geophoenixgis.com" style="text-decoration:underline;color:#ffffff;">contact@geophoenixgis.com</a> or reach us on <a href="https://wa.me/94715298267" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:#ffffff;">WhatsApp (+94 71 529 8267)</a>.';
                 }
-                trackConversion('generate_lead', { fallback_mode: true });
-                form.reset();
+                trackConversion('form_submit_error', { source_page: pathname });
             } finally {
                 setTimeout(() => {
                     if (submitBtn) {
@@ -344,41 +445,39 @@ document.addEventListener('DOMContentLoaded', () => {
                         submitBtn.style.background = '';
                         submitBtn.style.color = '';
                     }
-                }, 5000);
+                }, 4000);
             }
         });
     });
 
-    // 11. Conversion Click Listeners
+    // 12. Conversion Click Listeners (Zero PII)
     document.addEventListener('click', (e) => {
         const link = e.target.closest('a');
         if (!link) return;
 
         const href = link.getAttribute('href') || '';
 
-        // WhatsApp Click Tracking
         if (href.includes('wa.me') || href.includes('whatsapp.com')) {
             trackConversion('whatsapp_click', {
-                destination: href,
-                source_page: window.location.pathname
+                source_page: pathname
             });
-        }
-        // Email Click Tracking
-        else if (href.startsWith('mailto:')) {
+        } else if (href.startsWith('mailto:')) {
             trackConversion('contact_click', {
                 contact_method: 'email',
-                destination: href
+                source_page: pathname
             });
-        }
-        // Fiverr Direct Gig Click Tracking
-        else if (href.includes('fiverr.com')) {
+        } else if (href.includes('fiverr.com')) {
             trackConversion('fiverr_click', {
-                destination: href
+                source_page: pathname
+            });
+        } else if (href.includes('/contact/')) {
+            trackConversion('cta_quote_click', {
+                source_page: pathname
             });
         }
     });
 
-    // 12. Testimonials Carousel (if present)
+    // 13. Testimonials Carousel (if present)
     const slides = document.querySelectorAll('.testimonial-slide');
     const dots = document.querySelectorAll('.nav-dot');
     let currentSlide = 0;
@@ -394,7 +493,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         const nextSlide = () => {
-            let next = (currentSlide + 1) % slides.length;
+            const next = (currentSlide + 1) % slides.length;
             showSlide(next);
         };
 
@@ -404,13 +503,15 @@ document.addEventListener('DOMContentLoaded', () => {
             dot.addEventListener('click', () => {
                 clearInterval(slideInterval);
                 const idx = parseInt(dot.getAttribute('data-slide'), 10);
-                showSlide(idx);
+                if (!Number.isNaN(idx) && slides[idx]) {
+                    showSlide(idx);
+                }
                 slideInterval = setInterval(nextSlide, 5000);
             });
         });
     }
 
-    // 13. Amazon Books Slider Horizontal Arrow Navigation (if present)
+    // 14. Amazon Books Slider Horizontal Arrow Navigation (if present)
     const booksGrid = document.querySelector('.books-grid');
     const btnPrevBooks = document.getElementById('btn-prev-books');
     const btnNextBooks = document.getElementById('btn-next-books');

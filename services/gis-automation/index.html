@@ -3,44 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GIS Automation Services | Python GeoPandas, Rasterio & Earth Engine | GeoPhoenix</title>
-    <meta name="description" content="Python GIS automation services by GeoPhoenix. Custom spatial pipelines using GeoPandas, Rasterio, GDAL, Google Earth Engine, and PyQGIS for batch raster/vector geoprocessing and reproducible workflows.">
-    <meta name="keywords" content="Python GIS automation, GeoPandas, Rasterio, Google Earth Engine scripting, automated geospatial processing, GDAL Python, PyQGIS automation, ArcPy scripting, reproducible GIS workflows, batch spatial processing, spatial data engineering">
+    <title>GIS Automation Services | Python, PyQGIS &amp; GEE | GeoPhoenix</title>
+    <meta name="description" content="Automate geospatial workflows using Python, PyQGIS, GeoPandas, Rasterio, GDAL and Google Earth Engine scripting for scalable spatial data processing.">
     <meta name="author" content="GeoPhoenix">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://geophoenixgis.com/services/gis-automation/">
 
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="GeoPhoenix">
-    <meta property="og:title" content="GIS Automation Services | Python GeoPandas, Rasterio & Earth Engine">
-    <meta property="og:description" content="Custom Python geospatial scripts, batch geoprocessing pipelines, Earth Engine algorithms, and automated map atlas creation.">
-    <meta property="og:image" content="https://geophoenixgis.com/assets/geophoenix-logo.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="GeoPhoenix GIS">
+    <meta property="og:title" content="GIS Automation Services | Python, PyQGIS &amp; GEE | GeoPhoenix">
+    <meta property="og:description" content="Automate geospatial workflows using Python, PyQGIS, GeoPandas, Rasterio, GDAL and Google Earth Engine scripting for scalable spatial data processing.">
+    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp">
+    <meta property="og:image:alt" content="Automated Python geospatial map synthesis pipeline by GeoPhoenix GIS">
     <meta property="og:url" content="https://geophoenixgis.com/services/gis-automation/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="GIS Automation Services | GeoPhoenix">
-    <meta name="twitter:description" content="Automated Python GIS scripts, GeoPandas, Rasterio, and Google Earth Engine workflows.">
-    <meta name="twitter:image" content="https://geophoenixgis.com/assets/geophoenix-logo.jpg">
+    <meta name="twitter:title" content="GIS Automation Services | Python, PyQGIS &amp; GEE | GeoPhoenix">
+    <meta name="twitter:description" content="Python GIS automation, PyQGIS tools, GeoPandas data processing and Google Earth Engine cloud workflows.">
+    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/indian-ocean-fishing-hours.webp">
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="../../assets/geophoenix-logo.jpg">
 
-    <!-- Google Fonts & FontAwesome -->
+    <!-- Google Fonts & Non-Blocking FontAwesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../../css/variables.css?v=4.0">
-    <link rel="stylesheet" href="../../css/base.css?v=4.0">
-    <link rel="stylesheet" href="../../css/portfolio.css?v=4.0">
-    <link rel="stylesheet" href="../../css/site-enhancements.css?v=4.0">
-    <link rel="stylesheet" href="../../css/animations.css?v=4.0">
+    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
+    <link rel="stylesheet" href="../../css/base.css?v=5.0">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
 
-    <!-- Structured Data: Service + BreadcrumbList -->
+    <!-- Structured Data: BreadcrumbList, WebPage, Service & FAQPage -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -48,129 +51,128 @@
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://geophoenixgis.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Services",
-              "item": "https://geophoenixgis.com/services/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "GIS Automation Services",
-              "item": "https://geophoenixgis.com/services/gis-automation/"
-            }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://geophoenixgis.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://geophoenixgis.com/services/" },
+            { "@type": "ListItem", "position": 3, "name": "GIS Automation Services", "item": "https://geophoenixgis.com/services/gis-automation/" }
           ]
         },
         {
+          "@type": "WebPage",
+          "@id": "https://geophoenixgis.com/services/gis-automation/#webpage",
+          "url": "https://geophoenixgis.com/services/gis-automation/",
+          "name": "GIS Automation Services | Python, PyQGIS & GEE | GeoPhoenix",
+          "description": "Automate geospatial workflows using Python, PyQGIS, GeoPandas, Rasterio, GDAL and Google Earth Engine scripting for scalable spatial data processing.",
+          "isPartOf": { "@id": "https://geophoenixgis.com/#website" }
+        },
+        {
           "@type": "Service",
+          "@id": "https://geophoenixgis.com/services/gis-automation/#service",
           "serviceType": "GIS Automation Services",
-          "name": "Python GIS Automation & Geospatial Scripting",
-          "provider": {
-            "@type": "ProfessionalService",
-            "name": "GeoPhoenix",
-            "url": "https://geophoenixgis.com/",
-            "telephone": "+94715298267",
-            "email": "contact@geophoenixgis.com",
-            "image": "https://geophoenixgis.com/assets/geophoenix-logo.jpg"
-          },
-          "description": "Custom Python scripting for automated GIS workflows, batch raster/vector processing via GeoPandas and Rasterio, Google Earth Engine API scripting, and automated cartographic atlas pipelines.",
-          "areaServed": "Worldwide",
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "GIS Automation Capabilities",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Python GeoPandas & Vector Geoprocessing Automation"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Rasterio & GDAL High-Throughput Raster Pipelines"
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Google Earth Engine (GEE) Cloud Processing Scripts"
-                }
+          "name": "Python GIS Automation, PyQGIS & Earth Engine Scripting",
+          "provider": { "@id": "https://geophoenixgis.com/#organization" },
+          "description": "Automated geospatial workflows built with Python, PyQGIS, GeoPandas, Rasterio, GDAL, PostGIS, and Google Earth Engine APIs.",
+          "areaServed": "Worldwide"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need proprietary desktop licenses to run your Python GIS automation scripts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not unless requested. We prioritize open-source Python spatial libraries (GeoPandas, Shapely, Rasterio, GDAL, PyQGIS, PostGIS) so scripts execute reliably in local environments or cloud servers without recurring desktop software fees, alongside ArcPy when needed."
               }
-            ]
-          }
+            },
+            {
+              "@type": "Question",
+              "name": "How do your scripts process large raster datasets that exceed system RAM?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We use out-of-core processing strategies including Rasterio windowed block reads, Dask/Xarray chunking, and spatial R-Tree/STRtree indexing so multi-gigabyte imagery and vector layers run cleanly without memory crashes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you build custom PyQGIS Processing Toolbox algorithms?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We author QgsProcessingAlgorithm tools and headless PyQGIS map atlas generators that run directly inside the QGIS Processing Toolbox or from command-line batch schedules."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What documentation comes with automated geospatial scripts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every automation package includes clean, commented Python code or Jupyter Notebooks, dependency manifests (requirements.txt or environment.yml), a step-by-step README, and post-delivery environment setup guidance."
+              }
+            }
+          ]
         }
       ]
     }
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <!-- Header -->
     <header class="header">
         <div class="container nav-container">
             <a href="../../" class="logo" style="display: inline-flex; align-items: center; gap: var(--space-2);">
-                <img src="../../assets/geophoenix-logo.webp" alt="GeoPhoenix Logo" width="30" height="30" decoding="async" style="height: 30px; width: 30px; border-radius: 6px; object-fit: cover;">
+                <img src="../../assets/geophoenix-logo.webp" alt="GeoPhoenix GIS Logo" width="30" height="30" decoding="async" style="height: 30px; width: 30px; border-radius: 6px; object-fit: cover;">
                 <span class="logo-text">GeoPhoenix</span>
             </a>
-            <nav class="nav-links" id="nav-menu">
+            <nav class="nav-links" id="nav-menu" aria-label="Main Navigation">
                 <a href="../../" class="nav-link">Home</a>
                 <div class="nav-item-dropdown">
-                    <a href="../../services/" class="nav-link has-dropdown active">
-                        Services <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                    <a href="../../services/" class="nav-link has-dropdown active" aria-expanded="false">
+                        Services <i class="fa-solid fa-chevron-down dropdown-arrow" aria-hidden="true"></i>
                     </a>
                     <div class="nav-dropdown-menu">
                         <a href="../../services/gis-mapping/" class="dropdown-item">
-                            <i class="fa-solid fa-map-location-dot dropdown-icon"></i>
+                            <i class="fa-solid fa-map-location-dot dropdown-icon" aria-hidden="true"></i>
                             <div class="dropdown-text">
                                 <span class="dropdown-title">GIS Mapping Services</span>
-                                <span class="dropdown-desc">Thematic & publication cartography</span>
+                                <span class="dropdown-desc">Thematic &amp; publication cartography</span>
                             </div>
                         </a>
                         <a href="../../services/remote-sensing/" class="dropdown-item">
-                            <i class="fa-solid fa-satellite dropdown-icon"></i>
+                            <i class="fa-solid fa-satellite dropdown-icon" aria-hidden="true"></i>
                             <div class="dropdown-text">
                                 <span class="dropdown-title">Remote Sensing</span>
-                                <span class="dropdown-desc">Satellite imagery & change detection</span>
+                                <span class="dropdown-desc">Satellite imagery &amp; change detection</span>
                             </div>
                         </a>
                         <a href="../../services/spatial-analysis/" class="dropdown-item">
-                            <i class="fa-solid fa-diagram-project dropdown-icon"></i>
+                            <i class="fa-solid fa-diagram-project dropdown-icon" aria-hidden="true"></i>
                             <div class="dropdown-text">
                                 <span class="dropdown-title">Spatial Analysis</span>
-                                <span class="dropdown-desc">Geostatistics & hotspot modeling</span>
+                                <span class="dropdown-desc">Geostatistics &amp; hotspot modeling</span>
                             </div>
                         </a>
                         <a href="../../services/environmental-gis/" class="dropdown-item">
-                            <i class="fa-solid fa-tree dropdown-icon"></i>
+                            <i class="fa-solid fa-tree dropdown-icon" aria-hidden="true"></i>
                             <div class="dropdown-text">
                                 <span class="dropdown-title">Environmental GIS</span>
-                                <span class="dropdown-desc">Coastal vulnerability & flood risks</span>
+                                <span class="dropdown-desc">Coastal vulnerability &amp; flood risks</span>
                             </div>
                         </a>
                         <a href="../../services/gis-automation/" class="dropdown-item">
-                            <i class="fa-solid fa-code dropdown-icon"></i>
+                            <i class="fa-solid fa-code dropdown-icon" aria-hidden="true"></i>
                             <div class="dropdown-text">
                                 <span class="dropdown-title">GIS Automation</span>
-                                <span class="dropdown-desc">Python & Earth Engine workflows</span>
+                                <span class="dropdown-desc">Python &amp; Earth Engine workflows</span>
                             </div>
                         </a>
                     </div>
                 </div>
                 <a href="../../projects/" class="nav-link">Projects</a>
                 <a href="../../about/" class="nav-link">About</a>
-                <a href="../../contact/" class="nav-link contact-btn">Request a Quote</a>
+                <a href="../../contact/?service=gis-automation" class="nav-link contact-btn">Request a Quote</a>
             </nav>
-            <button class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu">
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -184,90 +186,118 @@
             <nav class="breadcrumb-nav" aria-label="Breadcrumb">
                 <ol class="breadcrumb-list">
                     <li class="breadcrumb-item"><a href="../../">Home</a></li>
-                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
                     <li class="breadcrumb-item"><a href="../../services/">Services</a></li>
-                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></li>
+                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
                     <li class="breadcrumb-item active" aria-current="page">GIS Automation Services</li>
                 </ol>
             </nav>
 
             <div class="page-hero-content">
-                <span class="page-badge"><i class="fa-solid fa-code-branch"></i> Geospatial Programming & Pipelines</span>
-                <h1 class="page-hero-title">Python GIS Automation, GeoPandas & Geospatial Data Engineering</h1>
+                <span class="page-badge"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Python, PyQGIS &amp; Earth Engine</span>
+                <h1 class="page-hero-title">GIS Automation Services &amp; Python Spatial Engineering</h1>
                 <p class="page-hero-subtitle">
-                    Eliminate repetitive manual clicks and scale your geospatial processing. GeoPhoenix engineers robust, documented Python automation pipelines leveraging GeoPandas, Rasterio, GDAL, and Google Earth Engine to process massive vector and raster datasets with reproducible precision.
+                    Eliminate repetitive desktop geoprocessing bottlenecks. GeoPhoenix GIS builds reproducible automated geospatial workflows using Python, GeoPandas, Rasterio, GDAL, PyQGIS, and Google Earth Engine scripting for global research and enterprise teams.
                 </p>
                 <div class="page-hero-actions">
-                    <a href="../../contact/" class="btn-primary-geo"><i class="fa-solid fa-file-signature"></i> Request a Project Assessment</a>
-                    <a href="https://wa.me/94715298267?text=Hello%20GeoPhoenix,%20I%20am%20interested%20in%20Python%20GIS%20Automation." class="btn-whatsapp-geo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+                    <a href="../../contact/?service=gis-automation" class="btn-primary-geo"><i class="fa-solid fa-file-signature" aria-hidden="true"></i> Request a GIS Automation Quote</a>
+                    <a href="https://wa.me/94715298267?text=Hello%20GeoPhoenix%20GIS,%20I%20am%20interested%20in%20Python%20GIS%20Automation." class="btn-whatsapp-geo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Detailed Service Scope -->
-    <main class="container">
-        <div class="overview-grid">
+    <main id="main-content" class="container">
+        <!-- Detailed Service Scope -->
+        <section class="overview-grid">
             <div class="overview-text">
-                <span class="section-subtitle">Scalable Geospatial Engineering</span>
-                <h2>Replace Hours of Desktop Clicking with High-Speed Scripted Workflows</h2>
+                <span class="section-subtitle">Reproducible Pipelines</span>
+                <h2>Replace Manual GIS Repetition with Tested Python Code</h2>
                 <p>
-                    Desktop GIS software is ideal for visual exploration, but performing repetitive geoprocessing across hundreds of files or updating multi-temporal raster cubes manually is slow and prone to human error. GeoPhoenix develops modular, production-ready Python pipelines that automate your entire spatial data lifecycle.
+                    Interactive desktop GIS works well for single-map exploration, yet repeating the same clipping, zonal statistics, or formatting task across hundreds of counties or time slices invites errors and wastes hours. GeoPhoenix converts manual steps into deterministic Python and Google Earth Engine workflows.
                 </p>
                 <p>
-                    We build automated workflows that download satellite tiles via APIs, reproject coordinate systems on the fly, execute spatial joins across millions of records with GeoPandas and spatial indexes (R-Tree / STRtree), perform chunked out-of-core raster algebra via Rasterio and Dask, and render hundreds of standardized map sheets automatically using PyQGIS and Matplotlib.
+                    We engineer batch vector joins with GeoPandas and spatial indexes (STRtree), windowed out-of-core raster operations with Rasterio and GDAL, automated QGIS Processing Toolbox tools and map atlases, and documented Jupyter research notebooks.
                 </p>
             </div>
             <div class="capability-card">
-                <h3><i class="fa-brands fa-python"></i> Geospatial Python Tech Stack</h3>
+                <h3><i class="fa-brands fa-python" aria-hidden="true"></i> Core Automation Tech Stack</h3>
                 <ul class="feature-list">
-                    <li class="feature-item"><i class="fa-solid fa-check"></i> GeoPandas, Shapely, PyProj & Fiona for vector processing</li>
-                    <li class="feature-item"><i class="fa-solid fa-check"></i> Rasterio, GDAL/OGR, Xarray & NetCDF for multidimensional rasters</li>
-                    <li class="feature-item"><i class="fa-solid fa-check"></i> Google Earth Engine (GEE) Python API & geemap integrations</li>
-                    <li class="feature-item"><i class="fa-solid fa-check"></i> PyQGIS headless rendering & automated map book atlases</li>
-                    <li class="feature-item"><i class="fa-solid fa-check"></i> PostGIS database ingestion & automated spatial SQL ETLs</li>
+                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> GeoPandas, Shapely, PyProj &amp; Fiona vector ETL pipelines</li>
+                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Rasterio, GDAL/OGR, Xarray &amp; NetCDF multi-band processing</li>
+                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> PyQGIS Processing scripts &amp; automated PDF atlas exports</li>
+                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Google Earth Engine (GEE) JavaScript &amp; Python API scripting</li>
+                    <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> PostGIS spatial SQL batch ingestion &amp; Matplotlib/Cartopy plots</li>
                 </ul>
             </div>
-        </div>
+        </section>
+
+        <!-- Client Challenges Solved -->
+        <section style="margin-bottom: var(--space-16);">
+            <div class="section-header">
+                <span class="section-subtitle">Problem-to-Solution Focus</span>
+                <h2 class="section-title">Client Challenges Solved by GIS Automation Services</h2>
+                <p class="section-desc">Turning fragile manual desktop steps into fast, documented, and repeatable spatial pipelines.</p>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <h3>Slow Multi-File Manual Processing</h3>
+                    <p>Manually clipping, reprojecting, and computing statistics across hundreds of shapefiles or GeoTIFF tiles is time-consuming and error-prone. Scripted batch loops finish in minutes.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Memory Crashes on Large Datasets</h3>
+                    <p>Loading massive regional rasters or millions of polygons crashes desktop GUIs. Windowed Rasterio reading and spatial indexing keep RAM usage controlled.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Non-Reproducible Research Steps</h3>
+                    <p>GUI point-and-click histories are hard to audit in academic peer review. Clean Python scripts and Jupyter notebooks document every transform transparently.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>Repetitive Map Series Formatting</h3>
+                    <p>Creating dozens of standardized annual or district figures by hand delays reporting. Programmatic PyQGIS and Cartopy routines generate uniform visual suites automatically.</p>
+                </div>
+            </div>
+        </section>
 
         <!-- Target Services Grid -->
         <section class="capabilities-section">
             <div class="section-header">
                 <span class="section-subtitle">Automation Capabilities</span>
                 <h2 class="section-title">Specialized GIS Automation Solutions</h2>
-                <p class="section-desc">Custom scripted architectures designed to streamline organizational GIS operations.</p>
+                <p class="section-desc">Custom Python, PyQGIS, and cloud scripting tailored to your data schemas and outputs.</p>
             </div>
 
             <div class="capabilities-grid">
                 <div class="cap-card">
-                    <div class="cap-icon"><i class="fa-solid fa-gears"></i></div>
-                    <h4>Batch Vector Geoprocessing</h4>
-                    <p>Automated clipping, buffering, intersecting, dissolving, and attribute cleaning across thousands of Shapefiles or GeoPackages in seconds with spatial indexing.</p>
+                    <div class="cap-icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></div>
+                    <h3>GeoPandas Data Processing</h3>
+                    <p>High-speed batch intersections, spatial joins, topology normalization, and attribute enrichment across massive vector tables.</p>
                 </div>
                 <div class="cap-card">
-                    <div class="cap-icon"><i class="fa-solid fa-cubes-stacked"></i></div>
-                    <h4>High-Throughput Raster Pipelines</h4>
-                    <p>Automated mosaic blending, warp reprojection, nodata masking, and zonal statistics extraction from multi-gigabyte Digital Elevation Models or satellite tiles.</p>
+                    <div class="cap-icon"><i class="fa-solid fa-cubes-stacked" aria-hidden="true"></i></div>
+                    <h3>GDAL &amp; Rasterio Pipelines</h3>
+                    <p>Automated raster mosaicking, warp reprojection, nodata masking, band math, and zonal statistics extraction across multi-year stacks.</p>
                 </div>
                 <div class="cap-card">
-                    <div class="cap-icon"><i class="fa-solid fa-cloud-arrow-down"></i></div>
-                    <h4>GEE Cloud Analytics Scripting</h4>
-                    <p>Server-side cloud scripting that extracts time-series spectral indices, filters imagery collections, and exports summarized regional tabular stats directly to Google Drive.</p>
+                    <div class="cap-icon"><i class="fa-solid fa-cloud-arrow-down" aria-hidden="true"></i></div>
+                    <h3>Google Earth Engine Scripting</h3>
+                    <p>Server-side GEE pipelines extracting cloud-free spectral indices, climate composites, and region-level time-series CSV exports.</p>
                 </div>
                 <div class="cap-card">
-                    <div class="cap-icon"><i class="fa-solid fa-images"></i></div>
-                    <h4>Automated Map Atlas Generation</h4>
-                    <p>Programmatic generation of hundreds of map layouts from a single template, iterating over boundary features with dynamic titles, legends, and scale bars.</p>
+                    <div class="cap-icon"><i class="fa-solid fa-images" aria-hidden="true"></i></div>
+                    <h3>PyQGIS Development &amp; Atlases</h3>
+                    <p>Custom QGIS Processing tools (`QgsProcessingAlgorithm`) and headless PyQGIS scripts exporting multi-page map books.</p>
                 </div>
                 <div class="cap-card">
-                    <div class="cap-icon"><i class="fa-solid fa-database"></i></div>
-                    <h4>Spatial ETL & Database Ingestion</h4>
-                    <p>Automated scripts connecting directly to REST APIs, downloading spatial feeds (GeoJSON/CSV), cleaning geometric errors, and updating PostgreSQL/PostGIS databases.</p>
+                    <div class="cap-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+                    <h3>Spatial ETL &amp; PostGIS Sync</h3>
+                    <p>Automated ingestion scripts fetching API feeds (GeoJSON/CSV), validating CRS geometry, and updating PostGIS or GeoPackage stores.</p>
                 </div>
                 <div class="cap-card">
-                    <div class="cap-icon"><i class="fa-solid fa-file-code"></i></div>
-                    <h4>Reproducible Research Notebooks</h4>
-                    <p>Clean, PEP-8 compliant Jupyter Notebooks documenting every step of spatial analyses with inline charts, mathematical proofs, and environment requirement files.</p>
+                    <div class="cap-icon"><i class="fa-solid fa-file-code" aria-hidden="true"></i></div>
+                    <h3>Reproducible Research Code</h3>
+                    <p>Clean Jupyter Notebooks combining spatial execution, summary charts, and environment manifests ready for publication archives.</p>
                 </div>
             </div>
         </section>
@@ -276,30 +306,66 @@
         <section class="workflow-section">
             <div class="section-header">
                 <span class="section-subtitle">Engineering Lifecycle</span>
-                <h2 class="section-title">Our Software Engineering Workflow</h2>
-                <p class="section-desc">How we engineer reliable, maintainable geospatial automation scripts.</p>
+                <h2 class="section-title">Our 4-Stage Automation Engineering Workflow</h2>
+                <p class="section-desc">Reliable, maintainable Python code structured for your team to run independently.</p>
             </div>
 
             <div class="workflow-steps-grid">
                 <div class="workflow-step">
                     <span class="step-number">Stage 01</span>
-                    <h4>Workflow Audit & Architecture Design</h4>
-                    <p>Analyzing manual desktop steps, identifying computational bottlenecks, and defining data schemas, input arguments, and expected output specifications.</p>
+                    <h3>Workflow Audit &amp; Schema Spec</h3>
+                    <p>Mapping existing manual steps, inspecting sample geometries/rasters, and defining input flags and output schemas.</p>
                 </div>
                 <div class="workflow-step">
                     <span class="step-number">Stage 02</span>
-                    <h4>Modular Script Development</h4>
-                    <p>Writing clean, object-oriented or functional Python code utilizing spatial libraries with vectorized calculations, progress logging, and error handling.</p>
+                    <h3>Modular Python Development</h3>
+                    <p>Writing clean, vectorized GeoPandas, Rasterio, or PyQGIS functions with progress logging and clear error checks.</p>
                 </div>
                 <div class="workflow-step">
                     <span class="step-number">Stage 03</span>
-                    <h4>Benchmarking & Edge-Case Testing</h4>
-                    <p>Testing scripts on large datasets, handling corrupt geometry topologies, null attributes, and ensuring memory efficiency with windowed reading.</p>
+                    <h3>Edge-Case &amp; Scale Testing</h3>
+                    <p>Validating scripts against real datasets—handling invalid geometries, CRS mismatches, nodata tiles, and large file chunking.</p>
                 </div>
                 <div class="workflow-step">
                     <span class="step-number">Stage 04</span>
-                    <h4>Documentation & Client Handover</h4>
-                    <p>Packaging scripts with clear README installation instructions, dependency virtual environment files (`requirements.txt` or `environment.yml`), and run examples.</p>
+                    <h3>Packaging &amp; Handover Guide</h3>
+                    <p>Delivering complete `.py` / `.ipynb` source code, `requirements.txt` or `environment.yml`, and practical setup documentation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries & Applications -->
+        <section style="margin: var(--space-16) 0;">
+            <div class="section-header">
+                <span class="section-subtitle">Sectors &amp; Use Cases</span>
+                <h2 class="section-title">Practical Applications &amp; Industries Served</h2>
+                <p class="section-desc">Custom spatial code accelerating operations across research labs, engineering consultancies, and analytics teams.</p>
+            </div>
+
+            <div class="industries-grid">
+                <div class="industry-chip">
+                    <h3><i class="fa-solid fa-compass" aria-hidden="true"></i> Geospatial Consultancies</h3>
+                    <p>Batch client deliverables, automated QML/PDF exports, and spatial QA scripts.</p>
+                </div>
+                <div class="industry-chip">
+                    <h3><i class="fa-solid fa-water" aria-hidden="true"></i> Oceanography &amp; Climate</h3>
+                    <p>Multi-year NetCDF/Xarray grid slicing and automated basin figure suites.</p>
+                </div>
+                <div class="industry-chip">
+                    <h3><i class="fa-solid fa-satellite" aria-hidden="true"></i> Earth Observation Teams</h3>
+                    <p>Google Earth Engine monitoring scripts and cloud-free composite exporters.</p>
+                </div>
+                <div class="industry-chip">
+                    <h3><i class="fa-solid fa-chart-bar" aria-hidden="true"></i> Operations &amp; BI Analytics</h3>
+                    <p>ETL pipelines feeding territory performance dashboards and summary KPIs.</p>
+                </div>
+                <div class="industry-chip">
+                    <h3><i class="fa-solid fa-city" aria-hidden="true"></i> Municipal GIS Teams</h3>
+                    <p>Automated parcel overlay checks, address geocoding prep, and atlas books.</p>
+                </div>
+                <div class="industry-chip">
+                    <h3><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Academic Research Labs</h3>
+                    <p>Reproducible repository scripts accompanying journal papers and theses.</p>
                 </div>
             </div>
         </section>
@@ -307,74 +373,60 @@
         <!-- Relevant Project Showcase -->
         <section class="project-showcase-section" style="margin: var(--space-16) 0;">
             <div class="section-header">
-                <span class="section-subtitle">Real-World Code in Production</span>
-                <h2 class="section-title">Featured GIS Automation Deliverables</h2>
-                <p class="section-desc">Examine automated spatial scripts built for production workflows.</p>
+                <span class="section-subtitle">Code in Production</span>
+                <h2 class="section-title">Featured GIS Automation Case Studies</h2>
+                <p class="section-desc">Explore documented Python mapping pipelines and interactive analytics builds.</p>
             </div>
 
             <div class="case-study-grid">
-                <!-- Project 1: Batch Annual Map Generation -->
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
                             <img src="../../assets/projects/indian-ocean-fishing-hours.webp" alt="Python Automated Gridded Spatial Map Generation" width="1200" height="1003" loading="lazy" decoding="async">
-                            <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Click to Zoom</div>
+                            <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Language:</strong> Python 3 / Matplotlib / Cartopy</span>
-                                    <span class="meta-pill"><strong>Type:</strong> Batch Map Synthesis Pipeline</span>
+                                    <span class="meta-pill"><strong>Stack:</strong> Python / GeoPandas / Matplotlib</span>
+                                    <span class="meta-pill"><strong>Type:</strong> Batch Map Synthesis</span>
                                 </div>
                                 <h3 class="case-title">Automated Decadal Marine Map Pipeline</h3>
                                 <p class="case-summary">
-                                    Engineered a custom Python script that iterates through 13 years of annual gridded fisheries effort data, automatically normalizing color bins, plotting gridded rasters with high-res coastlines, and outputting standardized publication map figures without user intervention.
+                                    Python pipeline processing 13 years of annual gridded marine fishing effort, normalizing bins, and rendering standardized basin figures automatically.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item">
-                                        <span class="spec-label">Throughput</span>
-                                        <span class="spec-val">100+ Map Figures in &lt; 3 Mins</span>
-                                    </div>
-                                    <div class="spec-item">
-                                        <span class="spec-label">Deliverable</span>
-                                        <span class="spec-val">Python Script, Processed Rasters</span>
-                                    </div>
+                                    <div class="spec-item"><span class="spec-label">Workflow</span><span class="spec-val">Batch Multi-Year Rendering</span></div>
+                                    <div class="spec-item"><span class="spec-label">Deliverable</span><span class="spec-val">Python Script &amp; 13 Map Figures</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right"></i> Explore Project Case Study</a>
+                            <a href="../../projects/indian-ocean-marine-fishing-effort-pipeline/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Marine Pipeline Case Study</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Project 2: Sales & Spatial Dashboard -->
                 <div class="case-card">
                     <div class="case-card-inner">
                         <div class="case-card-img-wrap">
-                            <img src="../../assets/projects/sales-dashboard.webp" alt="Interactive Operations and Spatial Data Dashboard" width="800" height="800" loading="lazy" decoding="async">
-                            <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i> Click to Zoom</div>
+                            <img src="../../assets/projects/sales-dashboard.webp" alt="Interactive Operations and Territory Performance Dashboard" width="800" height="800" loading="lazy" decoding="async">
+                            <div class="case-zoom-badge"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Click to Zoom</div>
                         </div>
                         <div class="case-card-content">
                             <div>
                                 <div class="case-badge-bar">
-                                    <span class="meta-pill"><strong>Tech:</strong> JavaScript / Python ETL</span>
-                                    <span class="meta-pill"><strong>Type:</strong> Spatial Operations Dashboard</span>
+                                    <span class="meta-pill"><strong>Tech:</strong> JavaScript / JSON ETL</span>
+                                    <span class="meta-pill"><strong>Type:</strong> Operations Web App</span>
                                 </div>
-                                <h3 class="case-title">Automated Spatial Analytics & Live Dashboard</h3>
+                                <h3 class="case-title">Interactive Operations &amp; Territory Dashboard</h3>
                                 <p class="case-summary">
-                                    Constructed an automated ETL data pipeline transforming raw operational coordinates and sales metrics into a dynamic, interactive dashboard with territory breakdowns, performance metrics, and instant visual reporting.
+                                    Structured data aggregation pipeline feeding an interactive Chart.js dashboard with regional filters, margin KPIs, and cumulative sales trends.
                                 </p>
                                 <div class="case-specs">
-                                    <div class="spec-item">
-                                        <span class="spec-label">Architecture</span>
-                                        <span class="spec-val">JSON Data Pipeline & Chart.js</span>
-                                    </div>
-                                    <div class="spec-item">
-                                        <span class="spec-label">Deliverable</span>
-                                        <span class="spec-val">Interactive Web Application</span>
-                                    </div>
+                                    <div class="spec-item"><span class="spec-label">Architecture</span><span class="spec-val">JSON Pipeline &amp; Chart.js</span></div>
+                                    <div class="spec-item"><span class="spec-label">Demo</span><span class="spec-val">Live Interactive App</span></div>
                                 </div>
                             </div>
-                            <a href="../../projects/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right"></i> Explore Project Case Study</a>
+                            <a href="../../projects/interactive-operations-territory-dashboard/" class="btn-secondary-geo" style="align-self: flex-start;"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Read Dashboard Case Study</a>
                         </div>
                     </div>
                 </div>
@@ -383,15 +435,15 @@
 
         <!-- Deliverables Box -->
         <div class="deliverables-box">
-            <h3 style="font-size: 1.4rem; margin-bottom: 8px;"><i class="fa-solid fa-box-open" style="color: var(--accent-orange); margin-right: 8px;"></i> Automation Deliverable Packages</h3>
-            <p style="color: var(--text-secondary); font-size: 0.95rem;">Every automation contract delivers fully documented, self-contained, and tested codebase packages:</p>
+            <h2 style="font-size: 1.4rem; margin-bottom: 8px;"><i class="fa-solid fa-box-open" aria-hidden="true" style="color: var(--accent-orange); margin-right: 8px;"></i> Typical Source Inputs &amp; Automation Deliverables</h2>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">Share sample data + workflow notes (QGIS model, legacy ArcPy, or manual steps). Every package includes clean source code:</p>
             <div class="deliverables-grid">
-                <div class="deliverable-chip"><i class="fa-brands fa-python"></i> Commented Python (.py) Modules</div>
-                <div class="deliverable-chip"><i class="fa-solid fa-book"></i> Interactive Jupyter Notebooks (.ipynb)</div>
-                <div class="deliverable-chip"><i class="fa-solid fa-terminal"></i> Command-Line Interface (CLI) Tools</div>
-                <div class="deliverable-chip"><i class="fa-solid fa-file-lines"></i> Detailed Documentation & README</div>
-                <div class="deliverable-chip"><i class="fa-solid fa-boxes-packing"></i> Conda / Pip Dependency Manifests</div>
-                <div class="deliverable-chip"><i class="fa-solid fa-cloud"></i> Google Earth Engine Scripts</div>
+                <div class="deliverable-chip"><i class="fa-brands fa-python" aria-hidden="true"></i> Modular Python (.py) Scripts</div>
+                <div class="deliverable-chip"><i class="fa-solid fa-book" aria-hidden="true"></i> Jupyter Notebooks (.ipynb)</div>
+                <div class="deliverable-chip"><i class="fa-solid fa-terminal" aria-hidden="true"></i> CLI / PyQGIS Processing Tools</div>
+                <div class="deliverable-chip"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Setup README &amp; Run Guide</div>
+                <div class="deliverable-chip"><i class="fa-solid fa-boxes-packing" aria-hidden="true"></i> Conda / Pip Dependency Files</div>
+                <div class="deliverable-chip"><i class="fa-solid fa-cloud" aria-hidden="true"></i> Google Earth Engine Scripts</div>
             </div>
         </div>
 
@@ -399,45 +451,45 @@
         <section class="faq-section">
             <div class="section-header">
                 <span class="section-subtitle">Developer Inquiries</span>
-                <h2 class="section-title">Frequently Asked Questions</h2>
-                <p class="section-desc">Technical answers to your GIS scripting and automation questions.</p>
+                <h2 class="section-title">GIS Automation Frequently Asked Questions</h2>
+                <p class="section-desc">Practical answers on licensing, memory scaling, PyQGIS tools, and script handover.</p>
             </div>
 
             <div class="faq-list">
                 <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Do I need proprietary GIS software (ArcGIS) to run your automation scripts?</span>
-                        <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Do I need proprietary desktop licenses to run your Python GIS automation scripts?</span>
+                        <i class="fa-solid fa-plus faq-toggle-icon" aria-hidden="true"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>Not unless specifically requested. We prioritize open-source geospatial stacks (GeoPandas, Shapely, Rasterio, GDAL, PostGIS), ensuring your scripts run freely in any Python environment, on virtual servers, or in cloud Docker containers without costly recurring software licenses. If you require ArcPy scripts for an existing Esri enterprise deployment, we can build those as well.</p>
+                        <p>Not unless requested. We prioritize open-source Python spatial libraries (GeoPandas, Shapely, Rasterio, GDAL, PyQGIS, PostGIS) so scripts execute reliably in local environments or cloud servers without recurring desktop software fees, alongside ArcPy when needed.</p>
                     </div>
                 </div>
                 <div class="faq-item">
-                    <button class="faq-question">
-                        <span>How do your scripts handle large datasets that exceed system RAM?</span>
-                        <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>How do your scripts process large raster datasets that exceed system RAM?</span>
+                        <i class="fa-solid fa-plus faq-toggle-icon" aria-hidden="true"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>We implement out-of-core memory strategies: using Rasterio windowed reading/writing to process large rasters block by block, and utilizing spatial indexes (STRtree/R-Tree) or database chunking (PostGIS spatial cursors) so your workflows process 50GB+ datasets smoothly on standard workstations.</p>
+                        <p>We use out-of-core processing strategies including Rasterio windowed block reads, Dask/Xarray chunking, and spatial R-Tree/STRtree indexing so multi-gigabyte imagery and vector layers run cleanly without memory crashes.</p>
                     </div>
                 </div>
                 <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Can you create custom QGIS Python plugins or processing toolbox scripts?</span>
-                        <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Can you build custom PyQGIS Processing Toolbox algorithms?</span>
+                        <i class="fa-solid fa-plus faq-toggle-icon" aria-hidden="true"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>Yes. We build custom QGIS Processing Provider algorithms (`QgsProcessingAlgorithm`) that integrate seamlessly into the QGIS Toolbox, featuring custom GUI input parameters, progress bars, and compatibility with the QGIS Graphical Modeler.</p>
+                        <p>Yes. We author QgsProcessingAlgorithm tools and headless PyQGIS map atlas generators that run directly inside the QGIS Processing Toolbox or from command-line batch schedules.</p>
                     </div>
                 </div>
                 <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Do you provide maintenance and support after script delivery?</span>
-                        <i class="fa-solid fa-plus faq-toggle-icon"></i>
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>What documentation comes with automated geospatial scripts?</span>
+                        <i class="fa-solid fa-plus faq-toggle-icon" aria-hidden="true"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>Yes. Every script delivery includes a 30-day warranty window for bug fixes, environmental configuration support, and remote onboarding to ensure your internal engineering or research staff can execute and modify the scripts with complete confidence.</p>
+                        <p>Every automation package includes clean, commented Python code or Jupyter Notebooks, dependency manifests (`requirements.txt` or `environment.yml`), a step-by-step README, and post-delivery environment setup guidance.</p>
                     </div>
                 </div>
             </div>
@@ -445,12 +497,12 @@
 
         <!-- Related Services Internal Linking -->
         <section style="margin: var(--space-12) 0; padding-top: var(--space-8); border-top: 1px solid var(--border-color);">
-            <h3 style="font-size: 1.25rem; margin-bottom: var(--space-4); color: var(--text-primary);">Explore Complementary Geospatial Capabilities:</h3>
+            <h2 style="font-size: 1.25rem; margin-bottom: var(--space-4); color: var(--text-primary);">Explore Complementary Geospatial Services</h2>
             <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-                <a href="../../services/gis-mapping/" class="btn-secondary-geo"><i class="fa-solid fa-map-location-dot"></i> GIS Mapping Services</a>
-                <a href="../../services/remote-sensing/" class="btn-secondary-geo"><i class="fa-solid fa-satellite"></i> Remote Sensing Services</a>
-                <a href="../../services/spatial-analysis/" class="btn-secondary-geo"><i class="fa-solid fa-diagram-project"></i> Spatial Analysis & Geostatistics</a>
-                <a href="../../services/environmental-gis/" class="btn-secondary-geo"><i class="fa-solid fa-tree"></i> Environmental & Coastal GIS</a>
+                <a href="../../services/gis-mapping/" class="btn-secondary-geo"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> GIS Mapping Services</a>
+                <a href="../../services/remote-sensing/" class="btn-secondary-geo"><i class="fa-solid fa-satellite" aria-hidden="true"></i> Remote Sensing Services</a>
+                <a href="../../services/spatial-analysis/" class="btn-secondary-geo"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Spatial Data Analysis</a>
+                <a href="../../services/environmental-gis/" class="btn-secondary-geo"><i class="fa-solid fa-tree" aria-hidden="true"></i> Environmental GIS</a>
             </div>
         </section>
 
@@ -458,21 +510,21 @@
         <section class="cta-banner">
             <h2>Accelerate Your Geospatial Workflows with Custom Python</h2>
             <p>
-                Describe your current repetitive GIS bottlenecks and data volume. GeoPhoenix will deliver a streamlined, reproducible automation roadmap.
+                Describe your repetitive spatial processing steps or Google Earth Engine goals. Serving international teams in the US, UK, Canada, Australia, and worldwide.
             </p>
             <div class="cta-buttons">
-                <a href="../../contact/" class="btn-primary-geo"><i class="fa-solid fa-paper-plane"></i> Request a Project Assessment</a>
-                <a href="https://www.fiverr.com/s/AyNPwDX" class="btn-secondary-geo" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Order via Fiverr Gig</a>
-                <a href="https://wa.me/94715298267?text=Hi%20GeoPhoenix,%20I%20am%20interested%20in%20GIS%20Automation%20services." class="btn-whatsapp-geo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Instant WhatsApp Chat</a>
+                <a href="../../contact/?service=gis-automation" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a GIS Automation Quote</a>
+                <a href="mailto:contact@geophoenixgis.com" class="btn-secondary-geo"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email Scope Directly</a>
+                <a href="https://wa.me/94715298267?text=Hi%20GeoPhoenix%20GIS,%20I%20am%20interested%20in%20Python%20GIS%20Automation." class="btn-whatsapp-geo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
             </div>
         </section>
     </main>
 
     <!-- Lightbox Modal Container -->
-    <div id="geo-image-modal" class="image-modal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(2, 6, 17, 0.95); backdrop-filter: blur(10px); padding: 40px; box-sizing: border-box;">
-        <span id="close-modal" style="position: absolute; top: 20px; right: 30px; font-size: 36px; color: #fff; cursor: pointer;">&times;</span>
+    <div id="geo-image-modal" class="image-modal" role="dialog" aria-modal="true" aria-label="Enlarged map preview" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(2, 6, 17, 0.95); backdrop-filter: blur(10px); padding: 40px; box-sizing: border-box;">
+        <button type="button" id="close-modal" aria-label="Close enlarged map preview" style="position: absolute; top: 20px; right: 30px; font-size: 36px; color: #fff; background: transparent; border: none; cursor: pointer; line-height: 1; padding: 8px;">&times;</button>
         <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-            <img id="modal-img" src="" alt="Enlarged Spatial Deliverable" decoding="async" style="max-height: 80vh; max-width: 90vw; border-radius: 8px; box-shadow: 0 20px 60px rgba(0,0,0,0.8);">
+            <img id="modal-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Enlarged Spatial Deliverable" width="1" height="1" decoding="async" style="max-height: 80vh; max-width: 90vw; border-radius: 8px; box-shadow: 0 20px 60px rgba(0,0,0,0.8);">
             <div id="modal-caption" style="color: var(--text-secondary); margin-top: 16px; font-size: 1rem; text-align: center;"></div>
         </div>
     </div>
@@ -482,53 +534,52 @@
         <div class="container footer-container">
             <div class="footer-brand">
                 <a href="../../" class="logo" style="display: inline-flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-3);">
-                    <img src="../../assets/geophoenix-logo.webp" alt="GeoPhoenix Logo" width="28" height="28" loading="lazy" decoding="async" style="height: 28px; width: 28px; border-radius: 6px; object-fit: cover;">
+                    <img src="../../assets/geophoenix-logo.webp" alt="GeoPhoenix GIS Logo" width="28" height="28" loading="lazy" decoding="async" style="height: 28px; width: 28px; border-radius: 6px; object-fit: cover;">
                     <span class="logo-text">GeoPhoenix</span>
                 </a>
                 <p>
-                    An International Geospatial Intelligence and GIS Solutions Company. Defensible spatial modeling, satellite analytics, and reproducible geospatial pipelines.
+                    International Geospatial Intelligence and GIS Consultancy based in Sri Lanka, serving the US, UK, Canada, Australia, and clients worldwide.
                 </p>
                 <div style="margin-top: var(--space-3); font-size: 0.9rem; color: var(--text-secondary);">
-                    <p><i class="fa-solid fa-envelope" style="color: var(--accent-orange); margin-right: 8px;"></i> <a href="mailto:contact@geophoenixgis.com">contact@geophoenixgis.com</a></p>
-                    <p style="margin-top: 6px;"><i class="fa-brands fa-whatsapp" style="color: #25d366; margin-right: 8px;"></i> <a href="https://wa.me/94715298267">+94 71 529 8267</a></p>
+                    <p><i class="fa-solid fa-envelope" aria-hidden="true" style="color: var(--accent-orange); margin-right: 8px;"></i> <a href="mailto:contact@geophoenixgis.com">contact@geophoenixgis.com</a></p>
+                    <p style="margin-top: 6px;"><i class="fa-brands fa-whatsapp" aria-hidden="true" style="color: #25d366; margin-right: 8px;"></i> <a href="https://wa.me/94715298267">+94 71 529 8267</a></p>
                 </div>
             </div>
 
             <div class="footer-links">
-                <h4>Specialized Services</h4>
+                <p class="footer-heading">Specialized Services</p>
                 <a href="../../services/gis-mapping/">GIS Mapping Services</a>
-                <a href="../../services/remote-sensing/">Remote Sensing & Satellite</a>
-                <a href="../../services/spatial-analysis/">Spatial Analysis & Stats</a>
-                <a href="../../services/environmental-gis/">Environmental & Coastal GIS</a>
-                <a href="../../services/gis-automation/">GIS Automation & Python</a>
+                <a href="../../services/remote-sensing/">Remote Sensing Services</a>
+                <a href="../../services/spatial-analysis/">Spatial Analysis &amp; Stats</a>
+                <a href="../../services/environmental-gis/">Environmental &amp; Coastal GIS</a>
+                <a href="../../services/gis-automation/">GIS Automation &amp; Python</a>
             </div>
 
             <div class="footer-links">
-                <h4>Company & Practice</h4>
-                <a href="../../about/">About & Founder</a>
+                <p class="footer-heading">Company &amp; Practice</p>
+                <a href="../../about/">About &amp; Founder</a>
                 <a href="../../projects/">Project Case Studies</a>
-                <a href="../../contact/">Request Assessment</a>
-                <a href="../../privacy-policy/">Privacy & Data Policy</a>
+                <a href="../../contact/">Request a Quote</a>
+                <a href="../../privacy-policy/">Privacy &amp; Data Policy</a>
             </div>
 
             <div class="footer-badges">
-                <h4>Verified Platforms</h4>
-                <a href="https://www.fiverr.com/s/AyNPwDX" target="_blank" rel="noopener noreferrer" class="fiverr-mini-badge" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; background: rgba(29, 191, 115, 0.08); border: 1px solid rgba(29, 191, 115, 0.25); color: #1dbf73; padding: 6px 14px; border-radius: 30px; font-weight: 700; transition: all 0.3s ease;">
+                <p class="footer-heading">Platforms &amp; Profiles</p>
+                <a href="https://www.fiverr.com/s/AyNPwDX" target="_blank" rel="noopener noreferrer" aria-label="GeoPhoenix Fiverr Profile" class="fiverr-mini-badge" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; background: rgba(29, 191, 115, 0.08); border: 1px solid rgba(29, 191, 115, 0.25); color: #1dbf73; padding: 6px 14px; border-radius: 30px; font-weight: 700; transition: all 0.3s ease;">
                     <span style="letter-spacing: -0.5px;">fiverr.</span>
                 </a>
-                <div style="display: flex; gap: 12px; margin-top: 16px;">
-                    <a href="https://www.linkedin.com/in/teshan-ishara-80b9bb156" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 1.25rem;"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="https://github.com/teshanishara" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 1.25rem;"><i class="fa-brands fa-github"></i></a>
+                <div style="display: flex; gap: 14px; margin-top: 16px;">
+                    <a href="https://www.linkedin.com/in/teshan-ishara-80b9bb156" target="_blank" rel="noopener noreferrer" aria-label="Teshan Ishara on LinkedIn" style="color: var(--text-secondary); font-size: 1.25rem; padding: 6px;"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://github.com/teshanishara" target="_blank" rel="noopener noreferrer" aria-label="GeoPhoenix GitHub Profile" style="color: var(--text-secondary); font-size: 1.25rem; padding: 6px;"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 GeoPhoenix. All Rights Reserved. Founder & Lead GIS Specialist: Teshan Ishara. International Geospatial Intelligence.</p>
+            <p>&copy; 2026 GeoPhoenix GIS. All Rights Reserved. Founder &amp; Lead GIS Specialist: Teshan Ishara.</p>
         </div>
     </footer>
 
     <!-- Scripts -->
-    <script data-cfasync="false" type="module" src="../../js/main.js?v=4.0"></script>
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
 </body>
 </html>
-

@@ -13,7 +13,7 @@ export const initParticles = () => {
     let height = canvas.height = canvas.offsetHeight;
     
     const particles = [];
-    const maxParticles = window.innerWidth < 768 ? 30 : 65;
+    const maxParticles = window.innerWidth < 768 ? 18 : 55;
     const connectionDist = 110;
     const mouse = { x: null, y: null, radius: 160 };
     
@@ -240,8 +240,18 @@ export const initGlobe = () => {
         };
     };
     
-    const drawGlobe = () => {
-        if (!isGlobeVisible) return;
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isMobileViewport = () => window.innerWidth < 768;
+    const frameInterval = () => (isMobileViewport() ? 33 : 16);
+    let lastFrameTime = 0;
+
+    const drawGlobe = (timestamp = 0) => {
+        if (!isGlobeVisible || document.hidden) return;
+        if (timestamp && (timestamp - lastFrameTime) < frameInterval()) {
+            requestAnimationFrame(drawGlobe);
+            return;
+        }
+        lastFrameTime = timestamp || performance.now();
         ctx.clearRect(0, 0, width, height);
         
         // Background sphere glow
@@ -261,12 +271,14 @@ export const initGlobe = () => {
         ctx.lineWidth = 1.3;
         ctx.stroke();
         
+        const gridStep = isMobileViewport() ? 0.12 : 0.06;
+
         // Draw meridians
         const meridianCount = 10;
         for (let i = 0; i < meridianCount; i++) {
             const lon = (i / meridianCount) * Math.PI * 2;
             ctx.beginPath();
-            for (let lat = -Math.PI / 2; lat <= Math.PI / 2; lat += 0.06) {
+            for (let lat = -Math.PI / 2; lat <= Math.PI / 2; lat += gridStep) {
                 const pt = project(lat, lon);
                 if (pt.z >= -10) {
                     if (lat === -Math.PI / 2) {
@@ -286,7 +298,7 @@ export const initGlobe = () => {
         for (let i = 1; i < parallelCount; i++) {
             const lat = -Math.PI / 2 + (i / parallelCount) * Math.PI;
             ctx.beginPath();
-            for (let lon = -Math.PI; lon <= Math.PI; lon += 0.06) {
+            for (let lon = -Math.PI; lon <= Math.PI; lon += gridStep) {
                 const pt = project(lat, lon);
                 if (pt.z >= -10) {
                     if (lon === -Math.PI) {
@@ -351,24 +363,32 @@ export const initGlobe = () => {
             }
         });
         
+        if (prefersReducedMotion) return;
+
         if (!isDragging) {
-            rotY += rotationSpeed;
+            rotY += rotationSpeed * (isMobileViewport() ? 1.8 : 1);
         }
         
         requestAnimationFrame(drawGlobe);
     };
     
-    let isGlobeVisible = false;
+    let isGlobeVisible = true;
     const globeObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             const wasVisible = isGlobeVisible;
             isGlobeVisible = entry.isIntersecting;
-            if (isGlobeVisible && !wasVisible) {
+            if (isGlobeVisible && !wasVisible && !prefersReducedMotion) {
                 requestAnimationFrame(drawGlobe);
             }
         });
     }, { threshold: 0.05 });
     globeObserver.observe(canvas);
+
+    document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && isGlobeVisible && !prefersReducedMotion) {
+            requestAnimationFrame(drawGlobe);
+        }
+    });
     
     drawGlobe();
 };

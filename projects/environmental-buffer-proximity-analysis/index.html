@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>500m Conservation Buffer GIS Case Study | GeoPhoenix</title>
+    <meta name="description" content="Case study: 500-meter conservation buffer generation, geometric parcel overlay, and regulatory compliance selection in Hamilton, Ontario.">
+    <meta name="author" content="Teshan Ishara">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://geophoenixgis.com/projects/environmental-buffer-proximity-analysis/">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="GeoPhoenix GIS">
+    <meta property="og:title" content="500m Conservation Buffer GIS Case Study | GeoPhoenix">
+    <meta property="og:description" content="500-meter environmental buffer proximity modeling and parcel selection in NAD83 UTM Zone 17N.">
+    <meta property="og:image" content="https://geophoenixgis.com/assets/projects/hamilton-buffer-analysis.webp">
+    <meta property="og:image:alt" content="Municipal 500-meter environmental conservation buffer spatial overlay map">
+    <meta property="og:url" content="https://geophoenixgis.com/projects/environmental-buffer-proximity-analysis/">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="500m Conservation Buffer GIS Case Study | GeoPhoenix">
+    <meta name="twitter:description" content="Euclidean setback buffering and spatial parcel intersection analysis using ArcGIS Pro and QGIS.">
+    <meta name="twitter:image" content="https://geophoenixgis.com/assets/projects/hamilton-buffer-analysis.webp">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="../../assets/geophoenix-logo.jpg">
+
+    <!-- Google Fonts & Non-Blocking FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../../css/variables.css?v=5.0">
+    <link rel="stylesheet" href="../../css/base.css?v=5.0">
+    <link rel="stylesheet" href="../../css/portfolio.css?v=5.0">
+    <link rel="stylesheet" href="../../css/site-enhancements.css?v=5.0">
+    <link rel="stylesheet" href="../../css/animations.css?v=5.0">
+
+    <!-- Structured Data: BreadcrumbList, WebPage & Article -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://geophoenixgis.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://geophoenixgis.com/projects/" },
+            { "@type": "ListItem", "position": 3, "name": "500m Environmental Buffer Analysis", "item": "https://geophoenixgis.com/projects/environmental-buffer-proximity-analysis/" }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://geophoenixgis.com/projects/environmental-buffer-proximity-analysis/#webpage",
+          "url": "https://geophoenixgis.com/projects/environmental-buffer-proximity-analysis/",
+          "name": "500m Conservation Buffer GIS Case Study | GeoPhoenix",
+          "isPartOf": { "@id": "https://geophoenixgis.com/#website" }
+        },
+        {
+          "@type": "Article",
+          "headline": "500m Environmental Proximity & Parcel Selection — Spatial Analysis Case Study",
+          "description": "Multi-layer Euclidean conservation buffer generation and spatial intersection parcel screening in Hamilton, Ontario.",
+          "image": "https://geophoenixgis.com/assets/projects/hamilton-buffer-analysis.webp",
+          "datePublished": "2026-12-05",
+          "dateModified": "2026-12-05",
+          "author": { "@id": "https://geophoenixgis.com/#founder" },
+          "publisher": { "@id": "https://geophoenixgis.com/#organization" },
+          "mainEntityOfPage": { "@id": "https://geophoenixgis.com/projects/environmental-buffer-proximity-analysis/#webpage" }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="../../" class="logo" style="display: inline-flex; align-items: center; gap: var(--space-2);">
+                <img src="../../assets/geophoenix-logo.webp" alt="GeoPhoenix GIS Logo" width="30" height="30" decoding="async" style="height: 30px; width: 30px; border-radius: 6px; object-fit: cover;">
+                <span class="logo-text">GeoPhoenix</span>
+            </a>
+            <nav class="nav-links" id="nav-menu" aria-label="Main Navigation">
+                <a href="../../" class="nav-link">Home</a>
+                <div class="nav-item-dropdown">
+                    <a href="../../services/" class="nav-link has-dropdown" aria-expanded="false">
+                        Services <i class="fa-solid fa-chevron-down dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <div class="nav-dropdown-menu">
+                        <a href="../../services/gis-mapping/" class="dropdown-item">
+                            <i class="fa-solid fa-map-location-dot dropdown-icon" aria-hidden="true"></i>
+                            <div class="dropdown-text">
+                                <span class="dropdown-title">GIS Mapping Services</span>
+                                <span class="dropdown-desc">Thematic &amp; publication cartography</span>
+                            </div>
+                        </a>
+                        <a href="../../services/remote-sensing/" class="dropdown-item">
+                            <i class="fa-solid fa-satellite dropdown-icon" aria-hidden="true"></i>
+                            <div class="dropdown-text">
+                                <span class="dropdown-title">Remote Sensing</span>
+                                <span class="dropdown-desc">Satellite imagery &amp; change detection</span>
+                            </div>
+                        </a>
+                        <a href="../../services/spatial-analysis/" class="dropdown-item">
+                            <i class="fa-solid fa-diagram-project dropdown-icon" aria-hidden="true"></i>
+                            <div class="dropdown-text">
+                                <span class="dropdown-title">Spatial Analysis</span>
+                                <span class="dropdown-desc">Geostatistics &amp; hotspot modeling</span>
+                            </div>
+                        </a>
+                        <a href="../../services/environmental-gis/" class="dropdown-item">
+                            <i class="fa-solid fa-tree dropdown-icon" aria-hidden="true"></i>
+                            <div class="dropdown-text">
+                                <span class="dropdown-title">Environmental GIS</span>
+                                <span class="dropdown-desc">Coastal vulnerability &amp; flood risks</span>
+                            </div>
+                        </a>
+                        <a href="../../services/gis-automation/" class="dropdown-item">
+                            <i class="fa-solid fa-code dropdown-icon" aria-hidden="true"></i>
+                            <div class="dropdown-text">
+                                <span class="dropdown-title">GIS Automation</span>
+                                <span class="dropdown-desc">Python &amp; Earth Engine workflows</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <a href="../../projects/" class="nav-link active">Projects</a>
+                <a href="../../about/" class="nav-link">About</a>
+                <a href="../../contact/?service=spatial-analysis" class="nav-link contact-btn">Request a Quote</a>
+            </nav>
+            <button type="button" class="hamburger-menu" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Subpage Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+                <ol class="breadcrumb-list">
+                    <li class="breadcrumb-item"><a href="../../">Home</a></li>
+                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
+                    <li class="breadcrumb-item"><a href="../../projects/">Projects</a></li>
+                    <li class="breadcrumb-separator"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></li>
+                    <li class="breadcrumb-item active" aria-current="page">500m Buffer Proximity Analysis</li>
+                </ol>
+            </nav>
+
+            <div class="page-hero-content">
+                <span class="page-badge"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Spatial Analysis Case Study</span>
+                <h1 class="page-hero-title">500m Environmental Buffer &amp; Parcel Selection Analysis</h1>
+                <p class="page-hero-subtitle">
+                    Executing geodetically accurate 500-meter proximity setbacks and topological parcel intersections around environmental conservation zones in Hamilton, Ontario to support regulatory planning screening.
+                </p>
+                <div class="case-badge-bar" style="margin-top: var(--space-4);">
+                    <span class="meta-pill"><strong>Location:</strong> Hamilton, Ontario, Canada</span>
+                    <span class="meta-pill"><strong>Constraint:</strong> 500m Metric Buffer</span>
+                    <span class="meta-pill"><strong>Tools:</strong> ArcGIS Pro &amp; QGIS</span>
+                    <span class="meta-pill"><strong>CRS:</strong> NAD83 / UTM Zone 17N</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="main-content" class="container">
+        <article class="case-article-body">
+
+            <div class="case-two-col">
+                <div class="capability-card">
+                    <h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Project Overview &amp; Objective</h2>
+                    <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
+                        Land-use review policies commonly mandate ecological setback buffers around protected natural heritage reserves before zoning changes are approved. The objective was to generate uniform 500m setback rings and isolate every intersecting property parcel cleanly.
+                    </p>
+                </div>
+                <div class="capability-card">
+                    <h2><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Spatial Problem Solved</h2>
+                    <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
+                        Computing distance buffers in unprojected geographic coordinates (WGS84 degrees) introduces oval shape distortion. Executing geodesic/planar buffering inside metric NAD83 / UTM Zone 17N while dissolving overlapping adjacent conservation rings avoided double-counting parcel intersections.
+                    </p>
+                </div>
+            </div>
+
+            <figure class="case-figure">
+                <img src="../../assets/projects/hamilton-buffer-analysis.webp" alt="Hamilton 500m environmental conservation buffer proximity and parcel intersection map" width="1200" height="927" decoding="async">
+                <figcaption>Figure 1: 500-meter dissolved buffer zone intersecting municipal land parcels surrounding protected conservation sites (click map to zoom).</figcaption>
+            </figure>
+
+            <div class="case-two-col">
+                <div class="capability-card">
+                    <h2><i class="fa-solid fa-database" aria-hidden="true"></i> Data Sources</h2>
+                    <ul class="feature-list" style="margin-top: 14px;">
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Topologically cleaned Hamilton parcel cadastral polygons</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Protected environmental conservation &amp; natural area polygons</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Municipal arterial transport networks &amp; city boundary mask</li>
+                    </ul>
+                </div>
+                <div class="capability-card">
+                    <h2><i class="fa-solid fa-gears" aria-hidden="true"></i> Software &amp; Technical Methods</h2>
+                    <ul class="feature-list" style="margin-top: 14px;">
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> ArcGIS Pro Pairwise Buffer / QGIS dissolved planar buffering</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Spatial Intersection &amp; Select-by-Location topological queries</li>
+                        <li class="feature-item"><i class="fa-solid fa-check" aria-hidden="true"></i> Exact overlap area (`m²` &amp; `% of parcel`) geometry attribute calculations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <section style="margin: var(--space-12) 0;">
+                <h2 style="font-size: 1.7rem; margin-bottom: var(--space-4);">Step-by-Step GIS Processing Workflow</h2>
+                <ol class="case-workflow-list">
+                    <li><strong>1. Metric Projection Lock:</strong> Verified both cadastral and conservation layers were strictly projected in NAD83 / UTM Zone 17N (meters).</li>
+                    <li><strong>2. Dissolved 500m Setback Generation:</strong> Generated planar 500-meter buffers around all protected habitat polygons and dissolved internal overlap boundaries.</li>
+                    <li><strong>3. Topological Intersection &amp; Area Math:</strong> Intersected parcels against the dissolved buffer polygon and calculated overlapping square-meter percentages per parcel ID.</li>
+                    <li><strong>4. Cartographic Selection Exhibits:</strong> Highlighted impacted vs unaffected lots with high-contrast boundary symbols for stakeholder inspection.</li>
+                </ol>
+            </section>
+
+            <div class="case-two-col">
+                <div class="capability-card">
+                    <h2><i class="fa-solid fa-box-open" aria-hidden="true"></i> Deliverables Delivered</h2>
+                    <ul class="feature-list" style="margin-top: 14px;">
+                        <li class="feature-item"><i class="fa-solid fa-database" aria-hidden="true"></i> Filtered affected-parcel GeoPackage (`.gpkg`) with overlap metrics</li>
+                        <li class="feature-item"><i class="fa-solid fa-file-csv" aria-hidden="true"></i> Tabular CSV register of flagged parcel identifiers</li>
+                        <li class="feature-item"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> High-resolution setback proximity cartographic exhibits</li>
+                    </ul>
+                </div>
+                <div class="capability-card">
+                    <h2><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Key Findings &amp; Outcomes</h2>
+                    <p style="color: var(--text-secondary); line-height: 1.75; margin-top: 12px;">
+                        Delivering dissolved metric buffers alongside parcel-level overlap percentages eliminated false positives and gave planners an auditable spatial selection layer built directly upon the <a href="../municipal-cadastral-zoning-hamilton/" style="color: var(--accent-orange); text-decoration: underline;">Municipal Cadastral Overview</a>.
+                    </p>
+                </div>
+            </div>
+
+            <section style="margin: var(--space-12) 0; padding-top: var(--space-8); border-top: 1px solid var(--border-color);">
+                <h2 style="font-size: 1.4rem; margin-bottom: var(--space-4);">Related Services &amp; Companion Case Studies</h2>
+                <div class="related-grid">
+                    <div class="capability-card">
+                        <h3>Spatial Data Analysis Services</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">Proximity buffering, hotspot testing, IDW/Kriging, and network service isochrones.</p>
+                        <a href="../../services/spatial-analysis/" class="btn-secondary-geo">Explore Spatial Analysis Services</a>
+                    </div>
+                    <div class="capability-card">
+                        <h3>Hamilton Cadastral Mapping Study</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 10px 0 16px 0;">View the underlying municipal parcel &amp; zoning base map.</p>
+                        <a href="../municipal-cadastral-zoning-hamilton/" class="btn-secondary-geo">Read Hamilton Cadastral Case Study</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-banner">
+                <h2>Need Regulatory Setback Buffering or Site Selection Overlays?</h2>
+                <p>Share your parcel database and constraint criteria for accurate geometric proximity analysis.</p>
+                <div class="cta-buttons">
+                    <a href="../../contact/?service=spatial-analysis" class="btn-primary-geo"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request a Spatial Analysis Quote</a>
+                    <a href="../../projects/" class="btn-secondary-geo"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Browse All Case Studies</a>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- Lightbox Modal Container -->
+    <div id="geo-image-modal" class="image-modal" role="dialog" aria-modal="true" aria-label="Enlarged map preview" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(2, 6, 17, 0.95); backdrop-filter: blur(10px); padding: 40px; box-sizing: border-box;">
+        <button type="button" id="close-modal" aria-label="Close enlarged map preview" style="position: absolute; top: 20px; right: 30px; font-size: 36px; color: #fff; background: transparent; border: none; cursor: pointer; line-height: 1; padding: 8px;">&times;</button>
+        <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+            <img id="modal-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Enlarged Spatial Deliverable" width="1" height="1" decoding="async" style="max-height: 80vh; max-width: 90vw; border-radius: 8px; box-shadow: 0 20px 60px rgba(0,0,0,0.8);">
+            <div id="modal-caption" style="color: var(--text-secondary); margin-top: 16px; font-size: 1rem; text-align: center;"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="../../" class="logo" style="display: inline-flex; align-items: center; gap: var(--space-2); margin-bottom: var(--space-3);">
+                    <img src="../../assets/geophoenix-logo.webp" alt="GeoPhoenix GIS Logo" width="28" height="28" loading="lazy" decoding="async" style="height: 28px; width: 28px; border-radius: 6px; object-fit: cover;">
+                    <span class="logo-text">GeoPhoenix</span>
+                </a>
+                <p>
+                    International Geospatial Intelligence and GIS Consultancy based in Sri Lanka, serving the US, UK, Canada, Australia, and clients worldwide.
+                </p>
+                <div style="margin-top: var(--space-3); font-size: 0.9rem; color: var(--text-secondary);">
+                    <p><i class="fa-solid fa-envelope" aria-hidden="true" style="color: var(--accent-orange); margin-right: 8px;"></i> <a href="mailto:contact@geophoenixgis.com">contact@geophoenixgis.com</a></p>
+                    <p style="margin-top: 6px;"><i class="fa-brands fa-whatsapp" aria-hidden="true" style="color: #25d366; margin-right: 8px;"></i> <a href="https://wa.me/94715298267">+94 71 529 8267</a></p>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <p class="footer-heading">Specialized Services</p>
+                <a href="../../services/gis-mapping/">GIS Mapping Services</a>
+                <a href="../../services/remote-sensing/">Remote Sensing Services</a>
+                <a href="../../services/spatial-analysis/">Spatial Analysis &amp; Stats</a>
+                <a href="../../services/environmental-gis/">Environmental &amp; Coastal GIS</a>
+                <a href="../../services/gis-automation/">GIS Automation &amp; Python</a>
+            </div>
+
+            <div class="footer-links">
+                <p class="footer-heading">Company &amp; Practice</p>
+                <a href="../../about/">About &amp; Founder</a>
+                <a href="../../projects/">Project Case Studies</a>
+                <a href="../../contact/">Request a Quote</a>
+                <a href="../../privacy-policy/">Privacy &amp; Data Policy</a>
+            </div>
+
+            <div class="footer-badges">
+                <p class="footer-heading">Platforms &amp; Profiles</p>
+                <a href="https://www.fiverr.com/s/AyNPwDX" target="_blank" rel="noopener noreferrer" aria-label="GeoPhoenix Fiverr Profile" class="fiverr-mini-badge" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; background: rgba(29, 191, 115, 0.08); border: 1px solid rgba(29, 191, 115, 0.25); color: #1dbf73; padding: 6px 14px; border-radius: 30px; font-weight: 700; transition: all 0.3s ease;">
+                    <span style="letter-spacing: -0.5px;">fiverr.</span>
+                </a>
+                <div style="display: flex; gap: 14px; margin-top: 16px;">
+                    <a href="https://www.linkedin.com/in/teshan-ishara-80b9bb156" target="_blank" rel="noopener noreferrer" aria-label="Teshan Ishara on LinkedIn" style="color: var(--text-secondary); font-size: 1.25rem; padding: 6px;"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://github.com/teshanishara" target="_blank" rel="noopener noreferrer" aria-label="GeoPhoenix GitHub Profile" style="color: var(--text-secondary); font-size: 1.25rem; padding: 6px;"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GeoPhoenix GIS. All Rights Reserved. Founder &amp; Lead GIS Specialist: Teshan Ishara.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script data-cfasync="false" type="module" src="../../js/main.js?v=5.0"></script>
+</body>
+</html>

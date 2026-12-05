@@ -1545,7 +1545,7 @@
 
 .footer-container {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr;
+    grid-template-columns: 1.5fr 1fr 1fr 0.9fr;
     gap: var(--space-8);
     align-items: start;
     margin-bottom: var(--space-8);
@@ -1570,7 +1570,8 @@
 }
 
 .footer-links h4,
-.footer-badges h4 {
+.footer-badges h4,
+.footer-heading {
     font-size: 1rem;
     font-weight: 600;
     color: var(--text-primary);
@@ -1618,8 +1619,8 @@
 }
 
 .footer-bottom p {
-    font-size: 0.8rem;
-    color: var(--text-muted);
+    font-size: 0.85rem;
+    color: #94a3b8;
 }
 
 @media (max-width: 768px) {
